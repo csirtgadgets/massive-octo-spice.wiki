@@ -1,5 +1,5 @@
 ***
-1. modify named.conf.options to point at public-dns
+1. modify /etc/bind/named.conf.options to point at public-dns
 ```
 options {
     ...
@@ -11,7 +11,7 @@ options {
     ...
 };
 ```
-1. verify named.conf.local
+1. verify /etc/bind/named.conf.local
 ```
 // bypass any forwarders
 
