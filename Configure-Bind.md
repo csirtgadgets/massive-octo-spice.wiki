@@ -2,14 +2,7 @@
 1. modify the bind config file (/etc/named.conf.options or similar)  
 ```
 options {
-    // If there is a firewall between you and nameservers you want
-    // to talk to, you may need to fix the firewall to allow multiple
-    // ports to talk.  See http://www.kb.cert.org/vuls/id/800113
-
-    // If your ISP provided one or more IP addresses for stable
-    // nameservers, you probably want to use them as forwarders.
-    // Uncomment the following block, and insert the addresses replacing
-    // the all-0's placeholder.
+    ...
     forward only;
     forwarders {
         8.8.8.8;
@@ -19,25 +12,6 @@ options {
     auth-nxdomain no;    # conform to RFC1035
     // listen-on-v6 { any; };
     listen-on { 127.0.0.1; };
-};
-
-// bypass the Google public servers
-zone "cymru.com" {
-    forward only;
-    type forward;
-    forwarders { };
-};
-
-zone "zen.spamhaus.org" {
-    forward only;
-    type forward;
-    forwarders { };
-};
-
-zone "dbl.spamhaus.org" {
-    forward only;
-    type forward;
-    forwarders { };
 };
 ```
 1. reload bind
