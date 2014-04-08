@@ -1,5 +1,5 @@
 ***
-1. modify the bind config file (/etc/named.conf.options or similar)  
+1. modify named.conf.options to point at public-dns
 ```
 options {
     ...
@@ -12,6 +12,28 @@ options {
     auth-nxdomain no;    # conform to RFC1035
     // listen-on-v6 { any; };
     listen-on { 127.0.0.1; };
+};
+```
+1. verify named.conf.local
+```
+// bypass any forwarders
+
+zone "cymru.com" {
+    forward only;
+    type forward;
+    forwarders { };
+};
+
+zone "zen.spamhaus.org" {
+    forward only;
+    type forward;
+    forwarders { };
+};
+
+zone "dbl.spamhaus.org" {
+    forward only;
+    type forward;
+    forwarders { };
 };
 ```
 1. reload bind
