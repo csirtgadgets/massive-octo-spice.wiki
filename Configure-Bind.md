@@ -8,10 +8,7 @@ options {
         8.8.8.8;
         8.8.4.4;
     };
-
-    auth-nxdomain no;    # conform to RFC1035
-    // listen-on-v6 { any; };
-    listen-on { 127.0.0.1; };
+    ...
 };
 ```
 1. verify named.conf.local
