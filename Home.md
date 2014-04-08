@@ -1,4 +1,4 @@
-### [Server Setup](Server)
+### [Router Setup](Router)
 ### [Client Setup](Client)
 ### [API](API)
 ### [SDK](SDK)
