@@ -21,7 +21,7 @@ In theory any current Unix/Linux operating system should be able to run CIF. The
 ## Dependencies
 Choose the distribution you used as your base operating system and install the required applications and dependencies.
 
-**We do NOT support non 'LTS' type distro's, eg: release cycles less than 18months, Fedora, non-LTS ubuntu, etc...**
+**non 'LTS' type distro's, eg: release cycles less than 18months, Fedora, non-LTS ubuntu, etc... are even less supported**
 
 - (unstable) Ubuntu 12 LTS
 - (unstable) CentOS 6
