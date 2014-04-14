@@ -21,4 +21,5 @@ PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew install-cpanm
 and then in your profile
 ```
 $ echo "source ${PERLBREW_ROOT}/etc/bashrc" >> ${HOME}/.bash_profile
+$ source ~/.bash_profile
 ```
