@@ -1,4 +1,7 @@
 Using the latest version of perl can drastically improve performance. This is not required, but highly recommended. [Perlbrew](http://perlbrew.pl/Perlbrew-In-Shell-Scripts.html) will compile the latest version of perl on your system, the process takes anywhere from 15-45min depending on system resources.
+
+Script
+==
 ```
 #!/bin/bash
 
@@ -16,7 +19,8 @@ PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew install -v ${PERL_VERSION} -n -Dusethrea
 PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew install-cpanm
 ```
 
-and then in your profile
+Environment
+==
 ```
 $ echo "source ${PERLBREW_ROOT}/etc/bashrc" >> ${HOME}/.bash_profile
 $ source ~/.bash_profile
