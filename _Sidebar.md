@@ -1,2 +1,0 @@
-- [Overview](API)
-- [Observables](Observables)
