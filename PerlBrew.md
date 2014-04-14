@@ -1,4 +1,4 @@
-Using the latest version of perl can drastically improve performance. This is not required, but recommended. [Perlbrew](http://perlbrew.pl/Perlbrew-In-Shell-Scripts.html) will compile the latest version of perl on your system, the process takes anywhere from 15-45min depending on system resources.
+Using the latest version of perl can drastically improve performance. This is not required, but highly recommended. [Perlbrew](http://perlbrew.pl/Perlbrew-In-Shell-Scripts.html) will compile the latest version of perl on your system, the process takes anywhere from 15-45min depending on system resources.
 ```
 #!/bin/bash
 
