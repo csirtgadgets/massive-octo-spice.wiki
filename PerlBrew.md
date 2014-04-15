@@ -32,11 +32,6 @@ PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew init
 . ${PERLBREW_ROOT}/etc/bashrc
 PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew install -v ${PERL_VERSION} -n -Dusethreads
 PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew install-cpanm
-```
 
-Configure Environment
-==
-```
-$ echo "source ${PERLBREW_ROOT}/etc/bashrc" >> ${HOME}/.profile
-$ source ~/.profile
+echo "source ${PERLBREW_ROOT}/etc/bashrc" >> ${HOME}/.profile
 ```
