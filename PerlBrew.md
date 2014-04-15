@@ -1,6 +1,6 @@
 Using the latest version of perl can drastically improve performance. This is not required, but highly recommended. [Perlbrew](http://perlbrew.pl/Perlbrew-In-Shell-Scripts.html) will compile the latest version of perl on your system, the process takes anywhere from 15-45min depending on system resources.
 
-CommandLine
+via CommandLine
 ==
 ```
 $ curl -L http://cpanmin.us | perl - --sudo App::cpanminus
@@ -14,7 +14,7 @@ $ echo "export PERLBREW_ROOT=/opt/perl5" >> ~/.profile
 $ echo 'source ${PERLBREW_ROOT}/etc/bashrc' >> ~/.profile
 ```
 
-Script
+via Bash
 ==
 ```
 #!/bin/bash
