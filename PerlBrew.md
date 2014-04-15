@@ -1,5 +1,19 @@
 Using the latest version of perl can drastically improve performance. This is not required, but highly recommended. [Perlbrew](http://perlbrew.pl/Perlbrew-In-Shell-Scripts.html) will compile the latest version of perl on your system, the process takes anywhere from 15-45min depending on system resources.
 
+CommandLine
+==
+```
+$ curl -L http://cpanmin.us | perl - --sudo App::cpanminus
+$ export PERLBREW_ROOT=/opt/perl5/perlbrew
+$ cpanm -n -f -q App::perlbrew
+$ perlbrew init
+$ source $PERLBREW_ROOT/etc/bashrc
+$ perlbrew install -v 5.18.2 -n -Dusethreads
+$ perlbrew install-cpanm
+$ echo "export PERLBREW_ROOT=/opt/perl5" >> ~/.profile
+$ echo 'source ${PERLBREW_ROOT}/etc/bashrc' >> ~/.profile
+```
+
 Script
 ==
 ```
@@ -10,6 +24,7 @@ set -e
 PERL_VERSION=perl-5.18.2
 PERLBREW_ROOT=/opt/perl5/perlbrew
 
+curl -L http://cpanmin.us | perl - --sudo App::cpanminus
 cpanm -n -f -q App::perlbrew
 
 PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew init
@@ -19,9 +34,9 @@ PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew install -v ${PERL_VERSION} -n -Dusethrea
 PERLBREW_ROOT=${PERLBREW_ROOT} perlbrew install-cpanm
 ```
 
-Environment
+Configure Environment
 ==
 ```
-$ echo "source ${PERLBREW_ROOT}/etc/bashrc" >> ${HOME}/.bash_profile
-$ source ~/.bash_profile
+$ echo "source ${PERLBREW_ROOT}/etc/bashrc" >> ${HOME}/.profile
+$ source ~/.profile
 ```
