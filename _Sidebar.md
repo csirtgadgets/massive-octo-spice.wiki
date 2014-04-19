@@ -1,3 +1,3 @@
-* [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
+* [Bind](Bind)
 * [PerlBrew](https://github.com/csirtgadgets/massive-octo-spice/wiki/PerlBrew)
 * [Kibana](https://github.com/csirtgadgets/massive-octo-spice/wiki/Kibana)
