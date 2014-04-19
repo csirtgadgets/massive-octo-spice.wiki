@@ -1,3 +1,4 @@
+![so your managers can understand this.](https://cloud.githubusercontent.com/assets/474878/2748630/59642a20-c7cd-11e3-8ae6-fb6d3408b453.png)
 Install
 ===
 _(debian based example)_
