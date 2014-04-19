@@ -1,5 +1,5 @@
-* [Master/README](blob/master/README.md)
-* [Develop/README](blob/develop/README.md)
+* [Master/README](https://github.com/csirtgadgets/massive-octo-spice/blob/master/README.md)
+* [Develop/README](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/README.md)
 * [Bind](wiki/Bind)
 * [PerlBrew](wiki/PerlBrew)
 * [Kibana](wiki/Kibana)
