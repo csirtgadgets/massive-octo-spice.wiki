@@ -1,5 +1,6 @@
 Prerequisites:
 ===
+* use the [debian prep script](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/prep/debian.sh) as a guide.
 * Make sure [Elastic Search](http://www.elasticsearch.org/overview/elasticsearch/) is [installed, configured and started](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup.html).
 
 Configure
