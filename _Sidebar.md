@@ -1,5 +1,2 @@
-* [Master/README](https://github.com/csirtgadgets/massive-octo-spice/blob/master/README.md)
-* [Develop/README](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/README.md)
-* [Bind](wiki/Bind)
-* [PerlBrew](wiki/PerlBrew)
-* [Kibana](wiki/Kibana)
+* [Install](wiki/Install)
+* [Client Install](wiki/Install)
