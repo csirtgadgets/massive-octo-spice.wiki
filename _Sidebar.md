@@ -1,4 +1,3 @@
-* [FAQ](FAQ)
 * [Install](Install)
   * [Source](InstallSource)
   * [Distro](InstallDistro)
@@ -6,3 +5,4 @@
 * [Kibana](Kibana)
 * Extras
   * [PerlBrew](PerlBrew)
+* [FAQ](FAQ)
