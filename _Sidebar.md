@@ -1,7 +1,7 @@
-* [Install](wiki/Install)
+* [Install](Install)
   * [Source](InstallSource)
   * [Ubuntu](InstallUbuntu)
 * [Kibana](Kibana)
-* [FAQ](wiki/FAQ)
+* [FAQ](FAQ)
 * Extra
   * [PerlBrew](PerlBrew)
