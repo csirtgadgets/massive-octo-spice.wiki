@@ -6,9 +6,11 @@ In theory any current Unix/Linux operating system should be able to run CIF. The
 
 **non 'LTS' type distro's, eg: release cycles less than 18months, Fedora, non-LTS ubuntu, etc... are even less supported**
 
-* (unstable) [Debian](http://csirtgadgets.org/contribute)
-* (unstable) [Ubuntu](https://launchpad.net/~cif)
-* (unstable) [CentOS](http://csirtgadgets.org/contribute)
-* (unstable) [RHEL](http://csirtgadgets.org/contribute)
-* (unstable) [FreeBSD](http://csirtgadgets.org/contribute)
-* (unstable) [OSX](http://csirtgadgets.org/contribute)
+Contributions [welcome!](http://csirtgadgets.org/contribute).
+
+* (unstable) [Debian]
+* (unstable) [Ubuntu](InstallDistroUbuntu)
+* (unstable) [CentOS]
+* (unstable) [RHEL]
+* (unstable) [FreeBSD]
+* (unstable) [OSX]
