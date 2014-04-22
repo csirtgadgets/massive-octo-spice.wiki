@@ -4,5 +4,5 @@
 * [Bind](Bind)
 * [Kibana](Kibana)
 * [FAQ](FAQ)
-* Extra
+* Extras
   * [PerlBrew](PerlBrew)
