@@ -4,4 +4,4 @@
 * [Kibana](wiki/Kibana)
 * [FAQ](wiki/FAQ)
 * Extra
-  * [PerlBrew](wiki/PerlBrew)
+  * [PerlBrew](PerlBrew)
