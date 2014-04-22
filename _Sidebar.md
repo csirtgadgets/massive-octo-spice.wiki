@@ -3,5 +3,5 @@
   * [Ubuntu](wiki/InstallUbuntu)
 * [Kibana](wiki/Kibana)
 * [FAQ](wiki/FAQ)
-* [Extra]
+* Extra
   * [PerlBrew](wiki/PerlBrew)
