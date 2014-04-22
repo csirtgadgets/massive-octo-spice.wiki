@@ -1,6 +1,6 @@
 * [Install](Install)
   * [Source](InstallSource)
-  * [Ubuntu](InstallUbuntu)
+  * [Distro](InstallDistro)
 * [Kibana](Kibana)
 * [FAQ](FAQ)
 * Extra
