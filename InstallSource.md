@@ -1,5 +1,3 @@
-From Source
-==
 Prerequisites:
 ===
 * Make sure [Elastic Search](http://www.elasticsearch.org/overview/elasticsearch/) is [installed, configured and started](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup.html).
