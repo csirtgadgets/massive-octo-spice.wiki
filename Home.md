@@ -1,1 +1,1 @@
-Coming Soon.
+see [Install Wiki](wiki/Install)
