@@ -1,0 +1,1 @@
+see the [Ubuntu Guide](PlatformUbuntu12).
