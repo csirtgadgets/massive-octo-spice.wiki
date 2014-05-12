@@ -1,6 +1,6 @@
 * [Home](Home)
- * [FAQ](FAQ)
  * [QuickStart](QuickStart)
  * [Platform Guides](PlatformGuides)
+* [FAQ](FAQ)
 * [Integration Guides](IntegrationGuides)
 * [Development](API)
