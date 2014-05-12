@@ -16,6 +16,5 @@ This contrib script will work instead of a traditional PPA, it sets up:
 1. [Configure Bind](Bind)
 1. test [cif-router](TestRouter)
 1. test [cif-smrt](TestSmrt)
-1. test [cif client](TestClient) connectivity
 1. start cif-router with ``sudo service cif-router start``
 1. start cif-smrt with ``sudo service cif-smrt start``
