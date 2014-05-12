@@ -6,11 +6,11 @@ In theory any current Unix/Linux operating system should be able to run CIF. The
 
 **non 'LTS' type distro's, eg: release cycles less than 18months, Fedora, non-LTS ubuntu, etc... are even less supported**
 
-Contributions [welcome!](http://csirtgadgets.org/contribute).
+Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issues/new).
 
-* (unstable) [Debian]
-* (unstable) [Ubuntu](InstallDistroUbuntu)
-* (unstable) [CentOS]
-* (unstable) [RHEL]
-* (unstable) [FreeBSD]
-* (unstable) [OSX]
+* [Debian]
+* [Ubuntu](PlatformUbuntu)
+* [CentOS]
+* [RHEL]
+* [FreeBSD]
+* [OSX]
