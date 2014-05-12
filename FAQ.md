@@ -1,4 +1,9 @@
-## Pre Releases
+## Table of Contents
+[Pre-Releases](#pre-releases)  
+[DNS Warnings](#dns-warnings)  
+[Working with Perl](#working-with-perl)  
+
+## Pre-Releases
 
 **Alpha / Beta releases should be considered HIGHLY UNSTABLE and not to be used in production environments. It's very likely you'll get little / no support if something breaks. USE AT YOUR OWN RISK!**  
 
