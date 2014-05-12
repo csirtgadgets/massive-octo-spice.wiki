@@ -1,6 +1,6 @@
 1. modify /etc/bind/named.conf.options to point at public-dns
 
-    ```
+    ```bash
     options {
         ...
         forward only;  
@@ -14,7 +14,7 @@
 
 1. verify /etc/bind/named.conf.local
 
-    ```
+    ```bash
     // bypass any forwarders
 
     zone "cymru.com" {
@@ -38,7 +38,7 @@
 1. reload bind
 1. verify bind is working properly
 
-    ```
+    ```bash
     $ dig ns1.google.com
     ```
 
