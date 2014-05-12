@@ -1,7 +1,7 @@
 * [Home](Home)
 * Installation
-  * [From Source](InstallSource)
-  * [From Distro](InstallDistro)
+  * [QuickStart](QuickStart)
+  * [Platform Guides](PlatformGuides)
 * Help
   * [FAQ](FAQ)
 * Development
