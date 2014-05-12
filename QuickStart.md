@@ -1,15 +1,17 @@
 ## QuickStart
-
 ### Prerequisites:
+#### Operating Environment
 * use the [debian prep script](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/contrib/debian/debian.sh) as a guide.
 * Make sure [Elastic Search](http://www.elasticsearch.org/overview/elasticsearch/) is [installed, configured and started](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup.html).
 * configure [bind](Bind) appropriately
 
+#### GeoIP
+Maxmind GeoIP is disabled by default, by appending the ``--enable-geoip`` flag, the ``GeoLite2-Country.mmdb``  will be downloaded and installed (requires network access to maxmind.com).
 ### Configure
 1. configure and install:
 
     ```bash
-    $ ./configure --prefix=/opt/cif
+    $ ./configure --prefix=/opt/cif --enable-geoip
     $ make
     $ sudo make deps
     $ make test
