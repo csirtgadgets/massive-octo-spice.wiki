@@ -1,5 +1,5 @@
 # Overview
-This contrib script will work instead of a traditional PPA, it sets up:  
+This contrib script will work instead of a traditional PPA (which is currently a [todo](https://github.com/csirtgadgets/massive-octo-spice/issues/24)), it sets up:  
  * apt-get repo's
  * elasticsearch
  * zeromq
