@@ -8,7 +8,7 @@
 ### Configure
 1. configure and install:
 
-    ```
+    ```bash
     $ ./configure --prefix=/opt/cif
     $ make
     $ sudo make deps
@@ -20,7 +20,7 @@
 
 1. configure your environment:
 
-    ```
+    ```bash
     $ echo "PATH=/opt/cif/bin:$PATH" >> ~/.profile
     $ source ~/.profile
     $ cif -h
@@ -36,7 +36,7 @@
 ### Router
 
 1. test that the router is working:
-    ```
+    ```bash
     $ sudo -u cif /opt/cif/bin/cif-router -d
     [2014-04-19T15:41:04,481Z][INFO]: frontend started on: tcp://*:4961
     [2014-04-19T15:41:04,486Z][INFO]: publisher started on: tcp://*:4963
@@ -46,12 +46,12 @@
 
 1. start the router as daemon:
 
-    ```
+    ```bash
     $ sudo -u cif /opt/cif/bin/cif-router -D start
     ```
 1. test connectivity to the router:
 
-    ```
+    ```bash
     $ cif -p
     pinging: tcp://localhost:4961...
     roundtrip: 0.332042 ms
@@ -65,7 +65,7 @@
 
 1. do a cif-smrt initial test run:
 
-    ```
+    ```bash
     $ sudo -u cif cif-smrt --randomstart 0 --consolemode -d -r /opt/cif/etc/rules/default
     [2014-04-19T16:00:51,868Z][INFO]: cleaning up tmp...
     [2014-04-19T16:00:52,012Z][INFO]: generating ping request...
@@ -84,7 +84,7 @@
 
 1. start cif-smrt daemon:
 
-  ```
+  ```bash
   $ sudo /opt/cif/bin/cif-smrt -D start
   ```
   
