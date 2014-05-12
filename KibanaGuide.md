@@ -6,7 +6,7 @@ _(debian based example)_
 1. run the prep script from the source directory. This will download, install and configure nginx, kibana and the default CIF dashboard.
 
   ```
-  $ sudo prep/debian_kibana.sh
+  $ sudo contrib/kibana_debian.sh
   ```
 1. point a browser at: ``http://localhost/kibana``
 
