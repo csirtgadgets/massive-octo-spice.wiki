@@ -12,7 +12,7 @@ Maxmind GeoIP is disabled by default, by appending the ``--enable-geoip`` flag, 
 
     ```bash
     $ ./configure --prefix=/opt/cif --enable-geoip --with-user=cif \
-      --with-group=cif
+    --with-group=cif
     $ make
     $ sudo make deps
     $ make test
