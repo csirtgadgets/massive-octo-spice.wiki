@@ -1,4 +1,3 @@
-***
 1. modify /etc/bind/named.conf.options to point at public-dns
 
     ```
