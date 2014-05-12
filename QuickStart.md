@@ -16,7 +16,7 @@ Maxmind GeoIP is disabled by default, by appending the ``--enable-geoip`` flag, 
     $ sudo make deps
     $ make test
     $ sudo make install
-    $ sudo make fix-perms
+    $ sudo make fixperms
     $ make es-init
     ```
 
@@ -31,7 +31,7 @@ Maxmind GeoIP is disabled by default, by appending the ``--enable-geoip`` flag, 
     notes:  
     * ``sudo make deps`` could take upwards of 30min or more on slower systems  
     * ``make es-init`` should respond back with ``{"acknowledged":true}`` upon success  
-    * ``sudo fix-perms`` will default to the ``--with-user`` and ``--with-group`` and only affects ``${sysconfdir}/etc``
+    * ``sudo fixperms`` will default to the ``--with-user`` and ``--with-group`` and only affects ``${sysconfdir}/etc``
 
 ### Router
 
