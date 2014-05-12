@@ -1,5 +1,5 @@
 ## Table of Contents
-[Upgrade from v1](#upgrade-from-v1)
+[Upgrade from v1](#upgrade-from-v1)  
 [Pre-Releases](#pre-releases)  
 [DNS Warnings](#dns-warnings)  
 [Working with Perl](#working-with-perl)  
