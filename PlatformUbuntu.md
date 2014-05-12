@@ -4,7 +4,7 @@ This contrib script will work instead of a traditional PPA, it sets up:
  * elasticsearch
  * zeromq
  * most of the bind configuration
- * user/group: 'cif' and it's ~/profile
+ * user/group: `cif` and it's corresponding `~/.profile`
 
 # Setting up the Environment
 1. configure the environment
