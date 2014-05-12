@@ -1,4 +1,4 @@
-From Distribution
+Platform Guides
 ===
 Ubuntu LTS is the operating system in which CIF is developed against and is the most commonly used. RHEL and CentOS are a derivative is the second most common platform used by the community, but lags in community support.
 
