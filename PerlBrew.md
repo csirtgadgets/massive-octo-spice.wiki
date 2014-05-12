@@ -2,7 +2,7 @@ Using the latest version of perl can drastically improve performance. This is no
 
 via CommandLine
 ==
-```
+```bash
 $ curl -L http://cpanmin.us | perl - --sudo App::cpanminus
 $ export PERLBREW_ROOT=/opt/perl5/perlbrew
 $ cpanm -n -f -q App::perlbrew
@@ -16,7 +16,7 @@ $ echo 'source ${PERLBREW_ROOT}/etc/bashrc' >> ~/.profile
 
 via Bash
 ==
-```
+```bash
 #!/bin/bash
 
 set -e
