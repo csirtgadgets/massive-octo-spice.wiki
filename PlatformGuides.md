@@ -8,5 +8,5 @@ Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issu
 
 * [Debian 7x](PlatformDebian7x)
 * [Ubuntu 12](PlatformUbuntu12)
-* [Ubuntu 14(PlatformUbuntu14)
+* [Ubuntu 14](PlatformUbuntu14)
 * [CentOS 6](PlatformCentos6)
