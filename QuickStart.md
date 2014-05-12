@@ -35,7 +35,7 @@
 
 ### Router
 
-1. test that the router is working:
+1. test that the router works properly:
     ```bash
     $ sudo -u cif /opt/cif/bin/cif-router -d
     [2014-04-19T15:41:04,481Z][INFO]: frontend started on: tcp://*:4961
@@ -49,7 +49,7 @@
     ```bash
     $ sudo -u cif /opt/cif/bin/cif-router -D start
     ```
-1. test connectivity to the router:
+1. test connectivity to the router using the client `ping` flag:
 
     ```bash
     $ cif -p
