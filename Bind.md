@@ -1,3 +1,4 @@
+# Bind Forwarding
 1. modify /etc/bind/named.conf.options to point at public-dns
 
     ```bash
@@ -12,6 +13,7 @@
     };
     ```
 
+# Forwarder Whitelisting
 1. verify /etc/bind/named.conf.local
 
     ```bash
@@ -35,6 +37,8 @@
         forwarders { };
     };
     ```
+
+# Bind Testing
 1. reload bind
 1. verify bind is working properly
 
