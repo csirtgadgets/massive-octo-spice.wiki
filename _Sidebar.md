@@ -2,6 +2,7 @@
 * Installation
   * [QuickStart](QuickStart)
   * [Platform Guides](PlatformGuides)
+* [Integration Guides](IntegrationGuides)
 * Help
   * [FAQ](FAQ)
 * Development
