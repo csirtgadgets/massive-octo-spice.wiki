@@ -1,11 +1,11 @@
-Prerequisites:
-===
+## QuickStart
+
+### Prerequisites:
 * use the [debian prep script](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/prep/debian.sh) as a guide.
 * Make sure [Elastic Search](http://www.elasticsearch.org/overview/elasticsearch/) is [installed, configured and started](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup.html).
 * configure [bind](Bind) appropriately
 
-Configure
-===
+### Configure
 1. configure and install:
 
     ```
@@ -33,8 +33,8 @@ Configure
     * ``make es-init`` should respond back with ``{"acknowledged":true}`` upon success  
     * ``sudo fix-perms`` will default to the ``--with-user`` and ``--with-group`` and only affects ``${sysconfdir}/etc``
 
-Router
-===
+### Router
+
 1. test that the router is working:
     ```
     $ sudo -u cif /opt/cif/bin/cif-router -d
@@ -61,8 +61,8 @@ Router
     done...
     ```
 
-Smrt
-===
+### Smrt
+
 1. do a cif-smrt initial test run:
 
     ```
@@ -91,6 +91,6 @@ Smrt
     notes:  
     * cif-smrt will not start right away, it will randomly start it's first pull sometime in the following 30min period and then continue randomly every hour after that. 
 
-Kibana
-==
+## Kibana
+
 Install [Kibana](https://github.com/csirtgadgets/massive-octo-spice/wiki/Kibana) to get some basic, customizable dashboards.
