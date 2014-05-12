@@ -13,7 +13,7 @@ This contrib script will work instead of a traditional PPA, it sets up:
     $ cd contrib/debian
     $ sudo ./debian.sh
     ```
-1. finish [configuring bind](Bind)
+1. finish [configuring the bind forwarders](Bind)
 1. test [cif-router](TestRouter)
 1. test [cif-smrt](TestSmrt)
 1. start cif-router with ``sudo service cif-router start``
