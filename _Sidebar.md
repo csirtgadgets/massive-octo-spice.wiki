@@ -1,5 +1,5 @@
 * [Home](Home)
- * [QuickStart](QuickStart)
+ * [Quick Start](QuickStart)
  * [Platform Guides](PlatformGuides)
 * [FAQ](FAQ)
 * [Integration Guides](IntegrationGuides)
