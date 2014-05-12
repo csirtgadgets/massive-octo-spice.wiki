@@ -1,7 +1,11 @@
 ## Table of Contents
+[Upgrade from v1](#upgrade-from-v1)
 [Pre-Releases](#pre-releases)  
 [DNS Warnings](#dns-warnings)  
 [Working with Perl](#working-with-perl)  
+
+## Upgrade from v1
+There is currently no upgrade path from v1 to v2.
 
 ## Pre-Releases
 
