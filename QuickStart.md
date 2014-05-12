@@ -53,3 +53,6 @@ Maxmind GeoIP is disabled by default, by appending the ``--enable-geoip`` flag, 
   
     notes:  
     * cif-smrt will not start right away, it will randomly start it's first pull sometime in the following 30min period and then continue randomly every hour after that. 
+
+## Integration Guides
+From here, check out our [Integration Guides](IntegrationGuides) to get moving!
