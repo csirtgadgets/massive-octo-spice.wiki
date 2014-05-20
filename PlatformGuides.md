@@ -6,6 +6,11 @@ Ubuntu LTS is the operating system in which CIF is developed against and is the 
 
 Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issues/new).
 
+## Client SDK's
+* [Ubuntu12](SDKUbuntu12)
+* [Ubuntu14](SDKUbuntu14)
+
+## Router Installations
 * [Ubuntu 12](PlatformUbuntu12)
 * [Ubuntu 14](PlatformUbuntu14)
 * [CentOS 6](PlatformCentos6)
