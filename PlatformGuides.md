@@ -10,10 +10,7 @@ Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issu
 ## Routers
 * [Ubuntu 12](PlatformUbuntu12)
 * [Ubuntu 14](PlatformUbuntu14)
-* [CentOS 6](PlatformCentos6)
-* [RHEL](PlatformRHEL)
-* [FreeBSD 10](PlatformFreeBSD10)
-* [MacPorts](PlatformMacPorts)
+* [CentOS 6](PlatformCentos6) _TBD_
 
 #### Fine Print
 **bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, normal ubuntu, etc...) are highly discouraged and are generally not supported**
