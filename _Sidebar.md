@@ -1,7 +1,7 @@
 * [Home](Home)
  * [Quick Start](QuickStart)
  * [Platform Guides](PlatformGuides)
- * [SDKs](SDK)
+ * [Client SDKs](SDK)
 * [FAQ](FAQ)
 * [Integration Guides](IntegrationGuides)
 * [Development](API)
