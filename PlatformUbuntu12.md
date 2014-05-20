@@ -8,6 +8,7 @@ $ sudo apt-get install -y curl cpanminus build-essential
 $ sudo cpanm --self-upgrade Regexp::Common http://search.cpan.org/CPAN/authors/id/S/SH/SHERZODR/Config-Simple-4.59.tar.gz
 $ ./configure --enable-geoip --sysconfdir=/etc/cif --localstatedir=/var --prefix=/opt/cif
 $ sudo make ubuntu12
+$ sudo service elasticsearch start
 $ make && sudo make deps
 $ make test
 $ sudo make install
