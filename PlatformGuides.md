@@ -9,7 +9,7 @@ Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issu
 * [Ubuntu12](SDKUbuntu12)
 * [Ubuntu14](SDKUbuntu14)
 
-## Router Installations
+## Routers
 * [Ubuntu 12](PlatformUbuntu12)
 * [Ubuntu 14](PlatformUbuntu14)
 * [CentOS 6](PlatformCentos6)
