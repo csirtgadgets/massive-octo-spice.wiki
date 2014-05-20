@@ -2,6 +2,7 @@
  * [Quick Start](QuickStart)
  * [Platform Guides](PlatformGuides)
  * [Client SDKs](SDK)
+ * [Kibana Guide](KibanaGuide)
 * [FAQ](FAQ)
 * [Integration Guides](IntegrationGuides)
 * [Development](API)
