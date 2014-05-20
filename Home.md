@@ -1,8 +1,8 @@
 ## Getting Started
 
 * [FAQ](FAQ)
-* [Quick Start from Source](QuickStart)
 * [Platform Guides](PlatformGuides)
+* [Quick Start from Source](QuickStart)
 
 ## Platform Requirements
 ### Small Instance
