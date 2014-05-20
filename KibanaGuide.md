@@ -11,7 +11,7 @@ Since CIF is built upon [ElasticSearch](http://elasticsearch.org), Kibana can be
 1. copy the demo CIF dashboard  
 
  ```bash
- $ sudo cp contrib/router/kibana-dashboard.json /var/www/kibana/app/dashboards/cif.json
+ $ sudo cp contrib/kibana-dashboard.json /var/www/kibana/app/dashboards/cif.json
  $ sudo chown -R www-data:www-data /var/www/kibana/app/dashbards/cif.json
  ```
 
