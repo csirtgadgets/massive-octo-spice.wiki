@@ -11,3 +11,4 @@ These are just references, none of these projects are in any way affiliated with
 
 * [Splunk SDKs](https://github.com/splunk/?query=sdk)
 * [PayPal SDKs](https://github.com/paypal?query=sdk)
+* [ElasticSearch SDKs](https://github.com/elasticsearch/?query=lang)
