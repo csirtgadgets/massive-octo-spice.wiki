@@ -7,8 +7,6 @@ This contrib script will work instead of a traditional PPA, it sets up:
  * user/group: `cif` and it's corresponding `~/.profile`
 
 ## Setting up the Environment
-1. configure the environment
-
     ```bash
     $ ./configure --sysconfdir=/etc/cif --localstatedir=/var/cif --prefix=/opt/cif
     $ ( cd contrib/platforms/debian && sudo ./debian.sh )
