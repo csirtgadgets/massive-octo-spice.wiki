@@ -10,7 +10,7 @@ This contrib script will work instead of a traditional PPA, it sets up:
 1. configure the environment
 
     ```bash
-    $ cd contrib/debian
+    $ cd contrib/platforms/debian
     $ sudo ./debian.sh
     ```
 
