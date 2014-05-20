@@ -10,8 +10,12 @@ This contrib script will work instead of a traditional PPA, it sets up:
 1. configure the environment
 
     ```bash
-    $ cd contrib/platforms/debian
-    $ sudo ./debian.sh
+    $ ./configure --sysconfdir=/etc/cif --localstatedir=/var/cif --prefix=/opt/cif
+    $ ( cd contrib/platforms/debian && sudo ./debian.sh )
+    $ make && sudo make deps
+    $ make test
+    $ sudo make install
+    $ sudo make fixperms
     ```
 
 ## Bind Interface
