@@ -12,4 +12,4 @@ Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issu
 * [Ubuntu14](SDKUbuntu14)
 
 ##### Fine Print
-**bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, normal ubuntu, etc...) are highly discouraged and are generally not supported**
+_bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, normal ubuntu, etc...) are highly discouraged and are generally not supported_
