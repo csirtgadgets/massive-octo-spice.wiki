@@ -11,7 +11,7 @@ This contrib script will work instead of a traditional PPA, it sets up:
 ```bash
 $ sudo apt-get install -y curl cpanminus build-essential
 $ sudo cpanm --self-upgrade
-$ sudo cpanm http://search.cpan.org/CPAN/authors/id/S/SH/SHERZODR/Config-Simple-4.59.tar.gz
+$ sudo cpanm Regexp::Common http://search.cpan.org/CPAN/authors/id/S/SH/SHERZODR/Config-Simple-4.59.tar.gz
 $ ./configure --sysconfdir=/etc/cif --localstatedir=/var --prefix=/opt/cif
 $ make ubuntu12
 $ make && sudo make deps
