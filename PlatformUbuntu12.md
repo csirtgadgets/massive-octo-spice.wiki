@@ -9,7 +9,7 @@ This contrib script will work instead of a traditional PPA, it sets up:
 ## Setting up the Environment  
 
 ```bash
-$ sudo apt-get install curl cpanminus
+$ sudo apt-get install -y curl cpanminus
 $ sudo cpanm --self-upgrade
 $ sudo cpanm http://search.cpan.org/CPAN/authors/id/S/SH/SHERZODR/Config-Simple-4.59.tar.gz
 $ ./configure --sysconfdir=/etc/cif --localstatedir=/var --prefix=/opt/cif
