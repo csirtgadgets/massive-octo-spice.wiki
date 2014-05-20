@@ -15,5 +15,8 @@ Since CIF is built upon [ElasticSearch](http://elasticsearch.org), Kibana can be
  $ sudo chown -R www-data:www-data /var/www/kibana/app/dashbards/cif.json
  ```
 
+## Notes
+* Make sure the permissions are correct for ``/var/www/kibana``
+
 ## References
 * http://www.ragingcomputer.com/2014/02/securing-elasticsearch-kibana-with-nginx
