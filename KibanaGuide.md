@@ -17,6 +17,18 @@ Since CIF is built upon [ElasticSearch](http://elasticsearch.org), Kibana can be
 
 ## Notes
 * Make sure the permissions are correct for ``/var/www/kibana``
+* If you're using apache, make sure mod-proxy is enabled (ubuntu: ``libapache2-mod-proxy-html``)
+* with apache, this can be included in ``sites-enabled/default-ssl`` as an ``Include`` directive to ``/etc/apache2/kibana.conf`` where the [sample apache config](https://github.com/elasticsearch/kibana/blob/master/sample/apache_ldap.conf) can be placed.  
+
+ ```apache
+<VirtualHost *:80>
+    ServerAdmin webmaster@localhost
+    Include /etc/apache2/cif.conf
+    Include /etc/apache2/kibana.conf
+
+    DocumentRoot /var/www
+    ...
+ ```
 
 ## References
 * http://www.ragingcomputer.com/2014/02/securing-elasticsearch-kibana-with-nginx
