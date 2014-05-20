@@ -1,10 +1,5 @@
 # Overview
-This contrib script will work instead of a traditional PPA, it sets up:  
- * apt-get repo's
- * elasticsearch
- * zeromq
- * most of the bind configuration
- * user/group: `cif` and it's corresponding `~/.profile`
+This installation generally takes 15-30min on hardware with more than 4 cores. This is due to the CPAN dependencies that are being compiled and tested. Someday maybe someone will contrib a PPA... :+1: 
 
 ## Setting up the Environment  
 
