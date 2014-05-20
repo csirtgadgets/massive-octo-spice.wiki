@@ -7,7 +7,7 @@ Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/is
 [DNS Warnings](#dns-warnings)  
 
 ## Asking for help
-if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you ask the list, be sure to post the relevant information:
+if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/massive-octo-spice/issues/new) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
 
  * [SEARCH THE MAILING LIST] (https://groups.google.com/forum/?fromgroups#!forum/ci-framework), there's a lot of good info in there.
  * steps to reproduce the problem
