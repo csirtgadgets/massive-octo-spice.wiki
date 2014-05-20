@@ -13,7 +13,7 @@ $ sudo apt-get install -y curl cpanminus build-essential
 $ sudo cpanm --self-upgrade
 $ sudo cpanm http://search.cpan.org/CPAN/authors/id/S/SH/SHERZODR/Config-Simple-4.59.tar.gz
 $ ./configure --sysconfdir=/etc/cif --localstatedir=/var --prefix=/opt/cif
-$ ( cd contrib/platforms/debian && sudo ./debian.sh )
+$ ( cd hacking/platforms/debian && sudo ./debian.sh )
 $ make && sudo make deps
 $ make test
 $ sudo make install
