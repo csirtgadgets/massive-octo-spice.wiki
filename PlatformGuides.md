@@ -6,7 +6,6 @@ Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issu
 ## Routers
 * [Ubuntu 12](PlatformUbuntu12)
 * [Ubuntu 14](PlatformUbuntu14)
-* [CentOS 6](PlatformCentos6) _TBD_
 
 ## Client SDK's
 * [Ubuntu12](SDKUbuntu12)
