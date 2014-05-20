@@ -18,6 +18,7 @@ $ make && sudo make deps
 $ make test
 $ sudo make install
 $ sudo make fixperms-rules
+$ make elasticsearch
 ```
 
 ## Bind Interface
