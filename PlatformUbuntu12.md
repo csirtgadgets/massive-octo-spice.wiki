@@ -64,6 +64,7 @@ This contrib script will work instead of a traditional PPA, it sets up:
     ```
 
 ## Apache PSGI Interface
+Apache is the default configured gateway to ``cif-router``, other solutions such as [Nginx](PSGINginx) can also be used with a little different configuration.
 1. configure the default-ssl site  
     ```diff
     <IfModule mod_ssl.c>
