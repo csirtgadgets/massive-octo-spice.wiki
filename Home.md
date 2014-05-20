@@ -1,7 +1,7 @@
 ## Getting Started
 
 * [FAQ](FAQ)
-* [Quick Start](QuickStart)
+* [Quick Start from Source](QuickStart)
 * [Platform Guides](PlatformGuides)
 
 ## Platform Requirements
