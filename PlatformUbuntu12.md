@@ -10,7 +10,7 @@ This contrib script will work instead of a traditional PPA, it sets up:
 
 ```bash
 $ sudo apt-get install curl cpanminus
-$ sudo cpanm App::cpanminus
+$ sudo cpanm --self-upgrade
 $ ./configure --sysconfdir=/etc/cif --localstatedir=/var --prefix=/opt/cif
 $ ( cd contrib/platforms/debian && sudo ./debian.sh )
 $ make && sudo make deps
