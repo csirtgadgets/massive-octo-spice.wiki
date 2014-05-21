@@ -16,7 +16,7 @@ Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issu
 * at-least 500GB of free (after OS install) disk space
 * RAID + LVM knowledge
 
-# Platform Guides
+# Guides
 * (stable) [Ubuntu 12](PlatformUbuntu12)
 * (testing) [Ubuntu 14](PlatformUbuntu14)
 
