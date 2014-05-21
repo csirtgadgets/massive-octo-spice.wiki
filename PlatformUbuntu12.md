@@ -11,7 +11,7 @@ $ sudo make ubuntu12
 $ make && sudo make deps
 $ make test
 $ sudo make install
-$ sudo make fixperms-rules
+$ sudo make fixperms
 $ make elasticsearch
 ```
 
