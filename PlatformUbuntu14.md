@@ -2,96 +2,17 @@
 This installation generally takes 15-30min on hardware with more than 4 cores. This is due to the CPAN dependencies that are being compiled and tested. Someday maybe someone will contrib a PPA... :+1: 
 
 ## Setting up the Environment  
+Because @giovino is so awesome, the helper script will configure apache2, bind and install CIF to /opt/cif for you, as well as install any required CPAN dependencies too!
+
+If you find @giovino in the wild, buy him a beer.
 
 ```bash
-$ sudo apt-get install -y curl cpanminus build-essential
-$ sudo cpanm --self-upgrade
-$ sudo cpanm http://search.cpan.org/CPAN/authors/id/S/SH/SHERZODR/Config-Simple-4.59.tar.gz
-$ ./configure --sysconfdir=/etc/cif --localstatedir=/var --prefix=/opt/cif
-$ make ubuntu14
-$ make && sudo make deps
-$ make test
-$ sudo make install
-$ sudo make fixperms-rules
-$ make elasticsearch
+$ tar -zxvf cif-2.xx.xx.tar.gz
+$ cd cif-2.xx.xx
+$ sudo bash ./hacking/platforms/ubuntu/ubuntu14_helper.sh
 ```
-
-## Bind Interface
-### Bind Forwarding
-1. modify `/etc/bind/named.conf.options` to point at public-dns
-
-    ```bash
-    options {
-        ...
-        forward only;  
-        forwarders {  
-            8.8.8.8;  
-            8.8.4.4;
-        };
-        ...
-    };
-    ```
-
-### Forwarder Whitelisting
-1. verify `/etc/bind/named.conf.local`
-
-    ```bash
-    // bypass any forwarders
-
-    zone "cymru.com" {
-        forward only;
-        type forward;
-        forwarders { };
-    };
-
-    zone "zen.spamhaus.org" {
-        forward only;
-        type forward;
-        forwarders { };
-    };
-
-    zone "dbl.spamhaus.org" {
-        forward only;
-        type forward;
-        forwarders { };
-    };
-    ```
-
-### Bind Testing
-1. reload bind
-1. verify bind is working properly
-
-    ```bash
-    $ dig ns1.google.com
-    ```
-
-## Apache PSGI Interface
-Apache is the default configured gateway to ``cif-router``, other solutions such as [Nginx](PSGINginx) can also be used with a little different configuration.  
-
-1. configure the default-ssl site  
-    ```diff
-    <IfModule mod_ssl.c>
-    <VirtualHost _default_:443>
-        ServerAdmin webmaster@localhost
-    +   Include /etc/apache2/cif.conf
-
-        DocumentRoot /var/www
-        ...
-    ```  
-1. configure the api configuration  
-
-    ```apache
-    <Location "/api">
-        SetHandler perl-script
-        PerlResponseHandler Plack::Handler::Apache2
-        PerlSetVar psgi_app /opt/cif/bin/cif.psgi
-    </Location>
-    ```
-1. restart apache  
-
-  ```bash
-  service apache2 restart
-  ```
+### Notes
+* When it asks you what type of mail server you want setup, you can choose 'Internet', just make sure it's fire-walled appropriately and you re-configure it post install to match your local host policy.
 
 ## Testing
 ### Router
@@ -104,7 +25,7 @@ Apache is the default configured gateway to ``cif-router``, other solutions such
 1. test connectivity to the router 
  
   ```bash
-  $ curl -w "\n" -X GET 'http://localhost/api/_ping?token=1234'
+  $ curl -k -w "\n" -X GET 'https://localhost:443/api/_ping?token=1234'
   {"timestamp":[1400585768,265584]}
   ```
 
@@ -112,7 +33,7 @@ Apache is the default configured gateway to ``cif-router``, other solutions such
 1. perform an initial `cif-smrt` test run  
 
   ```bash
-  $ sudo -u cif cif-smrt --randomstart 0 --consolemode -d -r /opt/cif/etc/rules/default
+  $ sudo /opt/cif/bin/cif-smrt --testmode -d
   [2014-04-19T16:00:51,868Z][INFO]: cleaning up tmp...
   [2014-04-19T16:00:52,012Z][INFO]: generating ping request...
   [2014-04-19T16:00:52,077Z][INFO]: sending ping...
@@ -132,10 +53,3 @@ Apache is the default configured gateway to ``cif-router``, other solutions such
     ```bash
     $ sudo service cif-smrt start
     ```
-
-## References
-* http://www.spamhaus.org/zen
-* http://www.spamhaus.org/dbl
-* http://www.spamhaus.org/faq/answers.lasso?section=DNSBL%20Usage
-* http://www.team-cymru.org/Services/ip-to-asn.html
-* http://www.bind9.net/BIND-FAQ
