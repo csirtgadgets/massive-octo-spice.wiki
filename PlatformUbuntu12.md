@@ -53,10 +53,3 @@ $ sudo bash ./hacking/platforms/ubuntu/ubuntu12_helper.sh
     ```bash
     $ sudo service cif-smrt start
     ```
-
-## References
-* http://www.spamhaus.org/zen
-* http://www.spamhaus.org/dbl
-* http://www.spamhaus.org/faq/answers.lasso?section=DNSBL%20Usage
-* http://www.team-cymru.org/Services/ip-to-asn.html
-* http://www.bind9.net/BIND-FAQ
