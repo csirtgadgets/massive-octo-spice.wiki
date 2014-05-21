@@ -25,7 +25,7 @@ $ sudo bash ./hacking/platforms/ubuntu/ubuntu12_helper.sh
 1. test connectivity to the router 
  
   ```bash
-  $ curl -w "\n" -X GET 'http://localhost/api/_ping?token=1234'
+  $ curl -w "\n" -X GET 'https://localhost:443/api/_ping?token=1234'
   {"timestamp":[1400585768,265584]}
   ```
 
@@ -33,7 +33,7 @@ $ sudo bash ./hacking/platforms/ubuntu/ubuntu12_helper.sh
 1. perform an initial `cif-smrt` test run  
 
   ```bash
-  $ sudo -u cif cif-smrt --randomstart 0 --consolemode -d -r /opt/cif/etc/rules/default
+  $ sudo -u cif cif-smrt --testmode -d -r /opt/cif/etc/rules/default
   [2014-04-19T16:00:51,868Z][INFO]: cleaning up tmp...
   [2014-04-19T16:00:52,012Z][INFO]: generating ping request...
   [2014-04-19T16:00:52,077Z][INFO]: sending ping...
