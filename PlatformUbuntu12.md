@@ -2,6 +2,9 @@
 This installation generally takes 15-30min on hardware with more than 4 cores. This is due to the CPAN dependencies that are being compiled and tested. Someday maybe someone will contrib a PPA... :+1: 
 
 ## Setting up the Environment  
+Because @giovino is so awesome, the helper script will configure apache2, bind and install CIF to /opt/cif for you, as well as install any required CPAN dependencies too!
+
+If you find @giovino in the wild, buy him a beer.
 
 ```bash
 $ tar -zxvf cif-2.xx.xx.tar.gz
