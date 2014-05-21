@@ -32,3 +32,10 @@ There is currently no upgrade path from v1 to v2.
 ## DNS Warnings
 * this can be an EC2-like instance, but be ware of the network activity coming from the box, it could be flagged as malicious, check with your provider's policies
 * with post processing, these boxes make a lot of threaded DNS resoultion requests, make sure you understand your operating environment and work with your network team to address high volume dns queries
+
+### DNS References
+* http://www.spamhaus.org/zen
+* http://www.spamhaus.org/dbl
+* http://www.spamhaus.org/faq/answers.lasso?section=DNSBL%20Usage
+* http://www.team-cymru.org/Services/ip-to-asn.html
+* http://www.bind9.net/BIND-FAQ
