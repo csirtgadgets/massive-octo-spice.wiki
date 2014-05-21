@@ -4,15 +4,9 @@ This installation generally takes 15-30min on hardware with more than 4 cores. T
 ## Setting up the Environment  
 
 ```bash
-$ sudo apt-get install -y curl cpanminus build-essential
-$ sudo cpanm --self-upgrade Regexp::Common http://search.cpan.org/CPAN/authors/id/S/SH/SHERZODR/Config-Simple-4.59.tar.gz
-$ ./configure --enable-geoip --sysconfdir=/etc/cif --localstatedir=/var --prefix=/opt/cif
-$ sudo make ubuntu12
-$ make && sudo make deps
-$ make test
-$ sudo make install
-$ sudo make fixperms
-$ make elasticsearch
+$ tar -zxvf cif-2.xx.xx.tar.gz
+$ cd cif-2.xx.xx
+$ sudo bash ./hacking/platforms/ubuntu/ubuntu12_helper.sh
 ```
 
 ## Testing
