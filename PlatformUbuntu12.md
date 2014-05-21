@@ -25,7 +25,7 @@ $ sudo bash ./hacking/platforms/ubuntu/ubuntu12_helper.sh
 1. test connectivity to the router 
  
   ```bash
-  $ curl -w "\n" -X GET 'https://localhost:443/api/_ping?token=1234'
+  $ curl -k -w "\n" -X GET 'https://localhost:443/api/_ping?token=1234'
   {"timestamp":[1400585768,265584]}
   ```
 
