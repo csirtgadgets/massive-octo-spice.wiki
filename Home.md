@@ -1,10 +1,14 @@
 # Getting Started
-Ubuntu LTS is the operating system in which CIF is developed against and is the most commonly used. RHEL and CentOS are a derivative is the second most common platform used by the community, but lags in community support.
+Ubuntu LTS is the operating system in which CIF is developed against and is the most commonly used. RHEL and CentOS are a derivative is the second most common platform used by the community, but lags in community support. If you run into a problem, be sure to first checkout:
 
-* (stable) [Ubuntu 12](PlatformUbuntu12)
-* (testing) [Ubuntu 14](PlatformUbuntu14)
+ * [Known Issues](https://github.com/csirtgadgets/massive-octo-spice/issues?labels=bug&state=open)  
+ * [FAQ](FAQ)
 
-Contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issues/new).
+and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issues/new).
+
+### Guides
+ * (stable) [Ubuntu 12](PlatformUbuntu12)
+ * (testing) [Ubuntu 14](PlatformUbuntu14)
 
 ## Small Instance
 * an x86-64bit platform (vm or bare-metal)
