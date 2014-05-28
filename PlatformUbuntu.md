@@ -19,21 +19,12 @@ If you find @giovino in the wild, buy him a beer.
  * When it asks you what type of mail server you want setup, you can choose 'Internet', just make sure it's fire-walled appropriately and you re-configure it post install to match your local host policy.
 
 ## Testing
-### Router
-1. start cif-router  
-
-  ```bash
-  $ sudo service cif-router start
-  ```
-
 1. test connectivity to the router 
  
   ```bash
   $ curl -k -w "\n" -X GET 'https://localhost:443/api/_ping?token=1234'
   {"timestamp":[1400585768,265584]}
   ```
-
-### Smrt
 1. perform an initial `cif-smrt` test run  
 
   ```bash
