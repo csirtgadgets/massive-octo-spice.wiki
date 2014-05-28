@@ -6,13 +6,17 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
 
 If you find @giovino in the wild, buy him a beer.
 
-```bash
-$ tar -zxvf cif-2.xx.xx.tar.gz
-$ cd cif-2.xx.xx
-$ sudo bash ./hacking/platforms/easybutton.sh
-```
-### Notes
-* When it asks you what type of mail server you want setup, you can choose 'Internet', just make sure it's fire-walled appropriately and you re-configure it post install to match your local host policy.
+1. pull down [the latest stable release](https://github.com/csirtgadgets/massive-octo-spice/releases)
+1. mash the easybutton!
+
+  ```bash
+  $ tar -zxvf cif-2.xx.xx.tar.gz
+  $ cd cif-2.xx.xx
+  $ sudo bash ./hacking/platforms/easybutton.sh
+  ```
+
+## Notes
+ * When it asks you what type of mail server you want setup, you can choose 'Internet', just make sure it's fire-walled appropriately and you re-configure it post install to match your local host policy.
 
 ## Testing
 ### Router
