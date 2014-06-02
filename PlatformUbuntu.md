@@ -48,3 +48,4 @@ If you find @giovino in the wild, buy him a beer.
     ```bash
     $ sudo service cif-smrt start
     ```
+1. checkout [the SDK Guides](SDK) to setup a client.
