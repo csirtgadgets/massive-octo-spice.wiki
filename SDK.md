@@ -3,8 +3,8 @@ The Client SDKs (Software Development Kits) are meant to be a thin programming l
 
 If you would like to contribute to, or create a SDK in another langauge, see the [References](#references) section below for more ideas.
 
-* [Perl](https://github.com/csirtgadgets/cif-sdk-perl)
-* [Python](https://github.com/csirtgadgets/cif-sdk-python)
+* [Perl](https://github.com/csirtgadgets/cif-sdk-perl/releases)
+* [Python](https://github.com/csirtgadgets/cif-sdk-python/releases)
 
 # References
 These are just references, none of these projects are in any way affiliated with the CSIRT Gadgets Foundation or the CIF project.
