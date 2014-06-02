@@ -5,7 +5,7 @@ Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/is
 [Upgrade from v1](#upgrade-from-v1)  
 [Pre-Releases](#pre-releases)  
 [DNS Warnings](#dns-warnings)  
-[Where's the CIF Client](#cif-client)
+[Where's the CIF Client?](#cif-client)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/massive-octo-spice/issues/new) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
