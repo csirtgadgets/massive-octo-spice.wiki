@@ -6,6 +6,7 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
 
 If you find @giovino in the wild, buy him a beer.
 
+1. make sure you do a ``sudo apt-get update && sudo apt-get upgrade`` before starting, make sure everything at the OS level is up to date before starting.
 1. pull down [the latest stable release](https://github.com/csirtgadgets/massive-octo-spice/releases)
 1. mash the easybutton!
 
