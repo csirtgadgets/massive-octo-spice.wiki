@@ -16,9 +16,6 @@ If you would like to contribute to, or create a SDK in another language, see the
   ```bash
   cif -q example.com
   cif -q 1.2.3.4
-  cif -q peer/1.2.3.4
-  cif -q countrycode/ru
-  cif -q asn/1234
   ```
 
 ## Submit
