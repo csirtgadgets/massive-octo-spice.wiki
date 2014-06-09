@@ -13,7 +13,7 @@ If you find @giovino in the wild, buy him a beer.
  apt-get install build-essential automake autoconf
  git clone https://github.com/csirtgadgets/massive-octo-spice.git
  cd massive-octo-spice
- sh autogen
+ bash autogen.sh
  ```
 1. mash the easybutton!
 
