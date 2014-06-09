@@ -3,8 +3,8 @@ The SDKs (Software Development Kits) are meant to be a thin programming layer be
 
 If you would like to contribute to, or create a SDK in another language, see the [References](#references) section below for more ideas.
 
-* [Perl](https://github.com/csirtgadgets/cif-sdk-perl/releases)
-* [Python](https://github.com/csirtgadgets/cif-sdk-python/releases)
+* [Perl](https://github.com/csirtgadgets/cif-sdk-perl)
+* [Python](https://github.com/csirtgadgets/cif-sdk-python)
 
 # Examples
 ## Ping
