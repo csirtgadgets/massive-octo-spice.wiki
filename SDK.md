@@ -5,6 +5,7 @@ If you would like to contribute to, or create a SDK in another language, see the
 
 * [Perl](https://github.com/csirtgadgets/cif-sdk-perl)
 * [Python](https://github.com/csirtgadgets/cif-sdk-python)
+* [Ruby](https://github.com/csirtgadgets/rb-cif-sdk)
 
 # Examples
 ## Ping
