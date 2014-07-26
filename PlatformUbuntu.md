@@ -10,15 +10,16 @@ If you find @giovino in the wild, buy him a beer.
 1. pull down [the latest stable release](https://github.com/csirtgadgets/massive-octo-spice/releases) or pull the master:  
 
  ```bash
- sudo apt-get install -y build-essential automake autoconf git
- git clone https://github.com/csirtgadgets/massive-octo-spice.git
- cd massive-octo-spice
- bash autogen.sh
+ $ sudo apt-get update
+ $ sudo apt-get install -y build-essential automake autoconf git
+ $ git clone https://github.com/csirtgadgets/massive-octo-spice.git
+ $ cd massive-octo-spice
+ $ bash autogen.sh
  ```
 1. mash the easybutton!
 
   ```bash
-  sudo bash ./hacking/platforms/easybutton.sh
+  $ sudo bash ./hacking/platforms/easybutton.sh
   ```
 
 ## Notes
