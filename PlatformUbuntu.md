@@ -28,7 +28,7 @@ If you find @giovino in the wild, buy him a beer.
 1. test connectivity to the router 
  
   ```bash
-  $ curl -k -w "\n" -X GET 'https://localhost:443/v2/_ping?token=1234'
+  $ curl -k -w "\n" -X GET 'https://localhost:443/v2/ping?token=1234'
   {"timestamp":[1400585768,265584]}
   ```
 1. perform an initial `cif-smrt` test run  
