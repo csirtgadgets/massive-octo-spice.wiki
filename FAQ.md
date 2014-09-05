@@ -1,5 +1,5 @@
 ## Table of Contents
-Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/issues?labels=faq&state=closed)  
+Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/issues?labels=faq)  
 
 [Asking for help](#asking-for-help)  
 [Upgrade from v1](#upgrade-from-v1)  
