@@ -11,7 +11,7 @@ If you find @giovino in the wild, buy him a beer.
 
  ```bash
  $ sudo apt-get update && sudo apt-get install -y htop build-essential automake autoconf git
- $ git clone https://github.com/csirtgadgets/massive-octo-spice.git
+ $ git clone -b master https://github.com/csirtgadgets/massive-octo-spice.git
  $ cd massive-octo-spice
  $ bash autogen.sh
  ```
