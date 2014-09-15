@@ -11,6 +11,7 @@ If you would like to contribute to, or create a SDK in another language, see the
 ## Ping
   ```bash
   $ cif -p --remote 'https://localhost' -T 1234
+  $ cif -p --no-verify-ssl --remote 'https://localhost' -T 1234
   ```
 
 ## Search
@@ -21,8 +22,18 @@ If you would like to contribute to, or create a SDK in another language, see the
 
 ## Submit
  ```bash
-  echo "{'observable':'example.com','tlp':'amber', 'confidence':'65','provider':'me@me.com'}" | cif -R 'https://localhost/v2' -S -T 1234
+  echo "{'observable':'example.com','tlp':'amber', 'confidence':'65','provider':'me@me.com'}" | cif -R 'https://localhost' -S -T 1234
  ```
+
+# Sample Config [YAML]
+```yaml
+# ~/.cif
+client:
+  remote: https://localhost
+  token: 1234
+  no_verify_ssl: 1
+```
+
 # References
 These are just references, none of these projects are in any way affiliated with the CSIRT Gadgets Foundation or the CIF project.
 
