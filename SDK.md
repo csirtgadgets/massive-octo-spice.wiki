@@ -10,7 +10,7 @@ If you would like to contribute to, or create a SDK in another language, see the
 # Examples
 ## Ping
   ```bash
-  cif -p -R 'https://localhost/v2' -T 1234
+  cif -p --remote 'https://localhost' -T 1234
   ```
 
 ## Search
