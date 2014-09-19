@@ -4,7 +4,7 @@
 This installation generally takes 15-30min on hardware with more than 4 cores.
 
 ## Setting up the Environment  
-Because @giovino is so awesome, the helper script will configure apache2, bind and install CIF to /opt/cif for you, as well as install any required CPAN dependencies too!
+Because @giovino is so awesome, the helper script will configure apache2, bind and install CIF to /opt/cif for you, as well as install any required dependencies too!
 
 1. Update your environment, pull down the master and bash the easy-button!
 
