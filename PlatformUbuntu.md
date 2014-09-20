@@ -9,8 +9,7 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
 1. Update your environment, pull down the master and bash the easy-button!
 
  ```bash
- $ sudo apt-get update && sudo apt-get upgrade -y
- $ sudo apt-get install -y htop build-essential automake autoconf git
+ $ sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get install -y htop build-essential automake autoconf git
  $ git clone -b master https://github.com/csirtgadgets/massive-octo-spice.git
  $ cd massive-octo-spice
  $ bash autogen.sh
