@@ -13,7 +13,6 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
  $ bash autogen.sh
  $ sudo bash ./hacking/platforms/easybutton.sh
  ```
- **_note_**: When it asks you what type of mail server you want setup, you can choose 'Internet', just make sure it's fire-walled appropriately and you re-configure it post install to match your local host policy.
 
 ## Testing
 1. test connectivity to the router 
