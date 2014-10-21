@@ -46,4 +46,11 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
     ```bash
     $ sudo service cif-smrt start
     ```
-1. checkout [the SDK Guides](SDK) to setup a client.
+
+1. test out a query:
+
+  ```bash
+  $ cif --cc US -d --token 1234 --no-verify-ssl
+  $ cif --cc CN -d --token 1234 --no-verify-ssl
+  ```
+1. checkout [the SDK Guides](SDK) to setup a client locally.
