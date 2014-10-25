@@ -26,7 +26,7 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
 1. perform an initial `cif-smrt` test run  
 
   ```bash
-  $ sudo /opt/cif/bin/cif-smrt --testmode -d --token 1234 --no-verify-ssl
+  $ sudo /opt/cif/bin/cif-smrt --testmode -d
   [2014-10-21T15:17:10,668Z][INFO][main:322]: cleaning up tmp: /var/smrt/cache
 [2014-10-21T15:17:10,691Z][DEBUG][main:294]: id4.us - ssh
 [2014-10-21T15:17:10,691Z][INFO][main:295]: processing: /opt/cif/bin/cif-smrt -d -r /etc/cif/rules/default/1d4_us.yml -f ssh
