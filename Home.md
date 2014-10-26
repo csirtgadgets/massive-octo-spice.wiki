@@ -10,13 +10,13 @@ and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-
  * (stable) [Ubuntu 12/14 LTS](PlatformUbuntu)
 
 ## Small Instance
-* an x86-64bit platform (vm or bare-metal)
+* an x86-64bit platform
 * at-least 8GB ram
 * at-least 4 cores
 * at-least 100GB of free (after OS install) disk space
 
 ## Large Instance
-* an x86-64bit platform (bare-metal)
+* an x86-64bit platform
 * at-least 32GB ram
 * at-least 16 cores
 * at-least 500GB of free (after OS install) disk space
