@@ -31,7 +31,7 @@ If you would like to contribute to, or create a SDK in another language, see the
 client:
   remote: https://localhost
   token: 1234
-  no_verify_ssl: 1
+  no_verify_ssl: true
 ```
 
 # References
