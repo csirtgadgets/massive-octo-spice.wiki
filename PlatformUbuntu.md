@@ -51,7 +51,7 @@ _note: cif-smrt points to localhost:5000 to avoid dealing with the apache2 proxy
 1. test connectivity to the router 
  
   ```bash
-  $ cif -p --no-verify-ssl
+  $ cif -p
 roundtrip: 0.518286 ms
 roundtrip: 0.487317 ms
 roundtrip: 0.47499 ms
