@@ -1,3 +1,7 @@
+# IN THE PROCESS OF UPDATING DOC FOR ALPHA.6 PLZ CHECK BACK LATER
+
+***
+
 # Overview
 This installation generally takes 10-15min on hardware with more than 4 cores.
 
@@ -14,11 +18,27 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
  $ sudo bash ./hacking/platforms/easybutton.sh
  ```
 
+## Generating a token
+1. Generate a cif-smrt token:
+
+  ```bash
+  $ /opt/cif/bin/cif-tokens --username cif-smrt --write
+  ```
+1. configure /etc/cif/cif-smrt.yml
+
+  ```yaml
+  client:
+      remote: http://localhost:5000
+      token: xxxxxxxxxxxxxxxxxxxxxx
+  ```
+```bash
+$ /opt/cif/bin/cif-tokens --username me@example.com --new --read --write --admin
+```
 ## Testing
 1. test connectivity to the router 
  
   ```bash
-  $ curl -k -w "\n" -XGET 'https://localhost:443/ping?token=1234' -H "Accept: application/vnd.cif.v2+json"
+  $ curl -k -w "\n" -XGET 'https://localhost/ping' -H "Accept: application/vnd.cif.v2+json" -H "Authorization: Token token=XXXXXXXXXXXXXXXXXXXXX"
   {"timestamp":[1400585768,265584]}
   ```
   **_note_**: if you get something other than the resulting timestamp, first stop then re-start apache2 and try again.
