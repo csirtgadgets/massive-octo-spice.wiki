@@ -1,7 +1,3 @@
-# IN THE PROCESS OF UPDATING DOC FOR ALPHA.6 PLZ CHECK BACK LATER
-
-***
-
 # Overview
 This installation generally takes 10-15min on hardware with more than 4 cores.
 
