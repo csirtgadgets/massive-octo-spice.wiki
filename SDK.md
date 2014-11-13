@@ -10,8 +10,8 @@ If you would like to contribute to, or create a SDK in another language, see the
 # Examples
 ## Ping
   ```bash
-  $ cif -p --remote 'https://localhost' -T 1234
-  $ cif -p --no-verify-ssl --remote 'https://localhost' -T 1234
+  $ cif -p --remote 'https://localhost' --token 1234
+  $ cif -p --no-verify-ssl --remote 'https://localhost' --token 1234
   ```
 
 ## Search
@@ -22,12 +22,12 @@ If you would like to contribute to, or create a SDK in another language, see the
 
 ## Submit
  ```bash
-  echo "{'observable':'example.com','tlp':'amber', 'confidence':'65','provider':'me@me.com'}" | cif -R 'https://localhost' -S -T 1234
+  echo "{'observable':'example.com','tlp':'amber', 'confidence':'65','provider':'me@me.com'}" | cif --remote 'https://localhost' -S --token 1234
  ```
 
 # Sample Config [YAML]
 ```yaml
-# ~/.cif
+# ~/.cif.yml
 client:
   remote: https://localhost
   token: 1234
