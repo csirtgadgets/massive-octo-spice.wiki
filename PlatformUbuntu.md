@@ -22,27 +22,41 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
 1. Generate a cif-smrt token:
 
   ```bash
-  $ /opt/cif/bin/cif-tokens --username cif-smrt --write
+  $ /opt/cif/bin/cif-tokens --username cif-smrt --new --write
   ```
-1. configure /etc/cif/cif-smrt.yml
+1. configure `/etc/cif/cif-smrt.yml`
 
   ```yaml
   client:
       remote: http://localhost:5000
       token: xxxxxxxxxxxxxxxxxxxxxx
   ```
-```bash
-$ /opt/cif/bin/cif-tokens --username me@example.com --new --read --write --admin
-```
+
+1. Generate a user token:
+
+  ```bash
+  $ /opt/cif/bin/cif-tokens --username me@example.com --new --read --write
+  ```
+
+1. Configure `~/.cif.yml`
+  ```yaml
+  client:
+      remote: https://localhost
+      token: xxxxxxxxxxxxxxxxxxxxxx
+      no_verify_ssl: true
+  ```
+
+_note: cif-smrt points to localhost:5000 to avoid dealing with the apache2 proxy since we're already on the localhost._
 ## Testing
 1. test connectivity to the router 
  
   ```bash
-  $ curl -k -w "\n" -XGET 'https://localhost/ping' -H "Accept: application/vnd.cif.v2+json" -H "Authorization: Token token=XXXXXXXXXXXXXXXXXXXXX"
-  {"timestamp":[1400585768,265584]}
+  $ cif -p --no-verify-ssl
+roundtrip: 0.518286 ms
+roundtrip: 0.487317 ms
+roundtrip: 0.47499 ms
+roundtrip: 0.518493 ms
   ```
-  **_note_**: if you get something other than the resulting timestamp, first stop then re-start apache2 and try again.
-
 1. perform an initial `cif-smrt` test run  
 
   ```bash
@@ -76,7 +90,7 @@ $ /opt/cif/bin/cif-tokens --username me@example.com --new --read --write --admin
 1. test out a query:
 
   ```bash
-  $ cif --cc US -d --token 1234 --no-verify-ssl
-  $ cif --cc CN -d --token 1234 --no-verify-ssl
+  $ cif --cc US
+  $ cif --cc CN
   ```
 1. checkout [the SDK Guides](SDK) to setup a client locally.
