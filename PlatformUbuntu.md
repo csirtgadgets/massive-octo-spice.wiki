@@ -20,7 +20,7 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
   ```bash
   $ /opt/cif/bin/cif-tokens --username cif-smrt --new --write
   ```
-1. configure `/etc/cif/cif-smrt.yml`
+1. Create `/etc/cif/cif-smrt.yml`
 
   ```yaml
   client:
@@ -34,7 +34,7 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
   $ /opt/cif/bin/cif-tokens --username me@example.com --new --read --write
   ```
 
-1. Configure `~/.cif.yml`
+1. Create `~/.cif.yml`
   ```yaml
   client:
       remote: https://localhost
