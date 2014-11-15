@@ -8,6 +8,7 @@ and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-
 
 ### Guides
  * (stable) [Ubuntu 12/14 LTS](PlatformUbuntu)
+ * (stable) [AWS Guide](AWS Guide)
 
 ## Small Instance
 * an x86-64bit platform
