@@ -19,7 +19,7 @@ Since CIF is built upon [ElasticSearch](http://elasticsearch.org), Kibana can be
 
   ```bash
   $ sudo cp contrib/kibana-dashboard.json /var/www/kibana/app/dashboards/cif.json
-  $ sudo chown -R www-data:www-data /var/www/kibana/app/dashbards/cif.json
+  $ sudo chown -R www-data:www-data /var/www/kibana/app/dashboards/cif.json
   ```
  1. log into the demo dash: ``https://localhost/kibana/index.html#/dashboard/file/cif.json``
 
