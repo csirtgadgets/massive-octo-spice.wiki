@@ -88,5 +88,7 @@ roundtrip: 0.518493 ms
   ```bash
   $ cif --cc US
   $ cif --cc CN
+  $ cif --tags scanner --cc us
+  $ cif --otype ipv4 --cc cn
   ```
 1. checkout [the SDK Guides](SDK) to setup a client locally.
