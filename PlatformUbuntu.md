@@ -12,37 +12,9 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
  $ cd massive-octo-spice
  $ bash autogen.sh
  $ sudo bash ./hacking/platforms/easybutton.sh
+ $ sudo chown `whoami`:`whoami` ~/.cif.yml
  ```
 
-## Generating a token
-1. Generate a cif-smrt token:
-
-  ```bash
-  $ /opt/cif/bin/cif-tokens --username cif-smrt --new --write
-  ```
-1. Create `/etc/cif/cif-smrt.yml`
-
-  ```yaml
-  client:
-      remote: http://localhost:5000
-      token: xxxxxxxxxxxxxxxxxxxxxx
-  ```
-
-1. Generate a user token:
-
-  ```bash
-  $ /opt/cif/bin/cif-tokens --username me@example.com --new --read --write
-  ```
-
-1. Create `~/.cif.yml`
-  ```yaml
-  client:
-      remote: https://localhost
-      token: xxxxxxxxxxxxxxxxxxxxxx
-      no_verify_ssl: true
-  ```
-
-_note: cif-smrt points to localhost:5000 to avoid dealing with the apache2 proxy since we're already on the localhost._
 ## Testing
 1. test connectivity to the router 
  
