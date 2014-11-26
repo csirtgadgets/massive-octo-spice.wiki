@@ -1,6 +1,5 @@
 * [Home](Home)
- * [Client SDKs](SDK)
- * [Kibana Guide](KibanaGuide)
 * [FAQ](FAQ)
+* [Client SDKs](SDK)
 * [Integration Guides](IntegrationGuides)
 * [Development](API)
