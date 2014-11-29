@@ -27,6 +27,32 @@ drwxrwx--- 4 cif cif 4096 Nov 29 16:19 rules
 ```
 
 ```
+$ cat /etc/cif/cif-smrt.yml 
+---
+client:
+  remote: http://localhost:5000
+  token: <value>
+```
+
+```
+$ cat /etc/cif/cif-worker.yml 
+---
+client:
+  remote: tcp://localhost:4961
+  token: <value>
+
+```
+
+```
 $ ls -al /home/<user>/ | grep cif
 -rw-rw---- 1 <user> <user>  133 Nov 29 16:19 .cif.yml
+```
+
+```
+cat /home/<user>/.cif.yml 
+---
+client:
+  no_verify_ssl: 1
+  remote: https://localhost
+  token: <value>
 ```
