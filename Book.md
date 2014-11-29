@@ -1,2 +1,7 @@
 # Chapter 1 - Introduction
-# Chapter 2 - Getting started
+
+1. [What is the Collective Intelligence Framework?](https://github.com/csirtgadgets/massive-octo-spice/wiki/Introduction)
+
+# Chapter 2 - Getting Started
+
+1. [Getting Started](https://github.com/csirtgadgets/massive-octo-spice/wiki)
