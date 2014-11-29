@@ -142,3 +142,24 @@ options {
     };
 };
 ```
+
+```
+$ cat /etc/bind/named.conf.local | grep -v '//'
+zone "cymru.com" {
+    forward only;
+    type forward;
+    forwarders { };
+};
+
+zone "zen.spamhaus.org" {
+    forward only;
+    type forward;
+    forwarders { };
+};
+
+zone "dbl.spamhaus.org" {
+    forward only;
+    type forward;
+    forwarders { };
+};
+```
