@@ -20,8 +20,13 @@ $ ls -l /opt/cif/bin/
 #### Find the CIF configuration files on the system
 
 ```
-ls -l /etc/cif/
+$ ls -l /etc/cif/
 -rw-rw---- 1 cif cif  118 Nov 29 16:19 cif-smrt.yml
 -rw-rw---- 1 cif cif  117 Nov 29 16:19 cif-worker.yml
 drwxrwx--- 4 cif cif 4096 Nov 29 16:19 rules
+```
+
+```
+$ ls -al /home/<user>/ | grep cif
+-rw-rw---- 1 <user> <user>  133 Nov 29 16:19 .cif.yml
 ```
