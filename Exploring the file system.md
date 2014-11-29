@@ -17,6 +17,16 @@ $ ls -l /opt/cif/bin/
 -r-xr-xr-x 1 root root 6770 Nov 29 16:17 cif-worker
 ```
 
+#### Find the CIF init.d scripts
+```
+$ ls /etc/init.d/ | grep cif
+cif-router
+cif-smrt
+cif-starman
+cif-worker
+
+```
+
 #### Explore the CIF configuration files on the system
 
 ```
