@@ -16,7 +16,7 @@ and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-
 
 [Full change log](https://github.com/csirtgadgets/massive-octo-spice/releases)
 
-# Guides
+# Installation Guides
  * (stable) [Ubuntu 14 LTS](PlatformUbuntu)
  * (stable) [AWS Guide](AWS Guide)
 
