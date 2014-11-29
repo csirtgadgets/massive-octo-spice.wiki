@@ -24,7 +24,6 @@ cif-router
 cif-smrt
 cif-starman
 cif-worker
-
 ```
 
 #### Explore the CIF configuration files on the system
