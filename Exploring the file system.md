@@ -66,6 +66,11 @@ client:
   token: <value>
 ```
 
+```
+$ ls -l /home/cif/.profile 
+-rw-r--r-- 1 cif cif 746 Nov 29 16:19 /home/cif/.profile
+```
+
 #### List the preconfigure rules
 
 ```
