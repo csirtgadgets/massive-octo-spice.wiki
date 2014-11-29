@@ -56,3 +56,47 @@ client:
   remote: https://localhost
   token: <value>
 ```
+
+#### List the preconfigure rules
+
+```
+$ ls -l /etc/cif/rules/default/
+-rw-rw---- 1 cif cif  589 Nov 29 16:19 00_whitelist.yml
+-rw-rw---- 1 cif cif  266 Nov 29 16:19 1d4_us.yml
+-rw-rw---- 1 cif cif  615 Nov 29 16:19 alexa.yml
+-rw-rw---- 1 cif cif  721 Nov 29 16:19 alienvault.yml
+-rw-rw---- 1 cif cif  479 Nov 29 16:19 aper.yml
+-rw-rw---- 1 cif cif  294 Nov 29 16:19 arbor.yml
+-rw-rw---- 1 cif cif  441 Nov 29 16:19 bambenekconsulting_com.yml
+-rw-rw---- 1 cif cif  309 Nov 29 16:19 botscout.yml
+-rw-rw---- 1 cif cif  321 Nov 29 16:19 bruteforceblocker.yml
+-rw-rw---- 1 cif cif  903 Nov 29 16:19 cleanmx.cfg
+-rw-rw---- 1 cif cif  260 Nov 29 16:19 crimetracker_net.yml
+-rw-rw---- 1 cif cif  449 Nov 29 16:19 drg.yml
+-rw-rw---- 1 cif cif  482 Nov 29 16:19 feodotracker.yml
+-rw-rw---- 1 cif cif  333 Nov 29 16:19 haleys_org.yml
+-rw-rw---- 1 cif cif  444 Nov 29 16:19 isc_sans_edu.yml
+-rw-rw---- 1 cif cif  602 Nov 29 16:19 malc0de.yml
+-rw-rw---- 1 cif cif  261 Nov 29 16:19 malekal.yml
+-rw-rw---- 1 cif cif 1309 Nov 29 16:19 malwaredomainlist.cfg
+-rw-rw---- 1 cif cif  813 Nov 29 16:19 malwaredomains.yml
+-rw-rw---- 1 cif cif  330 Nov 29 16:19 mirc.yml
+-rw-rw---- 1 cif cif  279 Nov 29 16:19 nothink_org.yml
+-rw-rw---- 1 cif cif  216 Nov 29 16:19 openphish.yml
+-rw-rw---- 1 cif cif  469 Nov 29 16:19 phishtank.yml
+-rw-rw---- 1 cif cif  805 Nov 29 16:19 shadowserver.cfg
+-rw-rw---- 1 cif cif  390 Nov 29 16:19 spamhaus.yml
+-rw-rw---- 1 cif cif 1072 Nov 29 16:19 spyeyetracker.yml
+-rw-rw---- 1 cif cif  266 Nov 29 16:19 sshbl.yml
+-rw-rw---- 1 cif cif  489 Nov 29 16:19 threatexpert.cfg
+-rw-rw---- 1 cif cif 1068 Nov 29 16:19 zeustracker.yml
+```
+
+```
+$ ls -l /etc/cif/rules/example/
+-rw-rw---- 1 cif cif 453 Nov 29 16:19 freeform.yml
+-rw-rw---- 1 cif cif 212 Nov 29 16:19 garwarn.yml
+-rw-rw---- 1 cif cif 889 Nov 29 16:19 malware_patrol.yml
+-rw-rw---- 1 cif cif 376 Nov 29 16:19 passivedns.yml
+-rw-rw---- 1 cif cif 287 Nov 29 16:19 pastebin.yml
+```
