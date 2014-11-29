@@ -101,7 +101,7 @@ $ ls -l /etc/cif/rules/example/
 -rw-rw---- 1 cif cif 287 Nov 29 16:19 pastebin.yml
 ```
 
-#### Explore the the Apache config files
+#### Explore the Apache config files
 
 ```
 cat /etc/apache2/cif.conf 
@@ -124,4 +124,21 @@ cat /etc/apache2/sites-available/default-ssl.conf
 
         ErrorLog ${APACHE_LOG_DIR}/error.log
 ...
+```
+
+#### Explore the Bind config files
+
+```
+$ cat /etc/bind/named.conf.options | grep -v '//'
+options {
+        directory "/var/cache/bind";
+        dnssec-validation auto;
+        auth-nxdomain no;    # conform to RFC1035
+        listen-on-v6 { any; };
+    forward only;  
+    forwarders {  
+        8.8.8.8;  
+        8.8.4.4;
+    };
+};
 ```
