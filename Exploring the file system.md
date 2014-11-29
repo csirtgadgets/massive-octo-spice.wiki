@@ -71,7 +71,7 @@ $ ls -l /home/cif/.profile
 -rw-r--r-- 1 cif cif 746 Nov 29 16:19 /home/cif/.profile
 ```
 
-#### List the preconfigure rules
+#### List the preconfigured OSINT rules
 
 ```
 $ ls -l /etc/cif/rules/default/
