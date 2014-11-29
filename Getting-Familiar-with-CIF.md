@@ -1,6 +1,6 @@
 This page will help you understand where the important files are for your CIF installation. 
 
-1. Find the CIF binaries on the system
+### Find the CIF binaries on the system
 
 ```
 $ ls -l /usr/local/bin/ | grep cif
@@ -17,4 +17,4 @@ $ ls -l /opt/cif/bin/
 -r-xr-xr-x 1 root root 6770 Nov 29 16:17 cif-worker
 ```
 
-1. 
+###
