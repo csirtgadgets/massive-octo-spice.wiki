@@ -17,7 +17,7 @@ $ ls -l /opt/cif/bin/
 -r-xr-xr-x 1 root root 6770 Nov 29 16:17 cif-worker
 ```
 
-#### Find the CIF configuration files on the system
+#### Explore the CIF configuration files on the system
 
 ```
 $ ls -l /etc/cif/
@@ -99,4 +99,29 @@ $ ls -l /etc/cif/rules/example/
 -rw-rw---- 1 cif cif 889 Nov 29 16:19 malware_patrol.yml
 -rw-rw---- 1 cif cif 376 Nov 29 16:19 passivedns.yml
 -rw-rw---- 1 cif cif 287 Nov 29 16:19 pastebin.yml
+```
+
+#### Explore the the Apache config files
+
+```
+cat /etc/apache2/cif.conf 
+<Proxy *>
+    Order deny,allow
+    Allow from all
+</Proxy>
+ProxyRequests Off
+ProxyPreserveHost On
+ProxyPass / http://localhost:5000/ keepalive=Off
+ProxyPassReverse / http://localhost:5000/
+```
+
+```
+cat /etc/apache2/sites-available/default-ssl.conf
+<IfModule mod_ssl.c>
+<VirtualHost _default_:443>
+        ServerAdmin webmaster@localhost
+        Include /etc/apache2/cif.conf
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+...
 ```
