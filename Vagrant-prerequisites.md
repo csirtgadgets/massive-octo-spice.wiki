@@ -22,18 +22,23 @@
 If you do not have Apple Xcode installed:
 
 1. Install [Git](http://git-scm.com/download/mac)
-1. Place Git in the PATH of your shell 
-Create/edit your bash_profile
-```bash
-vim ~/.bash_profile
-```
-Add the following:
-```bash
-PATH=/usr/local/git/bin:$PATH
-export PATH
-```
-Reload your bash_profile
-```bash
-source ~/.bash_profile
-```
+1. Place Git in the PATH of your shell
+1. Create/edit your bash_profile
+
+    ```bash
+    vim ~/.bash_profile
+    ```
+
+1. Add the following:
+
+     ```bash
+     PATH=/usr/local/git/bin:$PATH
+     export PATH
+     ```
+
+1. Reload your bash_profile
+
+    ```bash
+    source ~/.bash_profile
+    ```
 
