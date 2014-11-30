@@ -15,7 +15,7 @@ This tutorial will show you how to use OS X + Vagrant + Virtualbox + Git to easi
     git clone https://github.com/csirtgadgets/massive-octo-spice.git && cd massive-octo-spice/
     ```
 
-1. Start a Vagrant development virtual machine
+1. Start a Vagrant virtual machine
 
     ```bash
     vagrant up
@@ -27,7 +27,7 @@ This tutorial will show you how to use OS X + Vagrant + Virtualbox + Git to easi
      vagrant ssh
      ```
 
-1. Within the virtual machine `cd` into /vagrant. This is a mapped folder to your host machine (e.g. `~/Development/massive-octo-spice`)
+1. Within the virtual machine `cd` into /vagrant. This is a shared folder to your host machine (e.g. `~/Development/massive-octo-spice`)
 
     ```bash
     cd /vagrant
