@@ -42,3 +42,5 @@ This tutorial will show you how to use OS X + Vagrant + Virtualbox + Git to easi
    sudo chown `whoami`:`whoami` ~/.cif.yml
    ```
 
+Once you are finished with your development, you can stop, delete etc using the these [common Vagrant commands](https://github.com/csirtgadgets/massive-octo-spice/wiki/Vagrant-prerequisites#common-vagrant-commands). 
+
