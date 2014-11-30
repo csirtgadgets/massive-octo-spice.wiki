@@ -14,3 +14,26 @@
 * vagrant destroy - stops and deletes all traces of the vagrant machine
 * vagrant -h - help
 
+### Prerequisites for OS X
+
+1. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+1. Install [Vagrant](https://docs.vagrantup.com/v2/installation/)
+
+If you do not have Apple Xcode installed:
+
+1. Install [Git](http://git-scm.com/download/mac)
+1. Place Git in the PATH of your shell 
+Create/edit your bash_profile
+```bash
+vim ~/.bash_profile
+```
+Add the following:
+```bash
+PATH=/usr/local/git/bin:$PATH
+export PATH
+```
+Reload your bash_profile
+```bash
+source ~/.bash_profile
+```
+
