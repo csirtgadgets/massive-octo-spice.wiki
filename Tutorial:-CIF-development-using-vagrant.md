@@ -1,1 +1,1 @@
-hello world
+This tutorial will show you how to use OS X + Vagrant + Virtualbox + Git to easily spin up and tear down CIFv2 virtual machines for development.
