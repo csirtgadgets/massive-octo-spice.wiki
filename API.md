@@ -26,7 +26,7 @@ All data is sent and received as JSON.
 Blank fields are can be included as 'null' or omitted.
 
 ```bash
-$ curl -i https://localhost/observables -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a"
+$ curl -H ... -i https://localhost/observables -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a"
 
 HTTP/1.0 200 OK
 Date: Mon, 01 Dec 2014 13:09:43 GMT
@@ -46,7 +46,7 @@ The root endpoint for the API is `/observables`.
 Many API methods take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
 
 ```bash
-$ curl -i "https://localhost/observables?cc=us"
+$ curl -H ... -i "https://localhost/observables?cc=us"
 ```
 
 In this example, the ‘observables’ is provided for the :observables parameters in the path while :cc is passed in the query string.
