@@ -62,8 +62,8 @@ observable|string|The observable to query for
 cc|string|The country code to filter on
 asn|int|The ASN to filter on
 confidence|int|The confidence (or greater) to filter on
-group|string|The group(s) to filter on (CSV accepted as AND)
-tags|string|The tag(s) to filter on (CSV accepted as AND)
+group|string|The group(s) to filter on (CSV accepted as OR)
+tags|string|The tag(s) to filter on (CSV accepted as OR)
 provider|string|The provider(s) to filter on (CSV accepted as AND)
 application|string|The application(s) to filter on (CSV accepted as AND)
 
