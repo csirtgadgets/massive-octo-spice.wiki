@@ -26,7 +26,7 @@ All data is sent and received as JSON.
 Blank fields are can be included as 'null' or omitted.
 
 ```bash
-$ curl -i http://localhost:5000/observables -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a"
+$ curl -i https://localhost/observables -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a"
 
 HTTP/1.0 200 OK
 Date: Mon, 01 Dec 2014 13:09:43 GMT
