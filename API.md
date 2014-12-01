@@ -1,65 +1,77 @@
-# !!! WARNING !!! UNDER CONSTRUCTION !!! this is just a template, not factually accurate !!!
+# Overview
 
+This describes the resources that make up the official CIF API v2. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/massive-octo-spice/issues/new)
+
+- [Current Version](#current-version)
+- [Authorization](#authorization)
 - [Schema](#schema)
+- [Root Endpoint](#root-endpoint)
 - [Parameters](#parameters)
-- [Client Errors](#client-errors)
-- [User Agent Required](#user-agent-required)
 
-#### Schema
+## Current Version
+By default, all requests receive the **v2** of the API. We encourage you to explicitly request this version via the `Accept` header.
+
+    Accept: application/vnd.cif.v2+json
+
+
+## Authorization
+
+    curl -H "Accept: application/vnd.cif.v2+json" -H "Authorization: token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a" https://localhost
+
+## Schema
 All data is sent and received as JSON.
 
 Blank fields are can be included as 'null' or omitted.
 
-#### Parameters
+```bash
+curl -i http://localhost:5000/observables -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a"
+
+HTTP/1.0 200 OK
+Date: Mon, 01 Dec 2014 13:09:43 GMT
+Server: HTTP::Server::PSGI
+Content-Length: 2096429
+Date: Mon, 01 Dec 2014 13:09:43 GMT
+Content-Type: application/json
+X-CIF-Media-Type: cif.v2
+
+[]
+```
+
+## Root Endpoint
+The root endpoint for the API is `/observables`.
+
+## Parameters
 Many API methods take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
 
-``$ curl -i "https://api.example.com/repos/mojombo/jekyll/issues?state=closed"``
+``$ curl -i "https://localhost/observables?cc=us``
 
-In this example, the ‘mojombo’ and ‘jekyll’ values are provided for the :owner and :repo parameters in the path while :state is passed in the query string.
+In this example, the ‘observables’ is provided for the :observables parameters in the path while :cc is passed in the query string.
 
-For POST, PATCH, PUT, and DELETE requests, parameters not included in the URL should be encoded as JSON with a Content-Type of ‘application/x-www-form-urlencoded’:
+For PUT requests, parameters not included in the URL should be encoded as JSON with a Content-Type of ‘application/x-www-form-urlencoded’.
 
-```$ curl -i -u username -d '{"scopes":["public_repo"]}' https://api.example.com/authorizations```
-#### Client Errors
-There are three possible types of client errors on API calls that receive request bodies:
+Current supported parameters include:
 
-1. Sending invalid JSON will result in a ``400 Bad Request`` response.  
-  ```
-  HTTP/1.1 400 Bad Request
-  Content-Length: 35
+Name|Type|Description
+----|----|-----------
+q   |string|The observable to query for
+observable|string|The observable to query for
+cc|string|The country code to filter on
+asn|int|The ASN to filter on
+confidence|int|The confidence (or greater) to filter on
+group|string|The group(s) to filter on (CSV accepted as AND)
+tags|string|The tag(s) to filter on (CSV accepted as AND)
+provider|string|The provider(s) to filter on (CSV accepted as AND)
+application|string|The application(s) to filter on (CSV accepted as AND)
 
-  {"message":"Problems parsing JSON"}
-  ```
+Examples include:
 
-1. Sending the wrong type of JSON values will result in a 400 Bad Request response.
-1. Sending invalid fields will result in a 422 Unprocessable Entity response.
-
-All error objects have resource and field properties so that your client can tell what the problem is. There’s also an error code to let you know what is wrong with the field. These are the possible validation error codes:
-
-Error Name | Description
----|---
-missing | This means a resource does not exist.
-missing_field | This means a required field on a resource has not been set.
-invalid | This means the formatting of a field is invalid. The documentation for that resource should be able to give you more specific information.
-
-If resources have custom validation errors, they will be documented with the resource.
-
-#### User Agent Required
-All API requests MUST include a valid ``User-Agent`` header. Requests with no ``User-Agent`` header will be rejected. We request that you use your username, or the name of your application, for the ``User-Agent`` header value. This allows us to contact you if there are problems.
-
-Here’s an example:
-
-``User-Agent: Awesome-Octocat-App``
-
-If you provide an invalid ``User-Agent`` header, you will receive a ``403 Forbidden`` response:
-
+```bash
+$ curl -H ... -i "https://localhost/observables?cc=us"
+$ curl -H ... -i "https://localhost/observables?q=example.com"
+$ curl -H ... -i "https://localhost/observables?observable=1.2.3.4&provider=dragonresearchgroup.com"
+$ curl -H ... -i "https://localhost/observables?tags=botnet,zeus&confidence=65&cc=us"
 ```
-$ curl -iH 'User-Agent: ' https://api.example.com/meta
-HTTP/1.0 403 Forbidden
-Connection: close
-Content-Type: text/html
 
-Request forbidden by administrative rules.
-Please make sure your request has a User-Agent header.
-Check https://developer.github.com for other possible causes.
-```
+
+## SDK Examples
+For more examples, be sure to check out the [SDK](https://github.com/csirtgadgets/massive-octo-spice/wiki/SDK) implementations.
