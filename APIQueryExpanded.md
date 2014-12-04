@@ -1,4 +1,4 @@
-```
+```bash
 $ curl -i -k -H "Accept: application/vnd.cif.v2+json" -H "Authorization: Token token=0b0bc0da9d596462ab4fbeaf1243318d164cd4371d59e96688570b0f65f45162" 'https://localhost/observables?cc=cn&otype=ipv4&limit=1'
 
 HTTP/1.1 200 OK
@@ -7,7 +7,9 @@ Server: Apache/2.4.7 (Ubuntu)
 X-CIF-Media-Type: cif.v2
 Content-Length: 1734
 Content-Type: application/json
+```
 
+```json
 [{
     "tlp":"amber",
     "peers":[{
