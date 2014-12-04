@@ -1,7 +1,7 @@
 Snort has a built-in plugin leveraging the [Snort::Rule](http://search.cpan.org/~saxjazman/Snort-Rule) perl module.
 
 ```bash
-$ cif --otype ipv4 --tags botnet --confidence 85 [--feed] -p snort
+$ cif --otype ipv4 --tags botnet --confidence 85 [--feed] --format snort
 
 alert ip any any -> 2.56.0.0/14 any ( msg:"need-to-know - malicious network hijacked"; threshold:type limit,track by_src,count 1,seconds 3600; sid:1; reference:http://www.spamhaus.org/sbl/sbl.lasso?query=SBL102988; priority:5; )
 alert ip any any -> 31.11.43.0/24 any ( msg:"need-to-know - malicious network hijacked"; threshold:type limit,track by_src,count 1,seconds 3600; sid:2; reference:http://www.spamhaus.org/sbl/sbl.lasso?query=SBL113323; priority:5; )
