@@ -1,3 +1,6 @@
+# SDK Examples
+For more examples, be sure to check out the [SDK](https://github.com/csirtgadgets/massive-octo-spice/wiki/SDK) implementations.
+
 # Overview
 
 This describes the resources that make up the official CIF API v2. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/massive-octo-spice/issues/new)
@@ -75,7 +78,3 @@ $ curl -H ... -i "https://localhost/observables?q=example.com"
 $ curl -H ... -i "https://localhost/observables?observable=1.2.3.4&provider=dragonresearchgroup.com"
 $ curl -H ... -i "https://localhost/observables?tags=botnet,zeus&confidence=65&cc=us"
 ```
-
-
-## SDK Examples
-For more examples, be sure to check out the [SDK](https://github.com/csirtgadgets/massive-octo-spice/wiki/SDK) implementations.
