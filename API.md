@@ -20,7 +20,7 @@ By default, all requests receive the **v2** of the API. We encourage you to expl
 ## Authorization
 
 ```bash
-$ curl -H "Accept: application/vnd.cif.v2+json" -H "Authorization: token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a" https://localhost
+$ curl -H "Accept: application/vnd.cif.v2+json" -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a" https://localhost
 ```
 
 ## Schema
@@ -28,6 +28,7 @@ All data is sent and received as JSON.
 
 Blank fields are can be included as 'null' or omitted.
 
+### Basic
 ```bash
 $ curl -H ... -i https://localhost/observables -H "Authorization: Token token=8b66f1594f40fc81d907860f2e89b76aeaab6f78941f7a2001f092135421366a"
 
@@ -40,6 +41,20 @@ Content-Type: application/json
 X-CIF-Media-Type: cif.v2
 
 []
+```
+
+### Query
+```bash
+curl -i -k -H "Accept: application/vnd.cif.v2+json" -H "Authorization: Token token=0b0bc0da9d596462ab4fbeaf1243318d164cd4371d59e96688570b0f65f45162" 'https://localhost/observables?cc=cn&otype=ipv4&limit=1'
+
+HTTP/1.1 200 OK
+Date: Thu, 04 Dec 2014 17:46:54 GMT
+Server: Apache/2.4.7 (Ubuntu)
+X-CIF-Media-Type: cif.v2
+Content-Length: 1734
+Content-Type: application/json
+
+[{"prefix":"122.224.0.0\/12","lasttime":"2014-12-04T09:39:57Z","timezone":"Asia\/Shanghai","asn":"4134","provider":"dragonresearchgroup.org","otype":"ipv4","citycode":"Hangzhou","asn_desc":"CHINANET-BACKBONE No.31,Jin-rong Street,CN","tags":["scanner"],"firsttime":"2014-12-04T09:39:57Z","portlist":"22","cc":"CN","lang":"EN","reporttime":"2014-12-04T13:16:47Z","latitude":30.2936,"tlp":"amber","observable":"122.225.109.221","peers":[{"asn_description":"COGENT-174 Cogent Communications,US","asn":"174","rir":"apnic","date":"2006-11-16","prefix":"122.224.0.0\/12","cc":"CN"},{"date":"2006-11-16","cc":"CN","prefix":"122.224.0.0\/12","asn_description":"CW Cable and Wireless Worldwide plc,GB","asn":"1273","rir":"apnic"},{"asn_description":"TELIANET TeliaSonera International Carrier,SE","asn":"1299","rir":"apnic","date":"2006-11-16","cc":"CN","prefix":"122.224.0.0\/12"},{"rir":"apnic","asn":"2914","asn_description":"NTT-COMMUNICATIONS-2914 NTT America, Inc.,US","cc":"CN","prefix":"122.224.0.0\/12","date":"2006-11-16"},{"asn":"3257","rir":"apnic","asn_description":"TINET-BACKBONE Tinet SpA,DE","cc":"CN","prefix":"122.224.0.0\/12","date":"2006-11-16"},{"date":"2006-11-16","cc":"CN","prefix":"122.224.0.0\/12","asn_description":"LEVEL3 Level 3 Communications, Inc.,US","rir":"apnic","asn":"3356"},{"asn_description":"INTERNET2-TRANSITRAIL-CPS Internet2,US","rir":"apnic","asn":"11164","date":"2006-11-16","cc":"CN","prefix":"122.224.0.0\/12"}],"group":["everyone"],"subdivision":"33","altid_tlp":"green","altid":"http:\/\/dragonresearchgroup.org\/insight\/sshpwauth.txt","longitude":120.1614,"id":"216cba10185b97dfb148f98c3dcc1f40023ec5055592561f896df87dbdef72ee","rir":"apnic","confidence":85,"application":"ssh","protocol":6}]
 ```
 
 ## Root Endpoint
