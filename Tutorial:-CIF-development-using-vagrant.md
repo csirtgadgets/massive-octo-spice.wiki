@@ -14,12 +14,17 @@ This tutorial will show you how to use OS X + Vagrant + Virtualbox + Git to easi
     ```bash
     git clone https://github.com/csirtgadgets/massive-octo-spice.git && cd massive-octo-spice/
     ```
+1. Initialize a new vagrant environment
+
+    ```bash
+    vagrant init ubuntu/trusty64
+    ```
 
 1. Start a Vagrant virtual machine
 
     ```bash
     vagrant up
-    ````
+    ```
 
 1. SSH into the Vagrant virtual machine
 
@@ -43,4 +48,3 @@ This tutorial will show you how to use OS X + Vagrant + Virtualbox + Git to easi
    ```
 
 Once you are finished with your development, you can stop, delete etc using the these [common Vagrant commands](https://github.com/csirtgadgets/massive-octo-spice/wiki/Vagrant-prerequisites#common-vagrant-commands). 
-
