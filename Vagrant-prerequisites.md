@@ -12,6 +12,8 @@
 * vagrant status - outputs status of the vagrant machine
 * vagrant global-status - outputs status Vagrant environments for this user
 * vagrant destroy - stops and deletes all traces of the vagrant machine
+* vagrant resume - resume a suspended vagrant machine
+* vagrant suspend - suspends the machine
 * vagrant -h - help
 
 ### Prerequisites for OS X
