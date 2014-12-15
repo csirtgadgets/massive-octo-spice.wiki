@@ -6,6 +6,7 @@ This installation generally takes 10-15min on hardware with more than 4 cores.
   $ cd massive-octo-spice
   $ git pull
   $ sudo bash ./hacking/platforms/easybutton.sh
+  $ sudo chown `whoami`:`whoami` ~/.cif.yml
   ```
 
 ## Setting up the Environment  
