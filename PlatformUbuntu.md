@@ -7,6 +7,7 @@ This installation generally takes 10-15min on hardware with more than 4 cores.
   $ git pull
   $ sudo bash ./hacking/platforms/easybutton.sh
   $ sudo chown `whoami`:`whoami` ~/.cif.yml
+  $ sudo chown -R cif:cif /etc/cif
   $ sudo service cif-smrt restart
   ```
 
