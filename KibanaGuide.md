@@ -8,7 +8,7 @@ _Keep in mind, if you're going to run Kibana on the same host as CIF, you might 
 
 ## Installation
  1. install [Kibana](https://github.com/elasticsearch/kibana#kibana) into ``/var/www/kibana``
- 1. integrate with [a webserver](https://github.com/elasticsearch/kibana/tree/master/sample)
+ 1. integrate with [a webserver](https://github.com/elasticsearch/kibana/blob/3.0/sample)
   
   ```apache
   <Location /kibana>
@@ -28,7 +28,7 @@ _Keep in mind, if you're going to run Kibana on the same host as CIF, you might 
 ## Notes
 * Make sure the permissions are correct for ``/var/www/kibana``
 * If you're using apache, make sure mod-proxy is enabled (ubuntu: ``libapache2-mod-proxy-html``)
-* with apache, this can be included in ``sites-enabled/default-ssl`` as an ``Include`` directive to ``/etc/apache2/kibana.conf`` where the [sample apache config](https://github.com/elasticsearch/kibana/blob/master/sample/apache_ldap.conf) can be placed.  
+* with apache, this can be included in ``sites-enabled/default-ssl`` as an ``Include`` directive to ``/etc/apache2/kibana.conf`` where the [sample apache config](https://github.com/elasticsearch/kibana/blob/3.0/sample/apache_ldap.conf) can be placed.  
 
  ```apache
 <VirtualHost *:80>
