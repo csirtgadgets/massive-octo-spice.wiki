@@ -7,7 +7,7 @@ Since CIF is built upon [ElasticSearch](http://elasticsearch.org), Kibana can be
 _Keep in mind, if you're going to run Kibana on the same host as CIF, you might need to alter the default proxy paths in `/etc/apache2/cif.conf` as by default, the CIF API runs under `/`. It might be best to run kibana under a different host or the API as a separate virtual host_
 
 ## Installation
- 1. install [Kibana](https://github.com/elasticsearch/kibana#kibana) into ``/var/www/kibana``
+ 1. install [Kibana3](https://github.com/elasticsearch/kibana/tree/3.0#kibana) into ``/var/www/kibana``
  1. integrate with [a webserver](https://github.com/elasticsearch/kibana/blob/3.0/sample)
   
   ```apache
