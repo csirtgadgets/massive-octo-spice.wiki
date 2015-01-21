@@ -26,7 +26,7 @@ firewall (Security groups)
 
 1. Step 5: Tag Instance
   * Key:Name
-  * Value: Testing - CIF v2 - 2.00.00-alpha.10
+  * Value: Testing - CIF v2 - 2.00.00-alpha.14
   * Click -> Next: Configure Security Group
 
 1. Step 6: Configure Security Group
