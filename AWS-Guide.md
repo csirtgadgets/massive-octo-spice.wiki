@@ -4,7 +4,7 @@
 * SSH public key associated to the AWS account
 * An IP address you are going to SSH from if you choose to use the AWS
 firewall (Security groups)
-* **IF YOU USE SECONDARY STORAGE MAKE SURE IT'S [PERMEANT](https://forums.aws.amazon.com/thread.jspa?messageID=562254)**
+* **IF YOU USE SECONDARY STORAGE MAKE SURE IT'S [PERMANENT](https://forums.aws.amazon.com/thread.jspa?messageID=562254)**
 
 # Getting Started
 
