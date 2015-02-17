@@ -3,7 +3,7 @@
 * [Getting Started](wiki)
 
 ### Installation
-* (stable) [Ubuntu 14 LTS](PlatformUbuntu)
+* (stable) [Ubuntu 14.04 LTS](PlatformUbuntu)
 * (stable) [AWS Guide](AWS Guide)
 
 ### Clients
