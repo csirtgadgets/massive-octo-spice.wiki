@@ -1,8 +1,10 @@
 ### Introduction
-* [What is the Collective Intelligence Framework?](https://github.com/csirtgadgets/massive-octo-spice/wiki/What-is-the-Collective-Intelligence-Framework%3F)
-* [Getting Started](https://github.com/csirtgadgets/massive-octo-spice/wiki)
+* [What is the Collective Intelligence Framework?](What-is-the-Collective-Intelligence-Framework%3F)
+* [Getting Started](wiki)
 
 ### Installation
+* (stable) [Ubuntu 14 LTS](PlatformUbuntu)
+* (stable) [AWS Guide](AWS Guide)
 
 ### Clients
 
