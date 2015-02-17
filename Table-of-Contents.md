@@ -60,4 +60,3 @@
 * [PSGINginx](https://github.com/csirtgadgets/massive-octo-spice/wiki/PSGINginx)
 * [TestRouter](https://github.com/csirtgadgets/massive-octo-spice/wiki/TestRouter)
 * [TestSmrt](https://github.com/csirtgadgets/massive-octo-spice/wiki/TestSmrt)
-* []()
