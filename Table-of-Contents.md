@@ -1,6 +1,7 @@
 ### Introduction
 * [What is the Collective Intelligence Framework?](https://github.com/csirtgadgets/massive-octo-spice/wiki/What-is-the-Collective-Intelligence-Framework%3F)
 * [Getting Started](https://github.com/csirtgadgets/massive-octo-spice/wiki)
+* [QuickStart](https://github.com/csirtgadgets/massive-octo-spice/wiki/QuickStart)
 
 ### Installation
 * [PlatformGuides](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformGuides)
@@ -19,6 +20,8 @@
 * [API](https://github.com/csirtgadgets/massive-octo-spice/wiki/API)
 * [API Observables](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIObservables)
 * [API Query Expanded](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIQueryExpanded)
+* [SDK](https://github.com/csirtgadgets/massive-octo-spice/wiki/SDK)
+* [SDK Ubuntu 12.04](https://github.com/csirtgadgets/massive-octo-spice/wiki/SDKUbuntu12)
 
 ### Feeds
 * [Feeds Example](https://github.com/csirtgadgets/massive-octo-spice/wiki/Feeds-Example)
@@ -32,9 +35,11 @@
 * [Snort](https://github.com/csirtgadgets/massive-octo-spice/wiki/Snort)
 * [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 * [PassiveDNS](https://github.com/csirtgadgets/massive-octo-spice/wiki/PassiveDNS)
+* [TippingPoint](https://github.com/csirtgadgets/massive-octo-spice/wiki/TippingPoint)
 
 ### Cookbook
 * [Book](https://github.com/csirtgadgets/massive-octo-spice/wiki/Book)
+* [Sharing](https://github.com/csirtgadgets/massive-octo-spice/wiki/Sharing)
 
 ### FAQ
 * [FAQ](https://github.com/csirtgadgets/massive-octo-spice/wiki/FAQ)
@@ -43,6 +48,9 @@
 * [Exploring CIF](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-file-system)
 
 ### Development
+* [Getting Involved](https://github.com/csirtgadgets/massive-octo-spice#getting-involved)
+* [Tutorial: CIF development using vagrant](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tutorial:-CIF-development-using-vagrant)
+* [Vagrant prerequisites](https://github.com/csirtgadgets/massive-octo-spice/wiki/Vagrant-prerequisites)
 
 
 ### Orphaned
@@ -50,3 +58,6 @@
 * [PerlBrew](https://github.com/csirtgadgets/massive-octo-spice/wiki/PerlBrew)
 * [PSGIApache2](https://github.com/csirtgadgets/massive-octo-spice/wiki/PSGIApache2)
 * [PSGINginx](https://github.com/csirtgadgets/massive-octo-spice/wiki/PSGINginx)
+* [TestRouter](https://github.com/csirtgadgets/massive-octo-spice/wiki/TestRouter)
+* [TestSmrt](https://github.com/csirtgadgets/massive-octo-spice/wiki/TestSmrt)
+* []()
