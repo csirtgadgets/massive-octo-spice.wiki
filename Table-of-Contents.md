@@ -13,6 +13,11 @@
 ### Parsing Custom Feeds
 
 ### Integration
+* [Integration Guides](https://github.com/csirtgadgets/massive-octo-spice/wiki/IntegrationGuides)
+* [Kibana](https://github.com/csirtgadgets/massive-octo-spice/wiki/KibanaGuide)
+* [Bro](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bro)
+* [Snort](https://github.com/csirtgadgets/massive-octo-spice/wiki/Snort)
+* [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 
 ### Cookbook
 
