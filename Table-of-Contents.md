@@ -5,6 +5,8 @@
 ### Installation
 * (stable) [Ubuntu 14.04 LTS](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu)
 * (stable) [AWS Guide](https://github.com/csirtgadgets/massive-octo-spice/wiki/AWS%20Guide)
+* [Debian7](https://github.com/csirtgadgets/massive-octo-spice/wiki/Debian7)
+* 
 
 ### Clients
 * [Google Chrome](https://github.com/csirtgadgets/massive-octo-spice/wiki/Chrome)
@@ -15,7 +17,10 @@
 * [API Observables](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIObservables)
 * [API Query Expanded](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIQueryExpanded)
 
-### Parsing Custom Feeds
+### Feeds
+* [Feeds Example](https://github.com/csirtgadgets/massive-octo-spice/wiki/Feeds-Example)
+* [Parsing Feeds](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds)
+* [Parsing Feeds Tutorial](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial)
 
 ### Integration
 * [Integration Guides](https://github.com/csirtgadgets/massive-octo-spice/wiki/IntegrationGuides)
@@ -25,9 +30,16 @@
 * [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 
 ### Cookbook
-*[Book](https://github.com/csirtgadgets/massive-octo-spice/wiki/Book)
+* [Book](https://github.com/csirtgadgets/massive-octo-spice/wiki/Book)
 
 ### FAQ
+* [FAQ](https://github.com/csirtgadgets/massive-octo-spice/wiki/FAQ)
 
 ### Advanced
 * [Exploring CIF](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-file-system)
+
+### Development
+
+
+### Orphaned
+* [Monit](https://github.com/csirtgadgets/massive-octo-spice/wiki/Monit)
