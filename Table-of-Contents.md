@@ -3,10 +3,13 @@
 * [Getting Started](https://github.com/csirtgadgets/massive-octo-spice/wiki)
 
 ### Installation
+* [PlatformGuides](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformGuides)
 * (stable) [Ubuntu 14.04 LTS](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu)
 * (stable) [AWS Guide](https://github.com/csirtgadgets/massive-octo-spice/wiki/AWS%20Guide)
 * [Debian7](https://github.com/csirtgadgets/massive-octo-spice/wiki/Debian7)
-* 
+* [PlatformDebian7x](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformDebian7x) 
+* [PlatformUbuntu12](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu12)
+* [PlatformUbuntu14](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu14)
 
 ### Clients
 * [Google Chrome](https://github.com/csirtgadgets/massive-octo-spice/wiki/Chrome)
@@ -28,6 +31,7 @@
 * [Bro](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bro)
 * [Snort](https://github.com/csirtgadgets/massive-octo-spice/wiki/Snort)
 * [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
+* [PassiveDNS](https://github.com/csirtgadgets/massive-octo-spice/wiki/PassiveDNS)
 
 ### Cookbook
 * [Book](https://github.com/csirtgadgets/massive-octo-spice/wiki/Book)
@@ -43,3 +47,6 @@
 
 ### Orphaned
 * [Monit](https://github.com/csirtgadgets/massive-octo-spice/wiki/Monit)
+* [PerlBrew](https://github.com/csirtgadgets/massive-octo-spice/wiki/PerlBrew)
+* [PSGIApache2](https://github.com/csirtgadgets/massive-octo-spice/wiki/PSGIApache2)
+* [PSGINginx](https://github.com/csirtgadgets/massive-octo-spice/wiki/PSGINginx)
