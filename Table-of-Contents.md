@@ -7,8 +7,13 @@
 * (stable) [AWS Guide](https://github.com/csirtgadgets/massive-octo-spice/wiki/AWS%20Guide)
 
 ### Clients
+* [Google Chrome](https://github.com/csirtgadgets/massive-octo-spice/wiki/Chrome)
+* [Firefox](https://github.com/csirtgadgets/massive-octo-spice/wiki/FireFox)
 
 ### API
+* [API](https://github.com/csirtgadgets/massive-octo-spice/wiki/API)
+* [API Observables](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIObservables)
+* [API Query Expanded](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIQueryExpanded)
 
 ### Parsing Custom Feeds
 
@@ -20,6 +25,7 @@
 * [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 
 ### Cookbook
+*[Book](https://github.com/csirtgadgets/massive-octo-spice/wiki/Book)
 
 ### FAQ
 
