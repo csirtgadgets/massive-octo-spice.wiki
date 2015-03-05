@@ -29,7 +29,7 @@ cif-worker
 
 #### Explore the CIF configuration files on the system
 
-/etc/cif/
+[/etc/cif/]
 ```
 $ ls -l /etc/cif/
 -rw-rw---- 1 cif cif  118 Nov 29 16:19 cif-smrt.yml
@@ -53,15 +53,45 @@ client:
   token: <value>
 
 ```
+[/etc/default/]
+```
+$ ls -al /etc/default/ | grep cif
+-rw-r--r--   1 root root  377 Mar  4 12:22 cif
+```
+```
+$ cat /etc/default/cif
+# Directory where the binary distribution resides
+CIF_HOME=/opt/cif
 
-/home/\<user\>/
+PATH=$CIF_HOME/bin:$PATH
+
+if [ -d /opt/cif/lib/perl5 ]; then
+    export PERL5LIB=/opt/cif/lib/perl5
+fi
+
+# Run as this user ID and group ID
+CIF_USER=cif
+CIF_GROUP=cif
+
+# data directory
+DATA_DIR=/var
+LOG_DIR=/var/log
+
+# configuration directory
+CONF_DIR=/etc/cif
+
+# add -d to turn on debugging
+CIF_DEBUGGING=""
+```
+
+[/home/\<user\>/]
 ```
 $ ls -al /home/<user>/ | grep cif
 -rw-rw---- 1 <user> <user>  133 Nov 29 16:19 .cif.yml
 ```
 
 ```
-cat /home/<user>/.cif.yml 
+$ cat /home/<user>/.cif.yml 
 ---
 client:
   no_verify_ssl: 1
@@ -69,7 +99,7 @@ client:
   token: <value>
 ```
 
-/home/cif/
+[/home/cif/]
 ```
 $ ls -l /home/cif/.profile 
 -rw-r--r-- 1 cif cif 746 Nov 29 16:19 /home/cif/.profile
@@ -122,7 +152,7 @@ $ ls -l /etc/cif/rules/example/
 #### Explore the Apache config files
 
 ```
-cat /etc/apache2/cif.conf 
+$ cat /etc/apache2/cif.conf 
 <Proxy *>
     Order deny,allow
     Allow from all
@@ -134,7 +164,7 @@ ProxyPassReverse / http://localhost:5000/
 ```
 
 ```
-cat /etc/apache2/sites-available/default-ssl.conf
+$ cat /etc/apache2/sites-available/default-ssl.conf
 <IfModule mod_ssl.c>
 <VirtualHost _default_:443>
         ServerAdmin webmaster@localhost
