@@ -1,9 +1,3 @@
-## Table of Contents
-
-[Hello World!](#hello-world!)
-
-## Hello World!
-
 ## How do I start, stop, and restart CIF?
 
 CIF ships with several init scripts in /etc/init.d/
