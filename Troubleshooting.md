@@ -4,9 +4,9 @@
 
 ## Hello World!
 
-## How do I start, stop, and restart CIFv2?
+## How do I start, stop, and restart CIF?
 
-CIFv2 ships with several init scripts in /etc/init.d/
+CIF ships with several init scripts in /etc/init.d/
 
 You can restart the individual services with the following commands:
 
@@ -23,3 +23,9 @@ You can restart all the services with this command:
 sudo /etc/init.d/cif-services restart
 ```
 
+## How can I enable debug logging on across all CIF services?
+
+1. Add 'DEBUG' to ```CIF_DEBUGGING``` in ```/etc/default/cif```
+1. Restart all CIF services
+
+  ```sudo /etc/init.d/cif-services restart```
