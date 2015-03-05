@@ -29,6 +29,7 @@ cif-worker
 
 #### Explore the CIF configuration files on the system
 
+/etc/cif/
 ```
 $ ls -l /etc/cif/
 -rw-rw---- 1 cif cif  118 Nov 29 16:19 cif-smrt.yml
@@ -53,6 +54,7 @@ client:
 
 ```
 
+/home/\<user\>/
 ```
 $ ls -al /home/<user>/ | grep cif
 -rw-rw---- 1 <user> <user>  133 Nov 29 16:19 .cif.yml
@@ -67,6 +69,7 @@ client:
   token: <value>
 ```
 
+/home/cif/
 ```
 $ ls -l /home/cif/.profile 
 -rw-r--r-- 1 cif cif 746 Nov 29 16:19 /home/cif/.profile
