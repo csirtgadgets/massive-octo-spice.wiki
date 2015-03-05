@@ -6,6 +6,8 @@
 
 ## How do I start, stop, and restart CIFv2?
 
+CIFv2 ships with several init scripts in /etc/init.d/
+
 You can restart the individual services with the following commands:
 
 ```
