@@ -21,6 +21,7 @@ $ ls -l /opt/cif/bin/
 ```
 $ ls /etc/init.d/ | grep cif
 cif-router
+cif-services
 cif-smrt
 cif-starman
 cif-worker
