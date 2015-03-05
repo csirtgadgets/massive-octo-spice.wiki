@@ -41,8 +41,9 @@
 * [Book](https://github.com/csirtgadgets/massive-octo-spice/wiki/Book)
 * [Sharing](https://github.com/csirtgadgets/massive-octo-spice/wiki/Sharing)
 
-### FAQ
+### Help
 * [FAQ](https://github.com/csirtgadgets/massive-octo-spice/wiki/FAQ)
+* [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting)
 
 ### Advanced
 * [Exploring CIF](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-file-system)
