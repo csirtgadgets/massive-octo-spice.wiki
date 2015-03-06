@@ -48,6 +48,7 @@
 ### Advanced
 * [Exploring the file system](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-file-system)
 * [Exploring the network services](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-listening-network-services)
+* [Exploring the software installed](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-software-packages-installed)
 
 ### Development
 * [Getting Involved](https://github.com/csirtgadgets/massive-octo-spice#getting-involved)
