@@ -19,7 +19,7 @@ sudo /etc/init.d/cif-services restart
 
 ## How can I enable debug logging on across all CIF services?
 
-1. Add 'DEBUG' to ```CIF_DEBUGGING``` in ```/etc/default/cif```
+1. Add '-d' to ```CIF_DEBUGGING``` in ```/etc/default/cif```
 1. Restart all CIF services
 
   ```sudo /etc/init.d/cif-services restart```
