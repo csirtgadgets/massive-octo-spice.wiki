@@ -141,6 +141,34 @@ $ ls -l /etc/cif/rules/default/
 ```
 
 ```
+$ sudo cat /etc/cif/rules/default/drg.yml
+
+parser: pipe
+defaults:
+  tags: scanner
+  protocol: tcp
+  provider: dragonresearchgroup.org
+  altid_tlp: green
+  tlp: amber
+  confidence: 85
+  values:
+    - asn
+    - asn_desc
+    - observable
+    - lasttime
+    - null
+feeds:
+  ssh:
+    remote: http://dragonresearchgroup.org/insight/sshpwauth.txt
+    application: ssh
+    portlist: 22
+  vnc:
+    remote: http://dragonresearchgroup.org/insight/vncprobe.txt
+    application: vnc
+    portlist: 5900-5904
+```
+
+```
 $ ls -l /etc/cif/rules/example/
 -rw-rw---- 1 cif cif 453 Nov 29 16:19 freeform.yml
 -rw-rw---- 1 cif cif 212 Nov 29 16:19 garwarn.yml
