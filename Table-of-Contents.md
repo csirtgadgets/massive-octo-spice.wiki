@@ -46,7 +46,8 @@
 * [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting)
 
 ### Advanced
-* [Exploring CIF](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-file-system)
+* [Exploring the file system](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-file-system)
+* [Exploring the network services](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-listening-network-services)
 
 ### Development
 * [Getting Involved](https://github.com/csirtgadgets/massive-octo-spice#getting-involved)
