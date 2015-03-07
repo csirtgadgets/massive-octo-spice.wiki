@@ -22,3 +22,10 @@ tcp6       0      0 ::1:953            :::*              LISTEN   898/named (Bin
 tcp6       0      0 :::443             :::*              LISTEN   1108/apache2    
 tcp6       0      0 :::5000            :::*              LISTEN   1624/cif.psgi   
 ```
+
+Internet facing Ports:
+* 22 -> SSHd
+* 25 -> Postfix
+* 53 -> Bind9
+* 4961 -> CIF
+* 4963 -> CIF
