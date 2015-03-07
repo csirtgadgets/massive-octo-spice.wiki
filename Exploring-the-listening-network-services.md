@@ -1,3 +1,5 @@
+### Listening network services
+
 A clean installation of CIF on Ubuntu 14.04 should create a network profile similar to this:
 
 ```
@@ -23,9 +25,13 @@ tcp6       0      0 :::443             :::*              LISTEN   1108/apache2
 tcp6       0      0 :::5000            :::*              LISTEN   1624/cif.psgi   
 ```
 
-Internet facing Ports:
+### Internet facing Ports:
 * 22 -> SSHd
 * 25 -> Postfix
 * 53 -> Bind9
 * 4961 -> CIF
 * 4963 -> CIF
+
+### Firewall
+
+No firewall is configure by default on a clean CIF installation. If your CIF installation has a public IP address, you may want to apply a firewall configuration.
