@@ -4,6 +4,8 @@ This installation generally takes 10-15min on hardware with more than 4 cores. G
 ## Setting up the Environment  
 Because @giovino is so awesome, the helper script will configure apache2, bind and install CIF to `/opt/cif` for you, as well as install any required dependencies too!
 
+2015-03-09: **Warning!!** Current build broken, see https://github.com/csirtgadgets/massive-octo-spice/issues/167
+
 1. Bash the EasyButton!(tm)
 
  ```bash
