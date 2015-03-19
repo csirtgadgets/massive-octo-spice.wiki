@@ -6,6 +6,7 @@ Default tags shipped with CIF:
 * hijacked
 * malware
 * phishing
+* rdata
 * scanner
 * suspicious
 * whitelist
