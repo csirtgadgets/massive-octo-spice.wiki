@@ -17,7 +17,7 @@ Default tags shipped with CIF:
 You can see an example on how to search by tags with this command:
 
 ```
-cif --tags malware -f csv
+$ cif --tags malware -f csv
 amber,everyone,2015-03-20T05:04:16Z,withfx.com,,,60.764,malware,,malc0de.com,
 ...
 ```
