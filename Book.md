@@ -9,3 +9,4 @@
 1. [Exploring the network services](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-listening-network-services)
 1. [Exploring the software installed](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-software-packages-installed)
 1. [Exploring Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags)
+1. [Exploring Confidence]()
