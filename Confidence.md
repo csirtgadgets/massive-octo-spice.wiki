@@ -5,6 +5,8 @@ Confidence details the degree of certainty of a given observation. For instance:
 * "I am 85% confident that on `2015-03-20T00:00:01Z` example.com is dropping malware"
 * "I am 95% confident that partner-1's observation that `http://example.com/1.html` on `2015-03-20T00:01:01Z` was being used as a phishing url"
 
+One of the primary use cases for confidence is in the generation of threat intellignece feeds. For example, You may want to generate a de-duplicated feed of observables seen within the last seven days with a confidence of 85% or higher to be used in a network sensor. 
+
 # Details
 
 ## (95 - 99) Certain
