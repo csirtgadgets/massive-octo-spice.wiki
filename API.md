@@ -77,6 +77,7 @@ Current supported parameters include:
 Name|Type|Description
 ----|----|-----------
 q   |string|The observable to query for
+nolog |int| Do NOT log the query
 observable|string|The observable to query for
 cc|string|The country code to filter on
 asn|int|The ASN to filter on
