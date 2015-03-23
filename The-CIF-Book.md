@@ -13,3 +13,7 @@
 1. [Exploring Whitelisting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Whitelist)
 
 ## Chapter 3 - CIF clients
+
+1. Introducing CIF clients
+2. CLI Clients
+3. Web Browser Plugins
