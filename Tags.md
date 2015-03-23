@@ -21,3 +21,4 @@ $ cif --tags malware -f csv
 amber,everyone,2015-03-20T05:04:16Z,withfx.com,,,60.764,malware,,malc0de.com,
 ...
 ```
+For definitions for many of the tags shipped by default see [this page](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tag-Definitions).
