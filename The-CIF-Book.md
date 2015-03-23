@@ -15,5 +15,24 @@
 ## Chapter 3 - CIF clients
 
 1. Introducing CIF clients
-2. CLI Clients
-3. Web Browser Plugins
+1. CLI Clients
+1. Web Browser Plugins
+
+## Chapter 4 - CIF feeds
+
+1. Introducting CIF feeds
+1. Creating feeds
+1. Creating a feed parsing configuration file
+1. Tutorial: Parsing a new threat intelligence feed
+
+## Chapter 5 - CIF API
+
+1. Hello world!
+
+## Chapter 6 - CIF integration
+
+1. Hello world!
+
+## Chapter 7 - CIF Cookbooks
+
+1. Hello world!
