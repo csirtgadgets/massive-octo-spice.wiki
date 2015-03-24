@@ -45,7 +45,7 @@
 
 ## Chapter 7 - CIF Cookbooks
 
-1. Hello world!
+1. [Sharing Threat Intelligence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Sharing-Threat-Intelligence)
 
 ## Chapter 8 - Administration
 
