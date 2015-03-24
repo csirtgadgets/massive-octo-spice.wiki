@@ -32,7 +32,7 @@ There is a bare minimum that one should strive for when sharing threat intellige
 | Parameter Name | Values | Description |
 |---|---|---|
 | address | \<string\> | IP address, URI, domain |
-| assessment | \<string\> | see Assessment (tag?) |
+| tag | \<string\> | see [Tags]() (fixme)|
 | detecttime | \<string\> | ISO 8601 (2013-06-18T10:10:00Z) |
 | portlist | \<int\> | 22,25,80 |
 | protocol | \<int\> \<string\> | 6 or tcp, 17 or udp |
