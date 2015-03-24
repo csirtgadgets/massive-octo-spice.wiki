@@ -36,3 +36,10 @@
 ## Chapter 7 - CIF Cookbooks
 
 1. Hello world!
+
+## Chapter 8 - Administration
+
+1. API key migration
+1. Data migration CIFv1 to CIFv2
+1. Data backup
+1. Distributed Environment
