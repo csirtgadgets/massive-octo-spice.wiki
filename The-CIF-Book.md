@@ -14,6 +14,7 @@
 1. [Exploring Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags)
 1. [Exploring Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence)
 1. [Exploring Whitelisting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Whitelist)
+1. Exploring Group support
 
 ## Chapter 3 - CIF clients
 
