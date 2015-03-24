@@ -1,6 +1,9 @@
 ## Chapter 1 - Introduction
 
-1. [What is the Collective Intelligence Framework?](https://github.com/csirtgadgets/massive-octo-spice/wiki/Introduction)
+1. [What is the Collective Intelligence Framework (CIF)?](https://github.com/csirtgadgets/massive-octo-spice/wiki/Introduction)
+1. The CIF community
+1. Who supports CIF?
+
 
 ## Chapter 2 - Getting Started
 
