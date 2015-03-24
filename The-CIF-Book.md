@@ -35,7 +35,13 @@
 
 ## Chapter 6 - CIF integration
 
-1. Hello world!
+1. Request Tracker
+1. NFSEN
+1. Snort
+1. Bro
+1. Bind
+1. Tipping Point
+1. ELSA
 
 ## Chapter 7 - CIF Cookbooks
 
