@@ -20,10 +20,6 @@ username               groups   admin read write acl expires revoked token
 john.smith@example.com everyone       yes                            b76b0ac05393936c34aa3151f3d0a123f822e6c83f73c887fd0f3de96c15797b
 ```
 
-### Modify a user
-
-Need an example on how to set the write permission and how to set an expiration date. 
-
 ### Delete a user
 
 ```
@@ -31,3 +27,51 @@ Need an example on how to set the write permission and how to set an expiration 
 [2015-03-25T11:54:22,932Z][INFO]: 1 tokens deleted...
 ```
 
+### Modify a user
+
+The only things you can modify to an existing user are:
+
+* generate a new token
+* remove a token
+* revoke a user / token
+
+If you want to change the following properties you have delete the user and create a new user:
+
+* username
+* admin flag
+* read flag
+* write flag
+* expires date
+
+### Usage text
+
+```
+$ /opt/cif/bin/cif-tokens -h
+
+Usage: /opt/cif/bin/cif-tokens [OPTION]
+
+Options:
+
+    -h, --help      this message     
+   
+    --username      specify a username
+    --admin         set the admin flag for the user
+    --read          set read permissions for a token
+    --write         set write permissions for a token
+    --expires       set an expiration date for the token
+    
+Actions:
+
+    --new           generate a new token               
+    --delete        remove token
+    --revoke        revoke a user / token
+    
+Advanced:
+
+    --generate-config-path      generate a new config with token
+    --generate-config-remote    default: https://localhost
+    --generate-config-tls       default: true
+    
+ Examples:
+    /opt/cif/bin/cif-tokens --new --user me@example.com --expires 2016-07-01 --admin
+```
