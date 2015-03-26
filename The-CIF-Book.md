@@ -44,7 +44,7 @@
 1. NFSEN
 1. Snort
 1. Bro
-1. Bind
+1. [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 1. Tipping Point
 1. ELSA
 
