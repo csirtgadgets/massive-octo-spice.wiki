@@ -30,7 +30,7 @@
 1. Introducting CIF feeds
 1. Creating feeds
 1. Creating a feed parsing configuration file
-1. Tutorial: Parsing a new threat intelligence feed
+1. [Tutorial: Parsing a new threat intelligence feed](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial)
 
 ## Chapter 5 - CIF API
 
