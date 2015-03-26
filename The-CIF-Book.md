@@ -41,6 +41,7 @@
 ## Chapter 6 - CIF integration
 
 1. Request Tracker
+1. [Kibana](https://github.com/csirtgadgets/massive-octo-spice/wiki/KibanaGuide)
 1. NFSEN
 1. Snort
 1. [Bro](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bro)
