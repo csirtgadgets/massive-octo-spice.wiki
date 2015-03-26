@@ -48,6 +48,7 @@
 1. [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 1. Tipping Point
 1. ELSA
+1. [PassiveDNS](https://github.com/csirtgadgets/massive-octo-spice/wiki/PassiveDNS)
 
 ## Chapter 7 - CIF Cookbooks
 
