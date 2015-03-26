@@ -43,7 +43,7 @@
 1. Request Tracker
 1. NFSEN
 1. Snort
-1. Bro
+1. [Bro](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bro)
 1. [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 1. Tipping Point
 1. ELSA
