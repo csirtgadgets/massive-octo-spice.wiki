@@ -13,9 +13,9 @@ and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-
 # Hardware
 ## Small Instance
 * an x86-64bit platform
-* at-least 8GB ram
-* at-least 4 cores
-* at-least 100GB of free (after OS install) disk space
+* at-least 16GB ram
+* at-least 8 cores
+* at-least 250GB of free (after OS install) disk space
 
 ## Large Instance
 * an x86-64bit platform
