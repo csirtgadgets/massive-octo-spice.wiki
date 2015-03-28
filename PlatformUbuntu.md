@@ -24,6 +24,7 @@ roundtrip: 0.518493 ms
 1. perform an initial `cif-smrt` test run  
 
   ```bash
+  $ sudo service monit stop
   $ sudo service cif-smrt stop
   $ sudo -u cif /opt/cif/bin/cif-smrt --testmode -d
   [2014-10-21T15:17:10,668Z][INFO][main:322]: cleaning up tmp: /var/smrt/cache
@@ -37,6 +38,7 @@ roundtrip: 0.518493 ms
 
     ```bash
     $ sudo service cif-smrt start
+    $ sudo service monit start
     ```
 
 1. test out a query:
