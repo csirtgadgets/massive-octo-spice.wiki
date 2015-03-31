@@ -239,3 +239,12 @@ zone "dbl.spamhaus.org" {
     forwarders { };
 };
 ```
+
+#### Explore the Monit configuration files
+
+```
+$ ls -l /etc/monit/conf.d/
+
+-rw-r--r-- 1 root root 846 Mar 28 13:49 cif
+-rw-r--r-- 1 root root 355 Mar 28 13:49 elasticsearch
+```
