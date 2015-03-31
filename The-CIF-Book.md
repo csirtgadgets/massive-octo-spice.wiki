@@ -54,7 +54,7 @@
 
 ## Chapter 8 - Administration
 
-1. 1. [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting)
+1. [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting)
 1. API key migration
 1. Data migration CIFv1 to CIFv2
 1. Data backup
