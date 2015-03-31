@@ -2,7 +2,7 @@
 
 1. [What is the Collective Intelligence Framework (CIF)?](https://github.com/csirtgadgets/massive-octo-spice/wiki/Introduction)
 1. [The CIF community](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Community)
-1. Who supports CIF?
+1. [Who supports CIF?](https://github.com/csirtgadgets/massive-octo-spice/wiki/Who-supports-CIF%3F)
 1. [Frequently asked questions](https://github.com/csirtgadgets/massive-octo-spice/wiki/FAQ)
 
 ## Chapter 2 - Getting Started
