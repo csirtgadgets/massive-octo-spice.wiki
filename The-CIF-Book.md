@@ -1,11 +1,9 @@
 ## Chapter 1 - Introduction
 
 1. [What is the Collective Intelligence Framework (CIF)?](https://github.com/csirtgadgets/massive-octo-spice/wiki/Introduction)
-1. The CIF community
+1. [The CIF community](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Community)
 1. Who supports CIF?
 1. [Frequently asked questions](https://github.com/csirtgadgets/massive-octo-spice/wiki/FAQ)
-1. [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting)
-
 
 ## Chapter 2 - Getting Started
 
@@ -56,6 +54,7 @@
 
 ## Chapter 8 - Administration
 
+1. 1. [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting)
 1. API key migration
 1. Data migration CIFv1 to CIFv2
 1. Data backup
