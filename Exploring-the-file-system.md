@@ -248,3 +248,12 @@ $ ls -l /etc/monit/conf.d/
 -rw-r--r-- 1 root root 846 Mar 28 13:49 cif
 -rw-r--r-- 1 root root 355 Mar 28 13:49 elasticsearch
 ```
+
+#### Explore the weekly crontab
+
+```
+$ ls -l cif* /etc/cron.weekly/
+
+-rwxr-xr-x 1 root root   49 Mar 28 13:49 cif-router
+-rwxr-xr-x 1 root root   50 Mar 28 13:49 cif-worker
+```
