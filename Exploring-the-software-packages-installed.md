@@ -3,7 +3,7 @@
 * Bind9
 * CIF
 * Elasticsearch
+* Java
 * Monit
 * Openjdk-7-jre-headless
-* Java
 * Postfix
