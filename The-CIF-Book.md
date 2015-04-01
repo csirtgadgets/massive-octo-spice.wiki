@@ -34,7 +34,6 @@
 
 1. [Exploring the API](https://github.com/csirtgadgets/massive-octo-spice/wiki/API)
 1. [Observables](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIObservables)
-1. [Query](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIQueryExpanded)
 
 ## Chapter 6 - CIF integration
 
