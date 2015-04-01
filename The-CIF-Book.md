@@ -23,19 +23,22 @@
 1. CLI Clients
 1. Web Browser Plugins
 
-## Chapter 4 - CIF feeds
+## Chapter 4 - External sources of Threat Intelligence
 
-1. Introducting CIF feeds
-1. Creating feeds
 1. [Creating a feed parsing configuration file](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds)
 1. [Tutorial: Parsing a new threat intelligence feed](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial)
 
-## Chapter 5 - CIF API
+## Chapter 5 - Generating Threat Intelligence feeds
+
+1. Introducting CIF feeds
+1. Creating feeds
+
+## Chapter 6 - CIF API
 
 1. [Exploring the API](https://github.com/csirtgadgets/massive-octo-spice/wiki/API)
 1. [Observables](https://github.com/csirtgadgets/massive-octo-spice/wiki/APIObservables)
 
-## Chapter 6 - CIF integration
+## Chapter 7 - CIF integration
 
 1. Request Tracker
 1. [Kibana](https://github.com/csirtgadgets/massive-octo-spice/wiki/KibanaGuide)
@@ -47,11 +50,11 @@
 1. ELSA
 1. [PassiveDNS](https://github.com/csirtgadgets/massive-octo-spice/wiki/PassiveDNS)
 
-## Chapter 7 - CIF Cookbooks
+## Chapter 8 - CIF Cookbooks
 
 1. [Sharing Threat Intelligence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Sharing-Threat-Intelligence)
 
-## Chapter 8 - Administration
+## Chapter 9 - Administration
 
 1. [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting)
 1. API key migration
@@ -60,5 +63,5 @@
 1. Distributed Environment
 1. Monit
 
-## Chapter 9 - Development
+## Chapter 10 - Development
 1. Introduction
