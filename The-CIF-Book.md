@@ -16,7 +16,7 @@
 1. [Exploring Whitelisting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Whitelist)
 1. [Exploring Tokens](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-tokens)
 1. Exploring Groups
-1. [Exploring the OSINT pre-configured](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-OSINT-shipped-by-default)
+1. [Exploring the OSINT pre-configured](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-OSINT-pre-configured)
 
 ## Chapter 3 - CIF clients
 
