@@ -10,6 +10,7 @@ Default tags shipped with CIF:
 * phishing
 * rdata
 * scanner
+* search
 * suspicious
 * whitelist
 * zeus
