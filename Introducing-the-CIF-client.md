@@ -1,1 +1,1 @@
-Hello World!
+The primary way you will interact with your CIF installation is CIF CLI client installed at ```/usr/local/bin/cif```.
