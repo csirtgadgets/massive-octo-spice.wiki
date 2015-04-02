@@ -1,1 +1,1 @@
-https://code.google.com/p/collective-intelligence-framework/w/edit/ClientInstall_Browser_v1
+https://code.google.com/p/collective-intelligence-framework/wiki/ClientInstall_Browser_v1
