@@ -20,7 +20,7 @@
 
 ## Chapter 3 - CIF clients
 
-1. Introducing CIF clients
+1. [Introducing CIF clients](https://github.com/csirtgadgets/massive-octo-spice/wiki/Introducing-CIF-clients)
 1. CLI Clients
 1. Web Browser Plugins
 
