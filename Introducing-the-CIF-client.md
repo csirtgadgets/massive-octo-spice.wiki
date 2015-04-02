@@ -8,3 +8,17 @@ This first thing you'll want to do is get familiar with the CIF client by readin
 $ /usr/local/bin/cif -h
 ...
 ```
+
+### Examples
+
+Here are many examples on how one might use the CIF client:
+
+#### Infrastructure
+
+1. ipv4 query:
+
+  ```cif -q 130.201.0.2```
+1. ipv4 prefix query:
+
+  ```cif -q 130.201.0.0/16```
+
