@@ -40,14 +40,11 @@
 
 ## Chapter 7 - CIF integration
 
-1. Request Tracker
 1. [Kibana](https://github.com/csirtgadgets/massive-octo-spice/wiki/KibanaGuide)
-1. NFSEN
 1. [Snort](https://github.com/csirtgadgets/massive-octo-spice/wiki/Snort)
 1. [Bro](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bro)
 1. [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 1. [Tipping Point](https://github.com/csirtgadgets/massive-octo-spice/wiki/TippingPoint)
-1. ELSA
 1. [PassiveDNS](https://github.com/csirtgadgets/massive-octo-spice/wiki/PassiveDNS)
 
 ## Chapter 8 - CIF Cookbooks
