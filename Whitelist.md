@@ -17,13 +17,11 @@ By default CIF is configured with the following whitelists:
  * https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/default/alexa.yml
  * https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/default/mirc.yml
  
-Looking at the 00_whitelist.yml file you'll see there are additional configuration files that contribute to whitelisting.
-
-(_**Wes is this true?**_) When these feeds are processed via cif_smrt using the '-M' flag, cif_smrt applies the following logic:
+Looking at the 00_whitelist.yml file you'll see there are additional configuration files that contribute to whitelisting. When these feeds are processed, the CIF API applies the following logic:
 
  * resolve all domains to their ip's, slightly degrade the confidence value, whitelist the ip's
  * resolve all ip's to their bgp prefix, slightly degrade the confidence value, whitelist the prefix (/16, /18, /22, /24, etc).
-
+ 
 For example:
 
  1. google.com is given the assessment 'whitelist' with a confidence value of 95%
