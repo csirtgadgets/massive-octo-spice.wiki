@@ -1,5 +1,3 @@
-# THIS DOC UNDER CONSTRUCTION
-
 # Overview
 This document assumes you have the [perl SDK](https://github.com/csirtgadgets/p5-cif-sdk) successfully installed and a valid ~/.cif.yml config.
 
