@@ -59,6 +59,7 @@ Options:
     --read          set read permissions for a token
     --write         set write permissions for a token
     --expires       set an expiration date for the token
+    --groups        set the group information about the key (default: 'everyone')
     
 Actions:
 
