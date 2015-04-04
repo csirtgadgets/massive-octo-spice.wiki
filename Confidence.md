@@ -29,7 +29,7 @@ One of the primary use cases for confidence is in the generation of threat intel
 * could be leveraged in traffic mitigation processes (eg: dns sink-holing), contains slight risk of collateral damage, but still severely mitigated by native whitelisting process.
 
 ## (50 - 74) Not Confident
-* sear *ches (50)
+* searches (50)
 * machine generated data or enumerated data
 * some feeds might fall in the category if the author is lazy, or trying to cram too much into the feed
 * examples might include a domains list where the author is simply taking a botnet urls list and posting just the domains as a feed (65)
