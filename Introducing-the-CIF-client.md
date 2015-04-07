@@ -58,6 +58,24 @@ Here are many examples of how to use the CIF client:
 
   ```cif -q <SHA512 checksum>```
 
+#### Observable Type
+
+#### Tags
+
+#### Country Code
+
+#### ASN
+
+#### Provider
+
+#### Confidence
+
+#### Application
+
+#### Related data
+
+#### Group
+
 #### Format
 
 The CIF client can supports several different output formats.
@@ -77,3 +95,7 @@ The CIF client can supports several different output formats.
 1. Bro
 
   ```cif -q google.com -f bro```
+
+#### Limit
+
+#### Time
