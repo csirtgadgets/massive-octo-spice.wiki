@@ -52,4 +52,8 @@ Here are many examples on how one might use the CIF client:
 
   ```cif -q 57c64d62e79a5b9829e5a902e4a3fb22ff618d89```
 1. sha256 query:
+
+   ```cif -q b712dfc617a327ce948e3341fa4d3f759988c299fcdbc80630f8b3c2c5408be2```
 1. sha512 query:
+
+  ```cif -q e17aad1b1c76bd8c1c0b6e519e219d62a19ae7dff2f7fa3073021b8482c848f1ca881464f82f2ff659901da721a053cde4384848d7e50e9dbbf34ea7a6c50d79```
