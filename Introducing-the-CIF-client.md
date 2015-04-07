@@ -57,3 +57,23 @@ Here are many examples of how to use the CIF client:
 1. sha512 query:
 
   ```cif -q <SHA512 checksum>```
+
+#### Format
+
+The CIF client can supports several different output formats.
+
+1. Table
+
+  ```cif -q google.com -f table```
+1. CSV
+
+  ```cif -q google.com -f csv```
+1. JSON
+
+  ```cif -q google.com -f json```
+1. Snort
+
+  ```cif -q google.com -f snort```
+1. Bro
+
+  ```cif -q google.com -f bro```
