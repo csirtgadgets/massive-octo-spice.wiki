@@ -21,4 +21,13 @@ Here are many examples on how one might use the CIF client:
 1. ipv4 prefix query:
 
   ```cif -q 130.201.0.0/16```
+1. ipv6 query:
+
+  ```cif -q 2001:4860:4860::8888```
+
+#### FQDN
+
+1. top level domain query:
+
+  ```cif -q google.com```
 
