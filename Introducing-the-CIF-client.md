@@ -30,4 +30,26 @@ Here are many examples on how one might use the CIF client:
 1. top level domain query:
 
   ```cif -q google.com```
+1. sub-domain query:
 
+  ```cif -q plus.google.com```
+
+### URL
+
+1. url query:
+
+  ```cif -q 'http://www.google.com'```
+
+### Hash
+
+1. uuid query:
+
+  ```cif -q de305d54-75b4-431b-adb2-eb6b9e546013```
+1. md5 query:
+
+  ```cif -q 3b6a927c890f067ad524baac9d751480```
+1. sha1 query:
+
+  ```cif -q 57c64d62e79a5b9829e5a902e4a3fb22ff618d89```
+1. sha256 query:
+1. sha512 query:
