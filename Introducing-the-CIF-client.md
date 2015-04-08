@@ -129,6 +129,12 @@ A few examples:
 
 #### Group
 
+Query of filter by group, groups are specified at ingest
+
+Example:
+
+  ```cif --group everyone```
+
 #### Format
 
 The CIF client can supports several different output formats.
