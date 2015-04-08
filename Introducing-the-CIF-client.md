@@ -123,6 +123,14 @@ A few examples:
 
 #### Confidence
 
+Query of filter by confidence, confidence is specified at ingest
+
+A few examples:
+
+  ```cif -c 95```
+
+  ```cif -c 85```
+
 #### Application
 
 #### Related data
