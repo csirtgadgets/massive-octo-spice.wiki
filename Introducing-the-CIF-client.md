@@ -60,6 +60,25 @@ Here are many examples on how to use the CIF client:
 
 #### Observable Type
 
+Search or filter by observable type
+
+1. IPv4
+
+  ```cif --otype ipv4```
+1. IPv6
+
+  ```cif --otype ipv6```
+1. FQDN
+
+  ```cif --otype fqdn```
+1. URL
+
+  ```cif --otype url```
+
+1. Email
+
+  ```cif --otype email```
+
 #### Tags
 
 #### Country Code
