@@ -190,3 +190,7 @@ A few examples:
   ```cif --otype fqdn -l 3```
 
 #### Time
+
+CIF has many filters that allow you to filter your queries by time. 
+
+1. Lastime - specify filter based on lasttime timestmap (less than)
