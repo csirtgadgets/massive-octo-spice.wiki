@@ -193,6 +193,22 @@ A few examples:
 
 CIF has many filters that allow you to filter your queries by time. 
 
-1. Lastime - specify filter based on lasttime timestmap (less than)
+1. Lasttime - specify filter based on lasttime timestmap (less than)
 
   ```cif --otype url --lasttime 2015-04-07T00:00Z```
+1. Firsttime - specify filter based on firsttime timestmap (greater than)
+
+  ```cif --otype url --firsttime 2015-04-07T00:00Z```
+1. Reporttime - specify filter based on reporttime timestmap (greater than)
+
+  ```cif --otype url --reporttime 2015-04-07T00:00Z```
+1. Reporttime-end - specify filter based on reporttime timestmap (less than)
+
+  ```cif --otype url --reporttime-end 2015-04-07T00:00Z```
+1. Today - auto-sets reporttime to today, 00:00:00Z (UTC)
+
+  ```cif --otype url --today```
+1. Last hour - auto-sets reporttime to the beginning of the previous full hour and reporttimeend to end of previous full hour
+
+  ```cif --otype url --last-hour```
+  
