@@ -181,4 +181,12 @@ The CIF client can supports several different output formats.
 
 #### Limit
 
+Limit the number of results returned by CIF
+
+A few examples:
+
+  ```cif --application http -l 5```
+  
+  ```cif --otype fqdn -l 3```
+
 #### Time
