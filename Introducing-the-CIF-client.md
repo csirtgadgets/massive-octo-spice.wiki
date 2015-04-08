@@ -11,7 +11,7 @@ $ /usr/local/bin/cif -h
 
 ### Examples
 
-Here are many examples of how to use the CIF client:
+Here are many examples on how to use the CIF client:
 
 #### Infrastructure
 
