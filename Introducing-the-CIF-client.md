@@ -83,7 +83,7 @@ Query or filter by observable type
 
 Query or filter by [tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags)
 
-A few examples
+A few examples:
 
   ```cif --tags malware```
 
@@ -92,6 +92,14 @@ A few examples
 CIF ships with a handful of tags but you can add your own to any data you ingest in CIF.
 
 #### Country Code
+
+Query or filter by country code
+
+A few examples:
+
+  ```cif --cc US```
+
+  ```cif --cc CN```
 
 #### ASN
 
