@@ -194,3 +194,5 @@ A few examples:
 CIF has many filters that allow you to filter your queries by time. 
 
 1. Lastime - specify filter based on lasttime timestmap (less than)
+
+  ```cif --otype url --lasttime 2015-04-07T00:00Z```
