@@ -143,6 +143,14 @@ A few examples:
 
 #### Related data
 
+Query of filter by rdata
+
+A few examples:
+
+  ```cif --rdata ns1.pixelshouse.com```
+
+  ```cif --rdata ns577.hostgator.com```
+
 #### Group
 
 Query of filter by group, groups are specified at ingest
