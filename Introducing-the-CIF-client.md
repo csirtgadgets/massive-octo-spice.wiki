@@ -60,7 +60,7 @@ Here are many examples on how to use the CIF client:
 
 #### Observable Type
 
-Search or filter by observable type
+Query or filter by observable type
 
 1. IPv4
 
