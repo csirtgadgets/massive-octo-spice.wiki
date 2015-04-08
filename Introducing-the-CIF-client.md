@@ -113,6 +113,14 @@ A few examples:
 
 #### Provider
 
+Query of filter by provider, providers are specified at ingest
+
+A few examples:
+
+  ```cif --provider spamhaus.org```
+
+  ```cif --provider dshield.org``` 
+
 #### Confidence
 
 #### Application
