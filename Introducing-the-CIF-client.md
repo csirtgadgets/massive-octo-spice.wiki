@@ -133,6 +133,14 @@ A few examples:
 
 #### Application
 
+Query of filter by application, application is specified at ingest
+
+A few examples:
+
+  ```cif --application ssh```
+
+  ```cif --application http```
+
 #### Related data
 
 #### Group
