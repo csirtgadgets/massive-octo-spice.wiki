@@ -13,17 +13,12 @@ $ /usr/local/bin/cif -h
 
 Here are many examples on how to use the CIF client:
 
-#### Infrastructure
-
-1. ipv4 query:
-
-  ```cif -q 130.201.0.2```
-1. ipv4 prefix query:
-
-  ```cif -q 130.201.0.0/16```
-1. ipv6 query:
-
-  ```cif -q 2001:4860:4860::8888```
+#### IP Based Queires
+  ```
+  $ cif -q 130.201.0.2
+  $ cif -q 130.201.0.0/16
+  $ cif -q 2001:4860:4860::8888
+  ```
 
 #### FQDN
 
