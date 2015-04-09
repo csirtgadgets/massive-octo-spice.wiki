@@ -13,7 +13,7 @@ $ /usr/local/bin/cif -h
 
 Here are many examples on how to use the CIF client:
 
-#### IP Based Queires
+#### IP Based Queries
   ```
   $ cif -q 130.201.0.2
   $ cif -q 130.201.0.0/16
