@@ -14,26 +14,25 @@ $ /usr/local/bin/cif -h
 Here are many examples on how to use the CIF client:
 
 #### IP Based Queries
+
   ```
   $ cif -q 130.201.0.2
   $ cif -q 130.201.0.0/16
   $ cif -q 2001:4860:4860::8888
   ```
 
-#### FQDN
+#### FQDNs
 
-1. top level domain query:
+  ```
+  $ cif -q google.com
+  $ cif -q plus.google.com
+  ```
 
-  ```cif -q google.com```
-1. sub-domain query:
+### URLs
 
-  ```cif -q plus.google.com```
-
-### URL
-
-1. url query:
-
-  ```cif -q 'http://www.google.com'```
+  ```
+  $ cif -q 'http://www.google.com'
+  ```
 
 ### Hash
 
