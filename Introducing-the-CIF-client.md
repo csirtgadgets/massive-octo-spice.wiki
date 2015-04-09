@@ -205,4 +205,12 @@ CIF has many filters that allow you to filter your queries by time.
 1. Last hour - auto-sets reporttime to the beginning of the previous full hour and reporttimeend to end of previous full hour
 
   ```cif --otype url --last-hour```
+
+#### Feed
+
+Note: this feature has not yet been completed. 
+
+Pulls a precompiled feed from CIF if generated. 
+
+  ```cif --feed```
   
