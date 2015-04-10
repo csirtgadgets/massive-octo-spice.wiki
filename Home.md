@@ -25,7 +25,7 @@ and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-
 * RAID + LVM knowledge
 
 # What's new in v2?
-* Made the install process significantly easier ([six lines](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu))
+* Made the install process significantly easier ([two lines](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu))
 * Data is stored as JSON, IODEF and Protocol buffers have been removed
 * The datastore is [ElasticSearch](http://www.elasticsearch.org/overview/elasticsearch), you can access your data with [Kibana](http://www.elasticsearch.org/overview/kibana/)
 * Added support for Tags
