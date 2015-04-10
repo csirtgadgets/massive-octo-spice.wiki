@@ -1,4 +1,4 @@
-To demonstrate the capabilities of CIF and provide some usefulness out of the box, CIF ships with some Open-source Intelligence (OSINT) preconfigured. You can find explore the default OSINT via the [github repo](https://github.com/csirtgadgets/massive-octo-spice/tree/master/src/rules/default) or by listing the configuration files on your CIF server:
+To demonstrate the capabilities of CIF and provide some usefulness out of the box, CIF ships with many Open-source Intelligence (OSINT) feeds preconfigured. You can find explore the default OSINT via the [github repo](https://github.com/csirtgadgets/massive-octo-spice/tree/master/src/rules/default) or by listing the configuration files on your CIF server:
 
 ```
 $ sudo ls -l /etc/cif/rules/default/
