@@ -25,4 +25,4 @@ CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with 
 
 ### More examples
 
-Additional example feed configuration files can be found here. 
+Additional example feed configuration files can be found [here](https://github.com/csirtgadgets/massive-octo-spice/tree/develop/src/rules/example). 
