@@ -58,7 +58,7 @@
 1. Data migration CIFv1 to CIFv2
 1. Data backup
 1. Distributed Environment
-1. Monit
+1. [Monit](https://github.com/csirtgadgets/massive-octo-spice/wiki/Monit)
 
 ## Chapter 10 - Development
 1. Introduction
