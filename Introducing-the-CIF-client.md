@@ -60,111 +60,105 @@ Query or filter by observable type
 
 Query or filter by [tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags)
 
-A few examples:
+CIF ships with a handful of tags but you can add your own to any data you ingest in CIF. A few examples:
 
-  ```cif --tags malware```
-
-  ```cif --tags botnet```
-
-CIF ships with a handful of tags but you can add your own to any data you ingest in CIF.
+  ```
+  $ cif --tags malware
+  $ cif --tags botnet
+  $ cif --tags phishing
+  $ cif --tags scanner
+  $ cif --tags zeus
+  $ cif --tags hijacked
+  ```
 
 #### Country Code
 
-Query or filter by country code
+Query or filter by country code. A few examples:
 
-A few examples:
-
-  ```cif --cc US```
-
-  ```cif --cc CN```
+  ```
+  $ cif --cc US
+  $ cif --cc CN
+  $ cif --cc JP
+  ```
 
 #### ASN
 
-Query or filter by ASN
+Query or filter by ASN. A few examples:
 
-A few examples:
-
-  ```cif --asn 36351```
-
-  ```cif --asn 199789```
+  ```
+  $ cif --asn 36351
+  $ cif --asn 199789
+  ```
 
 #### Provider
 
-Query of filter by provider, providers are specified at ingest
+Query of filter by provider, providers are specified at ingest. A few examples:
 
-A few examples:
-
-  ```cif --provider spamhaus.org```
-
-  ```cif --provider dshield.org``` 
+  ```
+  $ cif --provider spamhaus.org
+  $ cif --provider dshield.org
+  $ cif --provider dragonresearchgroup.org
+  ```
 
 #### Confidence
 
-Query of filter by confidence, confidence is specified at ingest
+Query of filter by confidence, confidence is specified at ingest. A few examples:
 
-A few examples:
-
-  ```cif -c 95```
-
-  ```cif -c 85```
+  ```
+  $ cif -c 95
+  $ cif -c 85
+  $ cif -c 35
+  ```
 
 #### Application
 
-Query of filter by application, application is specified at ingest
+Query of filter by application, application is specified at ingest. A few examples:
 
-A few examples:
-
-  ```cif --application ssh```
-
-  ```cif --application http```
+  ```
+  $ cif --application ssh
+  $ cif --application http
+  ```
 
 #### Related data
 
-Query of filter by rdata
+Query of filter by rdata. A few examples:
 
-A few examples:
-
-  ```cif --rdata ns1.pixelshouse.com```
-
-  ```cif --rdata ns577.hostgator.com```
+  ```
+  $ cif --rdata ns1.pixelshouse.com
+  $ cif --rdata ns577.hostgator.com
+  $ cif --rdata google.com
+  ```
 
 #### Group
 
-Query of filter by group, groups are specified at ingest
+Query of filter by group, groups are specified at ingest. Example:
 
-Example:
-
-  ```cif --group everyone```
+  ```
+  $ cif --group everyone
+  $ cif --group group1,group2,everyone
+  ```
 
 #### Format
 
-The CIF client can supports several different output formats.
+The CIF client can supports several different output formats:
 
-1. Table
-
-  ```cif -q google.com -f table```
-1. CSV
-
-  ```cif -q google.com -f csv```
-1. JSON
-
-  ```cif -q google.com -f json```
-1. Snort
-
-  ```cif -q google.com -f snort```
-1. Bro
-
-  ```cif -q google.com -f bro```
+  ```
+  $ cif -q google.com -f table
+  $ cif -q google.com -f json
+  $ cif -q google.com -f csv
+  $ cif -q google.com -f snort
+  $ cif -q google.com -f bro
+  ```
 
 #### Limit
 
-Limit the number of results returned by CIF
+Limit the number of results returned by CIF. A few examples:
 
-A few examples:
-
-  ```cif --application http -l 5```
-  
-  ```cif --otype fqdn -l 3```
+  ```
+  $ cif --cc us --limit 5
+  $ cif --application http -l 5
+  $ cif --otype fqdn -l 3
+  ```
 
 #### Time
 
