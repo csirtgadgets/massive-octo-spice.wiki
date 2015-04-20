@@ -32,46 +32,28 @@ Here are many examples on how to use the CIF client:
 
   ```
   $ cif -q 'http://www.google.com'
+  $ cif -q 'https://www.google.com/search?12345.html'
   ```
 
-### Hash
+### Hashes
 
-1. uuid query:
+  ```
+  $ cif -q de305d54-75b4-431b-adb2-eb6b9e546013                              # uuid
+  $ cif -q 3b6a927c890f067ad524baac9d751480                                  # md5
+  $ cif -q 57c64d62e79a5b9829e5a902e4a3fb22ff618d89                          # sha1
+  $ cif -q b712dfc617a327ce948e3341fa4d3f759988c299fcdbc80630f8b3c2c5408be2  # sha256
+  ```
 
-  ```cif -q de305d54-75b4-431b-adb2-eb6b9e546013```
-1. md5 query:
-
-  ```cif -q 3b6a927c890f067ad524baac9d751480```
-1. sha1 query:
-
-  ```cif -q 57c64d62e79a5b9829e5a902e4a3fb22ff618d89```
-1. sha256 query:
-
-   ```cif -q b712dfc617a327ce948e3341fa4d3f759988c299fcdbc80630f8b3c2c5408be2```
-1. sha512 query:
-
-  ```cif -q <SHA512 checksum>```
-
-#### Observable Type
+#### by Observable Type
 
 Query or filter by observable type
 
-1. IPv4
-
-  ```cif --otype ipv4```
-1. IPv6
-
-  ```cif --otype ipv6```
-1. FQDN
-
-  ```cif --otype fqdn```
-1. URL
-
-  ```cif --otype url```
-
-1. Email
-
-  ```cif --otype email```
+  ```
+  $ cif --otype ipv4   # ipv4 address
+  $ cif --otype ipv6   # ipv6 address
+  $ cif --otype fqdn   # fully qualified domain address
+  $ cif --otype url    # url address
+  $ cif --otype email  # email address
 
 #### Tags
 
