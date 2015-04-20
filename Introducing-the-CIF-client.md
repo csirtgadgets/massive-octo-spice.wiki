@@ -54,6 +54,7 @@ Query or filter by observable type
   $ cif --otype fqdn   # fully qualified domain address
   $ cif --otype url    # url address
   $ cif --otype email  # email address
+  ```
 
 #### Tags
 
