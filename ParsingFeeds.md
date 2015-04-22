@@ -35,6 +35,7 @@ feeds:
 | altid_tlp | \<string\> | white, green, amber, red | no |
 | application | \<string\> | ? | no |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | ? |
+| parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss | ? |
 | pattern | \<string\> | Perl regex with capturing | no |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
 | protocol | \<int\> \<string\> | 6 or tcp, 17 or udp | no |
