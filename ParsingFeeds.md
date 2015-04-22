@@ -30,6 +30,16 @@ feeds:
 ```
 ### Common Parameters
 
+| Parameter Name | Values | Description | Required
+|---|---|---|---|
+| x |  x | x  | x|
+|   |   |   | |
+|   |   |   | |
+|   |   |   | |
+|   |   |   | |
+|   |   |   | |
+|   |   |   | |
+
 ### Delimited Text Files
 
 ### Non-Delimited Text Files
