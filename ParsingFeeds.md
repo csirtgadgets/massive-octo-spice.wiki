@@ -36,8 +36,12 @@ feeds:
 | altid_tlp | \<string\> | white, green, amber, red | no |
 | application | \<string\> | ? | no |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | ? |
+| content | ? | ? | no |
 | description | \<string\>| ? | no |
 | end | \<int\> | ? | no |
+| header | ? | ? | no |
+| lasttime | ? | ? | ? |
+| observable | ? | ? | ? |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss | ? |
 | pattern | \<string\> | Perl regex with capturing | no |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
@@ -48,7 +52,7 @@ feeds:
 | tags | \<string\> | One or more (comma separated) words that describe the data | yes |
 | tlp | \<string\> | white, green, amber, red | no |
 | values | \<string\> | Used with pattern; parameter names associated captured regex variable | no |
-| x | x | x | x |
+| ? | ? | ? | ? |
 
 
 ### Delimited Text Files
