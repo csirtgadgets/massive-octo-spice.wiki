@@ -41,12 +41,14 @@ feeds:
 | end | \<int\> | ? | no |
 | header | ? | ? | no |
 | lasttime | ? | ? | ? |
+| null | ? | ? | ? |
 | observable | ? | ? | ? |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss | ? |
 | pattern | \<string\> | Perl regex with capturing | no |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
 | protocol | \<int\> \<string\> | 6 or tcp, 17 or udp | no |
 | provider | \<string\> | Friendly name of entity providing the feed | yes |
+| rank | ? | ? | ? |
 | remote | \<string\> | http(s) URL of feed | yes? |
 | start | \<int\> | ? | no |
 | tags | \<string\> | One or more (comma separated) words that describe the data | yes |
