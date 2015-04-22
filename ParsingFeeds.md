@@ -13,6 +13,21 @@ CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with 
 
 ### File Format
 
+All parameters can be a Global parameter or a Feed parameter. If the parameter is specified twice, the Feed parameter will supersede the Global parameter. 
+
+```
+defaults:
+  <parameter>: <value>
+  <parameter>: <value>
+  <parameter>:
+    - <value>
+    - <value>
+feeds:
+  <parameter>: <value>
+    <parameter>: <value>
+  <parameter>: <value>
+    <parameter>: <value>
+```
 ### Common Parameters
 
 ### Delimited Text Files
