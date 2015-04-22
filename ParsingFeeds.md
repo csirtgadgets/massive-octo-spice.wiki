@@ -32,13 +32,12 @@ feeds:
 
 | Parameter Name | Values | Description | Required
 |---|---|---|---|
-| x |  x | x  | x|
-|   |   |   | |
-|   |   |   | |
-|   |   |   | |
-|   |   |   | |
-|   |   |   | |
-|   |   |   | |
+| confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | ? |
+| provider | \<string\> | Friendly name of entity providing the feed | yes |
+| tags | \<string\> | One or more (comma separated) words that describe the data | yes |
+| tlp | \<string\> | white, green, amber, red | no |
+| x | x | x | x |
+
 
 ### Delimited Text Files
 
