@@ -32,10 +32,17 @@ feeds:
 
 | Parameter Name | Values | Description | Required
 |---|---|---|---|
+| altid_tlp | \<string\> | white, green, amber, red | no |
+| application | \<string\> | ? | no |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | ? |
+| pattern | \<string\> | Perl regex with capturing | no |
+| portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
+| protocol | \<int\> \<string\> | 6 or tcp, 17 or udp | no |
 | provider | \<string\> | Friendly name of entity providing the feed | yes |
+| remote | \<string\> | http(s) URL of feed | yes? |
 | tags | \<string\> | One or more (comma separated) words that describe the data | yes |
 | tlp | \<string\> | white, green, amber, red | no |
+| values | \<string\> | Used with pattern; parameter names associated captured regex variable | no |
 | x | x | x | x |
 
 
