@@ -61,6 +61,7 @@ feeds:
 | otype | ? | ? | ? |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | ? |
 | pattern | \<string\> | Perl regex with capturing | no |
+| peers | ? | ? | ? |
 | period | ? | ? | ? |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
 | prefix | ? | ? | ? |
