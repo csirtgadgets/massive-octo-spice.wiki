@@ -41,6 +41,7 @@ feeds:
 | end | \<int\> | ? | no |
 | header | ? | ? | no |
 | lasttime | ? | ? | ? |
+| map | ? | ? | ? |
 | null | ? | ? | ? |
 | observable | ? | ? | ? |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss | ? |
