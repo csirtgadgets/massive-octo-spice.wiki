@@ -32,6 +32,23 @@ feeds:
 
 | Parameter Name | Values | Description | Required
 |---|---|---|---|
+| ? | ? | ? | ? |
+
+### Delimited Text Files
+
+### Non-Delimited Text Files
+
+### XML Files
+
+### JSON Files
+
+### More examples
+
+Additional example feed configuration files can be found [here](https://github.com/csirtgadgets/massive-octo-spice/tree/develop/src/rules/example).
+
+### All Parameters
+| Parameter Name | Values | Description | Required
+|---|---|---|---|
 | address | ? | ? | ? |
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no |
 | altid_tlp | \<string\> | white, green, amber, red | no |
@@ -85,17 +102,4 @@ feeds:
 | tlp | \<string\> | white, green, amber, red | no |
 | username | ? | ? | ? |
 | values | \<string\> | Used with pattern, map; <words here> | no |
-| ? | ? | ? | ? |
-
-
-### Delimited Text Files
-
-### Non-Delimited Text Files
-
-### XML Files
-
-### JSON Files
-
-### More examples
-
-Additional example feed configuration files can be found [here](https://github.com/csirtgadgets/massive-octo-spice/tree/develop/src/rules/example). 
+| ? | ? | ? | ? | 
