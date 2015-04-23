@@ -54,7 +54,7 @@ feeds:
 | start | \<int\> | ? | no |
 | tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes |
 | tlp | \<string\> | white, green, amber, red | no |
-| values | \<string\> | Used with pattern; parameter names associated captured regex variable | no |
+| values | \<string\> | Used with pattern, map; <words here> | no |
 | ? | ? | ? | ? |
 
 
