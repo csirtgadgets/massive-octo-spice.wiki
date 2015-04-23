@@ -41,23 +41,30 @@ feeds:
 | content | ? | ? | no |
 | description | \<string\>| ? | no |
 | end | \<int\> | ? | no |
+| firsttime | ? | ? | ? |
 | header | ? | ? | no |
+| ignore | ? | ? | ? |
 | lasttime | ? | ? | ? |
 | map | ? | ? | ? |
 | mask | ? | ? | ? |
 | null | ? | ? | ? |
 | observable | ? | ? | ? |
 | otype | ? | ? | ? |
-| parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss | ? |
+| parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | ? |
 | pattern | \<string\> | Perl regex with capturing | no |
+| period | ? | ? | ? |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
 | protocol | \<int\> \<string\> | 6 or tcp, 17 or udp | no |
 | provider | \<string\> | Friendly name of entity providing the feed | yes |
 | rank | ? | ? | ? |
+| rdata | ? | ? | ? |
+| reference | ? | ? | ? |
 | remote | \<string\> | http(s) URL of feed | yes? |
 | skip | ? | ? | ? |
 | start | \<int\> | ? | no |
+| store_content | \<int\>  | ? | ? |
 | tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes |
+| title | ? | ? | ? |
 | tlp | \<string\> | white, green, amber, red | no |
 | values | \<string\> | Used with pattern, map; <words here> | no |
 | ? | ? | ? | ? |
