@@ -51,7 +51,7 @@ feeds:
 | rank | ? | ? | ? |
 | remote | \<string\> | http(s) URL of feed | yes? |
 | start | \<int\> | ? | no |
-| tags | \<string\> | One or more (comma separated) words that describe the data | yes |
+| tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes |
 | tlp | \<string\> | white, green, amber, red | no |
 | values | \<string\> | Used with pattern; parameter names associated captured regex variable | no |
 | ? | ? | ? | ? |
