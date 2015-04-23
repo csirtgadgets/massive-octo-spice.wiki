@@ -70,6 +70,7 @@ feeds:
 | rank | ? | ? | ? |
 | rdata | ? | ? | ? |
 | reference | ? | ? | ? |
+| related | ? | ? | ? |
 | remote | \<string\> | http(s) URL of feed | yes? |
 | rir | ? | ? | ? |
 | skip | ? | ? | ? |
