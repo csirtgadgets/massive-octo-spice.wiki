@@ -39,6 +39,7 @@ feeds:
 | asn_desc | \<string\> | ? | ? |
 | application | \<string\> | ? | no |
 | cc | ? | ? | ? |
+| citycode | ? | ? | ? |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | ? |
 | content | ? | ? | no |
 | description | \<string\>| ? | no |
@@ -48,9 +49,12 @@ feeds:
 | header | ? | ? | no |
 | ignore | ? | ? | ? |
 | lasttime | ? | ? | ? |
+| latitude | ? | ? | ? |
+| longitude | ? | ? | ? |
 | limit | ? | ? | ? |
 | map | ? | ? | ? |
 | mask | ? | ? | ? |
+| metrocode | ? | ? | ? |
 | node | ? | ? | ? |
 | null | ? | ? | ? |
 | observable | ? | ? | ? |
@@ -59,16 +63,20 @@ feeds:
 | pattern | \<string\> | Perl regex with capturing | no |
 | period | ? | ? | ? |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
+| prefix | ? | ? | ? |
 | protocol | \<int\> \<string\> | 6 or tcp, 17 or udp | no |
 | provider | \<string\> | Friendly name of entity providing the feed | yes |
 | rank | ? | ? | ? |
 | rdata | ? | ? | ? |
 | reference | ? | ? | ? |
 | remote | \<string\> | http(s) URL of feed | yes? |
+| rir | ? | ? | ? |
 | skip | ? | ? | ? |
 | start | \<int\> | ? | no |
 | store_content | \<int\>  | ? | ? |
+| subdivision | ? | ? | ? |
 | tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes |
+| timezone | ? | ? | ? |
 | title | ? | ? | ? |
 | tlp | \<string\> | white, green, amber, red | no |
 | values | \<string\> | Used with pattern, map; <words here> | no |
