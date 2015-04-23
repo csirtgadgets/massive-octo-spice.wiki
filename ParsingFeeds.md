@@ -32,21 +32,25 @@ feeds:
 
 | Parameter Name | Values | Description | Required
 |---|---|---|---|
+| address | ? | ? | ? |
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no |
 | altid_tlp | \<string\> | white, green, amber, red | no |
 | asn | \<string\> | ? | ? |
 | asn_desc | \<string\> | ? | ? |
 | application | \<string\> | ? | no |
+| cc | ? | ? | ? |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | ? |
 | content | ? | ? | no |
 | description | \<string\>| ? | no |
 | end | \<int\> | ? | no |
 | firsttime | ? | ? | ? |
+| group | ? | ? | ? |
 | header | ? | ? | no |
 | ignore | ? | ? | ? |
 | lasttime | ? | ? | ? |
 | map | ? | ? | ? |
 | mask | ? | ? | ? |
+| node | ? | ? | ? |
 | null | ? | ? | ? |
 | observable | ? | ? | ? |
 | otype | ? | ? | ? |
