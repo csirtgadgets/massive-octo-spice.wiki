@@ -65,7 +65,7 @@ feeds:
 | period | ? | ? | ? |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
 | prefix | ? | ? | ? |
-| protocol | \<int\> \<string\> | 6 or tcp, 17 or udp | no |
+| protocol | \<int\> \<string\> | 1,6,17 or icmp, tcp, udp | no |
 | provider | \<string\> | Friendly name of entity providing the feed | yes |
 | rank | ? | ? | ? |
 | rdata | ? | ? | ? |
