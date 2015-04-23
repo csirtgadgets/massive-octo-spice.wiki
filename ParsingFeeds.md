@@ -58,7 +58,7 @@ feeds:
 | node | ? | ? | ? |
 | null | ? | ? | ? |
 | observable | ? | ? | ? |
-| otype | ? | ? | ? |
+| otype | \<string\> | url, binary | ? |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | ? |
 | pattern | \<string\> | Perl regex with capturing | no |
 | peers | ? | ? | ? |
