@@ -34,6 +34,8 @@ feeds:
 |---|---|---|---|
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no |
 | altid_tlp | \<string\> | white, green, amber, red | no |
+| asn | \<string\> | ? | ? |
+| asn_desc | \<string\> | ? | ? |
 | application | \<string\> | ? | no |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | ? |
 | content | ? | ? | no |
