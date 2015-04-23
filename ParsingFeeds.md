@@ -43,6 +43,7 @@ feeds:
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | ? |
 | content | ? | ? | no |
 | description | \<string\>| ? | no |
+| disabled | ? | ? | ? |
 | end | \<int\> | ? | no |
 | firsttime | ? | ? | ? |
 | group | ? | ? | ? |
@@ -60,6 +61,7 @@ feeds:
 | observable | ? | ? | ? |
 | otype | \<string\> | url, binary | ? |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | ? |
+| password | ? | ? | ? |
 | pattern | \<string\> | Perl regex with capturing | no |
 | peers | ? | ? | ? |
 | period | ? | ? | ? |
@@ -81,6 +83,7 @@ feeds:
 | timezone | ? | ? | ? |
 | title | ? | ? | ? |
 | tlp | \<string\> | white, green, amber, red | no |
+| username | ? | ? | ? |
 | values | \<string\> | Used with pattern, map; <words here> | no |
 | ? | ? | ? | ? |
 
