@@ -47,6 +47,7 @@ feeds:
 | mask | ? | ? | ? |
 | null | ? | ? | ? |
 | observable | ? | ? | ? |
+| otype | ? | ? | ? |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss | ? |
 | pattern | \<string\> | Perl regex with capturing | no |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | no |
@@ -54,6 +55,7 @@ feeds:
 | provider | \<string\> | Friendly name of entity providing the feed | yes |
 | rank | ? | ? | ? |
 | remote | \<string\> | http(s) URL of feed | yes? |
+| skip | ? | ? | ? |
 | start | \<int\> | ? | no |
 | tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes |
 | tlp | \<string\> | white, green, amber, red | no |
