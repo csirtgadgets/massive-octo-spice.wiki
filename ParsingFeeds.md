@@ -30,9 +30,9 @@ feeds:
 ```
 ### Common Parameters
 
-| Parameter Name | Values | Description | Required
-|---|---|---|---|
-| ? | ? | ? | ? |
+| Parameter Name | Values | Description | Queryable | Required|
+|---|---|---|---|---|
+| ? | ? | ? | ? | ? |
 
 ### Delimited Text Files
 
