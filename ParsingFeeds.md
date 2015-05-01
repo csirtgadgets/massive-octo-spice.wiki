@@ -52,9 +52,9 @@ Additional example feed configuration files can be found [here](https://github.c
 | address | ? | ? | ? | ? |
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | ? | no |
 | altid_tlp | \<string\> | white, green, amber, red | ? | no |
-| asn | \<string\> | ? | ? | ? |
+| asn | \<string\> | ? | yes | ? |
 | asn_desc | \<string\> | ? | ? | ? |
-| application | \<string\> | ? | ? | no |
+| application | \<string\> | ? | yes | no |
 | cc | ? | ? | yes | ? |
 | citycode | ? | ? | ? | ? |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | yes | ? |
@@ -97,7 +97,7 @@ Additional example feed configuration files can be found [here](https://github.c
 | start | \<int\> | ? | ? | no |
 | store_content | \<int\>  | ? | ? | ? |
 | subdivision | ? | ? | ? | ? |
-| tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | ? | yes |
+| tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes | yes |
 | timezone | ? | ? | ? | ? |
 | title | ? | ? | ? | ? |
 | tlp | \<string\> | white, green, amber, red | ? | no |
