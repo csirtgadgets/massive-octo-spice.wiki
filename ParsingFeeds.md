@@ -67,8 +67,8 @@ Additional example feed configuration files can be found [here](https://github.c
 | header | ? | ? | no | no |
 | ignore | ? | ? | no | ? |
 | lasttime | ? | ? | yes | ? |
-| latitude | ? | ? | no | ? |
-| longitude | ? | ? | no | ? |
+| latitude | double | ? | no | ? |
+| longitude | double | ? | no | ? |
 | limit | ? | ? | no | ? |
 | map | ? | ? | no | ? |
 | mask | ? | ? | no | ? |
