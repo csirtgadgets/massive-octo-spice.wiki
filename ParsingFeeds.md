@@ -49,58 +49,58 @@ Additional example feed configuration files can be found [here](https://github.c
 ### All Parameters
 | Parameter Name | Values | Description | Queryable | Required|
 |---|---|---|---|---|
-| address | ? | ? | ? | ? |
-| altid | \<string\> | usually a url pointing to the original data point (as a reference id) | ? | no |
-| altid_tlp | \<string\> | white, green, amber, red | ? | no |
+| address | ? | ? | yes? | ? |
+| altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no | no |
+| altid_tlp | \<string\> | white, green, amber, red | no | no |
 | asn | \<string\> | ? | yes | ? |
-| asn_desc | \<string\> | ? | ? | ? |
+| asn_desc | \<string\> | ? | no | ? |
 | application | \<string\> | ? | yes | no |
 | cc | ? | ? | yes | ? |
-| citycode | ? | ? | ? | ? |
+| citycode | ? | ? | no | ? |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | yes | ? |
 | content | ? | ? | ? | no |
-| description | \<string\>| ? | ? | no |
-| disabled | ? | ? | ? | ? |
-| end | \<int\> | ? | ? | no |
+| description | \<string\>| ? | no | no |
+| disabled | ? | ? | no | ? |
+| end | \<int\> | ? | no | no |
 | firsttime | ? | ? | yes | ? |
 | group | ? | ? | yes | ? |
-| header | ? | ? | ? | no |
-| ignore | ? | ? | ? | ? |
+| header | ? | ? | no | no |
+| ignore | ? | ? | no | ? |
 | lasttime | ? | ? | yes | ? |
-| latitude | ? | ? | ? | ? |
-| longitude | ? | ? | ? | ? |
-| limit | ? | ? | ? | ? |
-| map | ? | ? | ? | ? |
-| mask | ? | ? | ? | ? |
-| metrocode | ? | ? | ? | ? |
-| node | ? | ? | ? | ? |
-| null | ? | ? | ? | ? |
+| latitude | ? | ? | no | ? |
+| longitude | ? | ? | no | ? |
+| limit | ? | ? | no | ? |
+| map | ? | ? | no | ? |
+| mask | ? | ? | no | ? |
+| metrocode | ? | ? | no | ? |
+| node | ? | ? | no | ? |
+| null | ? | ? | no | ? |
 | observable | ? | ? | yes | ? |
 | otype | \<string\> | url, binary | yes | ? |
-| parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | ? | ? |
-| password | ? | ? | ? | ? |
-| pattern | \<string\> | Perl regex with capturing | ? | no |
-| peers | ? | ? | ? | ? |
-| period | ? | ? | ? | ? |
+| parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | no | ? |
+| password | ? | ? | no | ? |
+| pattern | \<string\> | Perl regex with capturing | no | no |
+| peers | ? | ? | no | ? |
+| period | ? | ? | no | ? |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | yes | no |
-| prefix | ? | ? | ? | ? |
-| protocol | \<int\> \<string\> | 1,6,17 or icmp, tcp, udp | ? | no |
+| prefix | ? | ? | no | ? |
+| protocol | \<int\> \<string\> | 1,6,17 or icmp, tcp, udp | no | no |
 | provider | \<string\> | Friendly name of entity providing the feed | yes | yes |
-| rank | ? | ? | ? | ? |
+| rank | ? | ? | no | ? |
 | rdata | ? | ? | yes | ? |
-| reference | ? | ? | ? | ? |
-| related | ? | ? | ? | ? |
-| remote | \<string\> | http(s) URL of feed | ? | yes? |
+| reference | ? | ? | no | ? |
+| related | ? | ? | no | ? |
+| remote | \<string\> | http(s) URL of feed | no | yes? |
 | reporttime | ? | ? | yes | ?
-| rir | ? | ? | ? | ? |
-| skip | ? | ? | ? | ? |
-| start | \<int\> | ? | ? | no |
-| store_content | \<int\>  | ? | ? | ? |
-| subdivision | ? | ? | ? | ? |
+| rir | ? | ? | no | ? |
+| skip | ? | ? | no | ? |
+| start | \<int\> | ? | no | no |
+| store_content | \<int\>  | ? | no | ? |
+| subdivision | ? | ? | no | ? |
 | tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes | yes |
-| timezone | ? | ? | ? | ? |
-| title | ? | ? | ? | ? |
-| tlp | \<string\> | white, green, amber, red | ? | no |
+| timezone | ? | ? | no | ? |
+| title | ? | ? | no | ? |
+| tlp | \<string\> | white, green, amber, red | no | no |
 | username | ? | ? | ? | ? |
-| values | \<string\> | Used with pattern, map; <words here> | ? | no |
+| values | \<string\> | Used with pattern, map; <words here> | no | no |
 | ? | ? | ? | ? | ? |
