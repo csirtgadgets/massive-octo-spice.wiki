@@ -47,8 +47,9 @@ feeds:
 Additional example feed configuration files can be found [here](https://github.com/csirtgadgets/massive-octo-spice/tree/develop/src/rules/example).
 
 ### All Parameters
-| Parameter Name | Values | Description | Queryable | Required|
+| Parameter Name | Values | Description | Queryable | Required |
 |---|---|---|---|---|
+| adata | \<string\> | Additional data - string, json, csv | no |
 | address | ? | ? | yes? | ? |
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no | no |
 | altid_tlp | \<string\> | white, green, amber, red | no | no |
