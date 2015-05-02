@@ -35,13 +35,46 @@ feeds:
 | ? | ? | ? | ? | ? |
 
 ### Delimited Text Files
+```
+parser: delim
+defaults:
+  confidence: 85
+  tlp: amber
+  provider: malwaredomains.com
+
+feeds:
+  domains:
+    remote: http://mirror3.malwaredomains.com/files/domains.zip
+    pattern: '[\t|\f]'
+    values:
+      - null
+      - null
+      - observable
+      - description
+      - provider
+      - null
+    tags:
+      - exploit
+      - malware
+```
+
+| Parameter Name | Values | Description |
+|---|---|---|
+| values | ```- <value>``` | nested series entry indicator |
+| delimiter | \<string\> | a sudo-regex that splits up the feed |
 
 ### Non-Delimited Text Files
 
+| Parameter Name | Values | Description |
+|---|---|---|
 ### XML Files
 
+| Parameter Name | Values | Description |
+|---|---|---|
 ### JSON Files
 
+| Parameter Name | Values | Description |
+|---|---|---|
 ### More examples
 
 Additional example feed configuration files can be found [here](https://github.com/csirtgadgets/massive-octo-spice/tree/develop/src/rules/example).
