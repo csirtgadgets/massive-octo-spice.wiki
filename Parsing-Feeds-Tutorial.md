@@ -16,4 +16,6 @@ https://code.google.com/p/collective-intelligence-framework/wiki/AddingFeeds_v1
 
 ## Testing a Feed
 
-```/opt/cif/bin/cif-smrt --testmode -c -d -r /etc/cif/rules/default/malwaredomains.yml -f <name```
+```
+/opt/cif/bin/cif-smrt --testmode -c -d -r /etc/cif/rules/default/malwaredomains.yml -f <name>
+```
