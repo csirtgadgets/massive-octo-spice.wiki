@@ -64,9 +64,27 @@ feeds:
 | delimiter | \<string\> | a sudo-regex that splits up the feed |
 
 ### Non-Delimited Text Files
+```
+defaults:
+  tlp: amber
+  provider: 'dshield.org'
+  tags: scanner
+
+feeds:
+  scanners:
+    remote: http://feeds.dshield.org/block.txt
+    confidence: 75
+    pattern: ^(\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b)\t\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b\t(\d+)
+    values:
+      - observable
+      - mask
+```
 
 | Parameter Name | Values | Description |
 |---|---|---|
+| pattern | \<string\> | a regex string that splits up a line feed |
+| values | ```- <value>``` | nested series entry indicator |
+
 ### XML Files
 
 | Parameter Name | Values | Description |
