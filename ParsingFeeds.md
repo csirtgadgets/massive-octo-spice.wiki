@@ -91,8 +91,42 @@ feeds:
 |---|---|---|
 ### JSON Files
 
+```
+parser: json
+defaults:
+  provider: phishtank.com
+  tlp: amber
+  application:
+    - http
+    - https
+  confidence: 85
+  tags: phishing
+  protocol: tcp
+  remote: http://data.phishtank.com/data/online-valid.json.gz
+  altid_tlp: green
+
+feeds:
+  urls:
+    otype: url
+    map:
+      - submission_time
+      - url
+      - target
+      - phish_detail_url
+      - details
+    values:
+      - lasttime
+      - observable
+      - description
+      - altid
+      - additional_data
+```
+
 | Parameter Name | Values | Description |
 |---|---|---|
+| map | ```- <value>``` | nested series entry indicator |
+| values | ```- <value>``` | nested series entry indicator |
+
 ### More examples
 
 Additional example feed configuration files can be found [here](https://github.com/csirtgadgets/massive-octo-spice/tree/develop/src/rules/example).
