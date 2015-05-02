@@ -1,7 +1,4 @@
-*This page is Under Construction*
-
-Reference:
-* https://code.google.com/p/collective-intelligence-framework/wiki/FeedConfig_v1
+**This page is Under Construction**
 
 ## Introduction
 
@@ -9,7 +6,7 @@ CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with 
 
 ### File Syntax
 
-[YAML](http://en.wikipedia.org/wiki/YAML) is the syntax used to generate CIF feed configuration files.
+[YAML](http://en.wikipedia.org/wiki/YAML) is the [syntax](http://www.yaml.org/refcard.html) used to generate CIF feed configuration files.
 
 ### File Format
 
