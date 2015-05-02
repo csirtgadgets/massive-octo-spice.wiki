@@ -50,17 +50,17 @@ Additional example feed configuration files can be found [here](https://github.c
 | Parameter Name | Values | Description | Queryable | Required |
 |---|---|---|---|---|
 | adata | \<string\> | Additional data - string, json, csv | no |
-| address | ? | ? | yes? | ? |
+| address | ? | ? | ? | ? |
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no | no |
 | altid_tlp | \<string\> | white, green, amber, red | no | no |
+| application | \<string\> | ? | yes | no |
 | asn | \<string\> | ? | yes | ? |
 | asn_desc | \<string\> | ? | no | ? |
-| application | \<string\> | ? | yes | no |
 | cc | ? | ? | yes | ? |
 | citycode | ? | ? | no | ? |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | yes | ? |
 | content | ? | ? | ? | no |
-| description | \<string\>| ? | no | no |
+| description | \<string\>| ? | yes | no |
 | disabled | ? | ? | no | ? |
 | end | \<int\> | ? | no | no |
 | firsttime | ? | ? | yes | ? |
