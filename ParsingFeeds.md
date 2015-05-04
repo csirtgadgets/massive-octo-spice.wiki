@@ -179,7 +179,7 @@ Additional example feed configuration files can be found [here](https://github.c
 | map | ? | ? | no | ? |
 | mask | ? | ? | no | ? |
 | metrocode | ? | ? | no | ? |
-| node | ? | ? | no | ? |
+| node | \<string\> | XML node | no | no |
 | null | ? | ? | no | ? |
 | observable | ? | ? | yes | ? |
 | otype | \<string\> | url, binary | yes | ? |
