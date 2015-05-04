@@ -89,13 +89,10 @@ feeds:
 
 | Parameter Name | Values | Description |
 |---|---|---|
-
-### JSON Files
-
-| Parameter Name | Values | Description |
-|---|---|---|
 | map | ```- <value>``` | nested series entry indicator |
 | values | ```- <value>``` | nested series entry indicator |
+
+### JSON Files
 
 ```
 parser: json
