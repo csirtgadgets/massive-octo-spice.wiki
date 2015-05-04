@@ -57,8 +57,9 @@ feeds:
 
 | Parameter Name | Values | Description |
 |---|---|---|
-| values | ```- <value>``` | nested series entry indicator |
 | delimiter | \<string\> | a sudo-regex that splits up the feed |
+| values | ```- <value>``` | nested series entry indicator that maps to the parsed columns |
+
 
 ### Non-Delimited Text Files
 ```
@@ -80,7 +81,7 @@ feeds:
 | Parameter Name | Values | Description |
 |---|---|---|
 | pattern | \<string\> | a regex string that splits up a line feed |
-| values | ```- <value>``` | nested series entry indicator |
+| values | ```- <value>``` | nested series entry indicator that maps to the regex extracted values|
 
 ### XML Files
 
@@ -90,6 +91,11 @@ feeds:
 |---|---|---|
 
 ### JSON Files
+
+| Parameter Name | Values | Description |
+|---|---|---|
+| map | ```- <value>``` | nested series entry indicator |
+| values | ```- <value>``` | nested series entry indicator |
 
 ```
 parser: json
@@ -124,8 +130,8 @@ feeds:
 
 | Parameter Name | Values | Description |
 |---|---|---|
-| map | ```- <value>``` | nested series entry indicator |
-| values | ```- <value>``` | nested series entry indicator |
+| map | ```- <value>``` | nested series entry indicator of keys |
+| values | ```- <value>``` | nested series entry indicator of values |
 
 ### More examples
 
