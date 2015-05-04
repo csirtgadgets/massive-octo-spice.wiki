@@ -85,12 +85,29 @@ feeds:
 
 ### XML Files
 
-**ToDo**
+```
+parser: xml
+defaults:
+  confidence: 50
+  tlp: amber
+  provider: gist.githubusercontent.com-giovino
+
+feeds:
+  domains:
+    remote: https://gist.githubusercontent.com/giovino/3584e069cfe0c04cb5ab/raw/481bf543dfbd6cc523778312a03b6f5d3f99ba21/gistfile1.xml
+    node: root
+    map:
+      - assessment
+      - address
+    values:
+      - tags
+      - observable
+```
 
 | Parameter Name | Values | Description |
 |---|---|---|
-| map | ```- <value>``` | nested series entry indicator |
-| values | ```- <value>``` | nested series entry indicator |
+| map | ```- <value>``` | nested series entry indicator of xml elements |
+| values | ```- <value>``` | nested series entry indicator of xml element contents|
 
 ### JSON Files
 
@@ -127,8 +144,8 @@ feeds:
 
 | Parameter Name | Values | Description |
 |---|---|---|
-| map | ```- <value>``` | nested series entry indicator of keys |
-| values | ```- <value>``` | nested series entry indicator of values |
+| map | ```- <value>``` | nested series entry indicator of json keys |
+| values | ```- <value>``` | nested series entry indicator of json values |
 
 ### More examples
 
