@@ -155,18 +155,18 @@ Additional example feed configuration files can be found [here](https://github.c
 | Parameter Name | Values | Description | Queryable | Required |
 |---|---|---|---|---|
 | adata | \<string\> | Additional data - string, json, csv | no |
-| address | ? | ? | ? | ? |
+| address | \<string\> | This is usually a IP address, URI or domain that are found in feeds of data but is not limited to those data types | ? | ? |
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no | no |
 | altid_tlp | \<string\> | white, green, amber, red | no | no |
 | application | \<string\> | ? | yes | no |
-| asn | \<string\> | ? | yes | ? |
-| asn_desc | \<string\> | ? | no | ? |
-| cc | ? | ? | yes | ? |
-| citycode | ? | ? | no | ? |
+| asn | \<string\> | Autonomous System Number | yes | no |
+| asn_desc | \<string\> | Autonomous System Description | no | no |
+| cc | \<string\> | Two Letter Country Code | yes | no |
+| citycode | \<string\> | ? | no | no |
 | confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | yes | ? |
 | content | ? | ? | ? | no |
-| description | \<string\>| ? | yes | no |
-| disabled | ? | ? | no | ? |
+| description | \<string\>| Text description | yes | no |
+| disabled | \<string\> | Values: true, false | no | no |
 | end | \<int\> | ? | no | no |
 | firsttime | ? | ? | yes | ? |
 | group | ? | ? | yes | ? |
@@ -181,7 +181,7 @@ Additional example feed configuration files can be found [here](https://github.c
 | metrocode | ? | ? | no | ? |
 | node | \<string\> | XML node | no | no |
 | null | ? | ? | no | ? |
-| observable | ? | ? | yes | ? |
+| observable | </string\> | This is usually a IP address, URI or domain that are found in feeds of data but is not limited to those data types | yes | Yes |
 | otype | \<string\> | url, binary | yes | ? |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | no | ? |
 | password | ? | ? | no | ? |
