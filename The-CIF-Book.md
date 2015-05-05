@@ -46,6 +46,7 @@
 1. [Bind](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bind)
 1. [Tipping Point](https://github.com/csirtgadgets/massive-octo-spice/wiki/TippingPoint)
 1. [PassiveDNS](https://github.com/csirtgadgets/massive-octo-spice/wiki/PassiveDNS)
+1. [FireEye](https://github.com/csirtgadgets/massive-octo-spice/wiki/FireEye)
 
 ## Chapter 8 - CIF Cookbooks
 
