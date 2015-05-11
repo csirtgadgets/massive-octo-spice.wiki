@@ -13,8 +13,17 @@ In this example, the following malware sources will be added:
 
 # Details
 
-
 ## Config Files
+
+CIF feed configuration files can be found in _/etc/cif/rules_:
+
+* default - feeds shipped with a standard CIF installation
+* disabled - feeds that have been found to have issues
+* example - feed configurations files to be used as example configurations
+
+Note: To browse /etc/cif/rules you'll need to be the 'cif' user (e.g. sudo su - cif).
+
+All of the feed configuration files are loaded from the
 
 ## Global Variables
 
