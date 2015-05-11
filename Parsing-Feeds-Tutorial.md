@@ -7,8 +7,8 @@ https://code.google.com/p/collective-intelligence-framework/wiki/AddingFeeds_v1
 This is a walk-through of adding new feeds. It explains the commonly used configuration values and how they affect feed generation, etc. If you are already familiar with feed configuration and just need details about all of the configuration parameters, see the [parsing feeds](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds) page.
 
 In this example, we'll walk through creating a feed configuration file to pull two feeds from the [Dragon Research Group](http://dragonresearchgroup.org/insight/):
-* VNC Probe Report
-* SSH Password Authentication Report
+* [VNC Probe Report](http://dragonresearchgroup.org/insight/vncprobe.txt)
+* [SSH Password Authentication Report](http://dragonresearchgroup.org/insight/sshpwauth.txt)
 
 # Details
 
@@ -50,9 +50,28 @@ CIF will load all feed configuration files found in _/etc/cif/rules/default_ wit
 
 Configuration files can contain multiple feeds, which provides a way to group related feeds and make use of global values. However, it's better to create a new config for custom feeds to avoid the process of merging configs when existing feed configuration files are updated. 
 
-
-
 ## Global Variables
+
+As both of these feeds are sourced from the same provider they share many similar configuration values so these are placed at the top of the file. 
+
+```
+parser: pipe
+defaults:
+  tags: scanner
+  protocol: tcp
+  provider: dragonresearchgroup.org
+  altid_tlp: green
+  tlp: amber
+  confidence: 85
+  values:
+    - asn
+    - asn_desc
+    - observable
+    - lasttime
+    - null
+```
+
+* parser: pipe - these are pipe delimited feeds
 
 
 
