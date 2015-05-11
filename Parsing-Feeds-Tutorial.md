@@ -15,6 +15,30 @@ In this example, the following malware sources will be added:
 
 ## Config Files
 
+### File Syntax
+
+[YAML](http://en.wikipedia.org/wiki/YAML) is the [syntax](http://www.yaml.org/refcard.html) used to generate CIF feed configuration files.
+
+### File Format
+
+All parameters can be a Global parameter or a Feed parameter. If the parameter is specified twice, the Feed parameter will supersede the Global parameter. 
+
+```
+defaults:
+  <parameter>: <value>
+  <parameter>: <value>
+  <parameter>:
+    - <value>
+    - <value>
+feeds:
+  <parameter>: <value>
+    <parameter>: <value>
+  <parameter>: <value>
+    <parameter>: <value>
+```
+
+### File location
+
 CIF feed configuration files can be found in _/etc/cif/rules_:
 
 * default - feeds shipped with a standard CIF installation
@@ -27,7 +51,11 @@ CIF will load all feed configuration files found in _/etc/cif/rules/default_ wit
 
 Configuration files can contain multiple feeds, which provides a way to group related feeds and make use of global values. However, it's better to create a new config for custom feeds to avoid the process of merging configs when existing feed configuration files are updated. 
 
+
+
 ## Global Variables
+
+
 
 ## Feed Variables
 
