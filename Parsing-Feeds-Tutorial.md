@@ -23,7 +23,9 @@ CIF feed configuration files can be found in _/etc/cif/rules_:
 
 Note: To browse /etc/cif/rules you'll need to be the 'cif' user (e.g. sudo su - cif).
 
-All of the feed configuration files are loaded from the
+CIF will load all feed configuration files found in _/etc/cif/rules/default_ with the file extension _.yml_. Any files without the extension of _.yml_ are ignored. 
+
+Configuration files can contain multiple feeds, which provides a way to group related feeds and make use of global values. However, it's better to create a new config for custom feeds to avoid the process of merging configs when existing feed configuration files are updated. 
 
 ## Global Variables
 
