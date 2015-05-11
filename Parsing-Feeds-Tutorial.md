@@ -71,8 +71,20 @@ defaults:
     - null
 ```
 
-* parser: pipe - these are pipe delimited feeds
-
+* **parser: pipe** - these are pipe delimited feeds
+* **defaults:** - this is a list of feed configuration values that can be shared across both feeds
+* **tags: scanner** - scanner is the [Tag](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) associated with this type of feed data
+* **protocol: tcp** - this is network traffic using the TCP protocol
+* **provider: dragonresearchgroup.org** - domain of where the feeds can be found
+* **altid_tlp: green** - the URL to the feed data is publicly available 
+* **tlp: amber** - the feed data is free for non-commercial use only
+* **confidence: 85** - 85 percent confident the data is as it is described
+* **values:** - this is a list of the pipe delimited columns
+* **asn** -
+* **asn_desc** - 
+* **observable** - 
+* **lasttime** - 
+* **null** - 
 
 
 ## Feed Variables
