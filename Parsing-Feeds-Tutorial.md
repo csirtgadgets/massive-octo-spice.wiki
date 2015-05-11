@@ -94,5 +94,5 @@ defaults:
 ## Testing a Feed
 
 ```
-/opt/cif/bin/cif-smrt --testmode -c -d -r /etc/cif/rules/default/malwaredomains.yml -f <name>
+/opt/cif/bin/cif-smrt --testmode -c -d -r /etc/cif/rules/default/drg.yml
 ```
