@@ -80,12 +80,11 @@ defaults:
 * **tlp: amber** - the feed data is free for non-commercial use only
 * **confidence: 85** - 85 percent confident the data is as it is described
 * **values:** - this is a list of the pipe delimited columns
-* **asn** -
-* **asn_desc** - 
-* **observable** - 
-* **lasttime** - 
-* **null** - 
-
+* **asn** - asn number provided by the feed provider
+* **asn_desc** - asn description provided by the feed provider
+* **observable** - the indicator being shared, usually a IP address, FQDN or URL
+* **lasttime** - timestamp of last time seen
+* **null** - null is used to discard data, it's similar to sending data to /dev/null
 
 ## Feed Variables
 
