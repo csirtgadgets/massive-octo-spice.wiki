@@ -88,6 +88,18 @@ defaults:
 
 ## Feed Variables
 
+```
+feeds:
+  ssh:
+    remote: http://dragonresearchgroup.org/insight/sshpwauth.txt
+    application: ssh
+    portlist: 22
+  vnc:
+    remote: http://dragonresearchgroup.org/insight/vncprobe.txt
+    application: vnc
+    portlist: 5900-5904
+```
+
 ## Final Configuration
 
 ## Testing a Feed
