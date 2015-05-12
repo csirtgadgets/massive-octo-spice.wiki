@@ -52,7 +52,7 @@ Configuration files can contain multiple feeds which provides a way to group rel
 
 ## Global Variables
 
-As both of these feeds are sourced from the same provider they share many similar configuration values so these are placed at the top of the file. 
+Both of Dragon Research Group feeds are sourced from the same provider so they inevitably share many similar configuration values, these are placed at the top of the file. 
 
 ```
 parser: pipe
