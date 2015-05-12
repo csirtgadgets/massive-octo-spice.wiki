@@ -100,12 +100,12 @@ feeds:
     portlist: 5900-5904
 ```
 
-* **feeds** -
-* **ssh** -
-* **vnc** - 
-* **remote** -
-* **appliction** -
-* **portlist** - 
+* **feeds** - this is a list of feed specific configuration values
+* **ssh** - name of feed section, used with -f in cif-smrt
+* **vnc** - name of feed section, used with -f in cif-smrt
+* **remote** - URL to the providers feed
+* **application** - application associated with the listening port
+* **portlist** - port(s) associated with application
 
 ## Final Configuration
 
