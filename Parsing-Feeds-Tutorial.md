@@ -100,6 +100,13 @@ feeds:
     portlist: 5900-5904
 ```
 
+* **feeds** -
+* **ssh** -
+* **vnc** - 
+* **remote** -
+* **appliction** -
+* **portlist** - 
+
 ## Final Configuration
 
 ## Testing a Feed
