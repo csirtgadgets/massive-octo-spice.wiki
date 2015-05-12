@@ -48,7 +48,7 @@ Note: To browse /etc/cif/rules you'll need to be the 'cif' user (e.g. sudo su - 
 
 CIF will load all feed configuration files found in _/etc/cif/rules/default_ with the file extension _.yml_. Any files without the extension of _.yml_ are ignored. 
 
-Configuration files can contain multiple feeds, which provides a way to group related feeds and make use of global values. However, it's better to create a new config for custom feeds to avoid the process of merging configs when existing feed configuration files are updated. 
+Configuration files can contain multiple feeds which provides a way to group related feeds and make use of global values. When adding a feed source not shipped by default with CIF, it is recommended to create a new config file to avoid the process of merging configs when existing feed configuration files are updated. 
 
 ## Global Variables
 
