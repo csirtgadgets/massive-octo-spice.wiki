@@ -6,7 +6,7 @@ https://code.google.com/p/collective-intelligence-framework/wiki/AddingFeeds_v1
 
 This is a walk-through of adding new feeds. It explains the commonly used configuration values and how they affect feed generation, etc. If you are already familiar with feed configuration and just need details about all of the configuration parameters, see the [parsing feeds](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds) page.
 
-In this example, we'll walk through creating a feed configuration file to pull two feeds from the [Dragon Research Group](http://dragonresearchgroup.org/insight/):
+In this example, we'll walk through creating a single feed configuration file to pull two feeds from the [Dragon Research Group](http://dragonresearchgroup.org/insight/):
 * [VNC Probe Report](http://dragonresearchgroup.org/insight/vncprobe.txt)
 * [SSH Password Authentication Report](http://dragonresearchgroup.org/insight/sshpwauth.txt)
 
