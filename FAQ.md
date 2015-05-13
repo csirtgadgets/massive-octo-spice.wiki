@@ -20,7 +20,7 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
     ```bash
     $ sudo ps aux | grep cif
     ```
- * use something like pastebin to paste the relevant information
+ * use something like [Github Gists](https://gist.github.com/) to paste the relevant information
  * *BE SURE TO OBFUSCATE SENSITIVE DATA*
 
 ## Upgrade from v1
