@@ -13,9 +13,9 @@ Any observation (IP, domain, URL) with the following will be whitelisted during 
 
 By default CIF is configured with the following whitelists:
 
- * https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/default/00_whitelist.yml
- * https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/default/alexa.yml
- * https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/default/mirc.yml
+ * [00_whitelist.yml](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/default/00_whitelist.yml)
+ * [alexa.yml](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/default/alexa.yml)
+ * [mirc.yml](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/default/mirc.yml)
  
 Looking at the 00_whitelist.yml file you'll see there are additional configuration files that contribute to whitelisting. When these feeds are processed, the CIF API applies the following logic:
 
