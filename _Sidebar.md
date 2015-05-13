@@ -1,5 +1,6 @@
 * [Home](Home)
 * [FAQ](FAQ)
+* [The CIF Book](The-CIF-Book)
 * [Client SDKs](SDK)
 * [Integration Guides](IntegrationGuides)
 * [Development](API)
