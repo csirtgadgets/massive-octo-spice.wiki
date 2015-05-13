@@ -26,7 +26,6 @@ tcp6       0      0 :::5000            :::*              LISTEN   1624/cif.psgi
 ```
 
 ### Internet facing Ports:
-* 22 -> SSHd
 * 25 -> Postfix
 * 53 -> Bind9
 * 4961 -> CIF
@@ -34,4 +33,4 @@ tcp6       0      0 :::5000            :::*              LISTEN   1624/cif.psgi
 
 ### Firewall
 
-No firewall is configure by default on a clean CIF installation. If your CIF installation has a public IP address, you may want to apply a firewall configuration.
+No firewall is configure by default on a CIF installation. If your CIF installation has a public IP address, you may want to apply a firewall configuration.
