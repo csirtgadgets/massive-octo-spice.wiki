@@ -6,7 +6,7 @@ CIF has the capability to whitelist observations from entering a feed during the
 
 Any observation (IP, domain, URL) with the following will be whitelisted during feed generation: 
 
-* tag = whitelist
+* tag == whitelist
 * Confidence >= 25
 
 ## How does an observation get an assessment of "whitelist" and a confidece >= 25?
