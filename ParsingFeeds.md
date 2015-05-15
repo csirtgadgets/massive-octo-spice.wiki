@@ -155,7 +155,6 @@ Additional example feed configuration files can be found [here](https://github.c
 | Parameter Name | Values | Description | Queryable | Required |
 |---|---|---|---|---|
 | adata | \<string\> | Additional data - string, json, csv | no |
-| address | \<string\> | This is usually a IP address, URI or domain that are found in feeds of data but is not limited to those data types | ? | ? |
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no | no |
 | altid_tlp | \<string\> | white, green, amber, red | no | no |
 | application | \<string\> | ? | yes | no |
@@ -181,8 +180,8 @@ Additional example feed configuration files can be found [here](https://github.c
 | metrocode | ? | ? | no | ? |
 | node | \<string\> | XML node | no | no |
 | null | ? | ? | no | ? |
-| observable | </string\> | This is usually a IP address, URI or domain that are found in feeds of data but is not limited to those data types | yes | Yes |
-| otype | \<string\> | url, binary | yes | ? |
+| observable | \<string\> | IPv4, IPv6, FQDN, URI, Hash, Email address, Binary | yes | Yes |
+| otype | \<string\> | IPv4, IPv6, FQDN, URI, Hash, Email address, Binary | yes | no |
 | parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | no | ? |
 | password | ? | ? | no | ? |
 | pattern | \<string\> | Perl regex with capturing | no | no |
