@@ -26,7 +26,7 @@ roundtrip: 0.518493 ms
   ```bash
   $ sudo service monit stop
   $ sudo service cif-smrt stop
-  $ sudo -u cif /opt/cif/bin/cif-smrt --testmode -d
+  $ sudo -u cif /opt/cif/bin/cif-smrt --testmode
   [2014-10-21T15:17:10,668Z][INFO][main:322]: cleaning up tmp: /var/smrt/cache
 [2014-10-21T15:17:10,691Z][DEBUG][main:294]: id4.us - ssh
 [2014-10-21T15:17:10,691Z][INFO][main:295]: processing: /opt/cif/bin/cif-smrt -d -r /etc/cif/rules/default/1d4_us.yml -f ssh
