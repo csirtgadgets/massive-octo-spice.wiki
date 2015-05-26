@@ -6,8 +6,6 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
 
 1. Bash the EasyButton!(tm)
 
-# 05/23/2015: Warning: Installing CIF EasyButton is currently [broken](https://github.com/csirtgadgets/massive-octo-spice/issues/219) due to an upstream module test failure. Check back soon.
-
  ```bash
 $ curl -Ls https://raw.githubusercontent.com/csirtgadgets/massive-octo-spice/master/hacking/platforms/easybutton_curl.sh | sudo bash -
  $ sudo chown `whoami`:`whoami` ~/.cif.yml
