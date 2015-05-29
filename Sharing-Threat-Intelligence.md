@@ -40,7 +40,7 @@ There is a bare minimum that one should strive for when sharing threat intellige
 #### Infrastructure
 
 ```
-#address,portlist,protocol,detecttime,assessment
+#address,portlist,protocol,detecttime,tag
 "192.168.1.1","22","tcp","2013-06-18T10:10:00Z","scanner"
 "192.168.10/24","80,443","tcp","2013-06-17T08:01:56Z","botnet"
 ```
@@ -48,7 +48,7 @@ There is a bare minimum that one should strive for when sharing threat intellige
 #### Domain
 
 ```
-#address,detecttime,assessment
+#address,detecttime,tag
 "example.com","2013-06-16T12:00:00Z","botnet"
 "car.example.com","2013-06-16T12:00:00Z","malware"
 "google.com","2013-06-01T12:00:00Z","whitelist"
@@ -56,7 +56,7 @@ There is a bare minimum that one should strive for when sharing threat intellige
 #### URI
 
 ```
-#address,detecttime,assessment
+#address,detecttime,tag
 "http://www.example.com/bad.php","2013-06-16T12:00:00Z","malware"
 "https://controller.example.com/bad.php","2013-06-16T12:00:00Z","botnet"
 ```
