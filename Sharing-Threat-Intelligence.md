@@ -73,7 +73,7 @@ As you mature in your threat intelligence sharing capabilities, you may find tha
 | alternativeid | \<string\> | usually a url pointing to the original data point (as a reference id)|
 | alternativeid_restriction | \<string\> | [rfc5070](http://www.ietf.org/rfc/rfc5070.txt) (public, need-to-know, private) or [TLP](http://www.us-cert.gov/tlp) |
 | confidence | \<int\> | see [Confidence]() (fixme)|
-| (?? cifv2) description | \<string\> | short (1-2 space delimited word) description of the activity (eg: tdss spyeye) |
+| description | \<string\> | short (1-2 space delimited word) description of the activity (eg: tdss spyeye) |
 | restriction | \<string\> | [rfc5070](http://www.ietf.org/rfc/rfc5070.txt) (public, need-to-know, private) or [TLP](http://www.us-cert.gov/tlp) |
 | source | \<string\> | source of the feed, usually the domain where the feed is from (eg: example.com) |
 
