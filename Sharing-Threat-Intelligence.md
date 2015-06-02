@@ -31,16 +31,16 @@ There is a bare minimum that one should strive for when sharing threat intellige
 
 | Parameter Name | Values | Description |
 |---|---|---|
-| address | \<string\> | IP address, URI, domain |
-| tag | \<string\> | see [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) |
-| detecttime | \<string\> | ISO 8601 (2013-06-18T10:10:00Z) |
+| observable | \<string\> | IP address, URI, domain |
+| description | \<string\> | describe the observation |
+| lasttime | \<string\> | ISO 8601 (2013-06-18T10:10:00Z) |
 | portlist | \<int\> | 22,25,80 |
 | protocol | \<int\> \<string\> | 6 or tcp, 17 or udp |
 
 #### Infrastructure
 
 ```
-#address,portlist,protocol,detecttime,tag
+#address,portlist,protocol,lasttime,description
 "192.168.1.1","22","tcp","2013-06-18T10:10:00Z","scanner"
 "192.168.10/24","80,443","tcp","2013-06-17T08:01:56Z","botnet"
 ```
@@ -48,7 +48,7 @@ There is a bare minimum that one should strive for when sharing threat intellige
 #### Domain
 
 ```
-#address,detecttime,tag
+#address,lasttime,description
 "example.com","2013-06-16T12:00:00Z","botnet"
 "car.example.com","2013-06-16T12:00:00Z","malware"
 "google.com","2013-06-01T12:00:00Z","whitelist"
@@ -56,7 +56,7 @@ There is a bare minimum that one should strive for when sharing threat intellige
 #### URI
 
 ```
-#address,detecttime,tag
+#address,lasttime,description
 "http://www.example.com/bad.php","2013-06-16T12:00:00Z","malware"
 "https://controller.example.com/bad.php","2013-06-16T12:00:00Z","botnet"
 ```
