@@ -198,7 +198,7 @@ Additional example feed configuration files can be found [here](https://github.c
 | remote | \<string\> | http(s) URL of feed | no | yes? |
 | reporttime | ? | ? | yes | ?
 | rir | ? | ? | no | ? |
-| skip | ? | ? | no | ? |
+| skip | \<string\> | Regex patter of line to skip (/^\<word\>/) | no | no |
 | start | \<int\> | ? | no | no |
 | store_content | \<int\>  | ? | no | ? |
 | subdivision | ? | ? | no | ? |
