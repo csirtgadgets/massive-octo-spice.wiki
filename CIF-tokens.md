@@ -46,7 +46,7 @@ If you want to change the following properties you have delete the user and crea
 ### Usage text
 
 ```
-$ /opt/cif/bin/cif-tokens -h
+/opt/cif/bin/cif-tokens -h
 
 Usage: /opt/cif/bin/cif-tokens [OPTION]
 
@@ -59,20 +59,31 @@ Options:
     --read          set read permissions for a token
     --write         set write permissions for a token
     --expires       set an expiration date for the token
-    --groups        set the group information about the key (default: 'everyone')
+    --groups        specify the groups for the user (default: everyone)
     
 Actions:
 
     --new           generate a new token               
     --delete        remove token
     --revoke        revoke a user / token
+    --import        import tokens list from v1 instance (bin/cif_apikeys_export) using STDIN
+    --import-path   specify a path to read for importing tokens (aka: apikeys in v1)
+    
+    --write-enable  enable write access for a specified user / token
+    --write-disable disable write access for a specified user / token
     
 Advanced:
 
     --generate-config-path      generate a new config with token
     --generate-config-remote    default: https://localhost
     --generate-config-tls       default: true
-    
+
+Storage:
+
+    --storage       default: elasticsearch
+    --storage-host  default: localhost:9200
+
  Examples:
     /opt/cif/bin/cif-tokens --new --user me@example.com --expires 2016-07-01 --admin
+    /opt/cif/bin/cif-tokens --new --user root --groups everyone,groupA,groupB
 ```
