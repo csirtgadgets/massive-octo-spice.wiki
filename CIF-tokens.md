@@ -39,8 +39,6 @@ If you want to change the following properties you have delete the user and crea
 
 * username
 * admin flag
-* read flag
-* write flag
 * expires date
 
 ### Usage text
