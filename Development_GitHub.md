@@ -2,6 +2,7 @@ First Steps
 
 1. Create a GitHub account
 1. Fork the CIFv2 repository
+1. Add the upstream
 
 Ongoing
 
