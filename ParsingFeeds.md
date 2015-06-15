@@ -200,7 +200,7 @@ Additional example feed configuration files can be found [here](https://github.c
 | rir | ? | ? | no | ? |
 | skip | \<string\> | Regex patter of line to skip (/^\<word\>/) | no | no |
 | start | \<int\> | ? | no | no |
-| store_content | \<int\>  | ? | no | ? |
+| store_content | \<int\>  | 0 = no, 1 = yes - used for text parsing do you want to store the line of text as additional data| no | no |
 | subdivision | ? | ? | no | ? |
 | tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes | yes |
 | timezone | ? | ? | no | ? |
