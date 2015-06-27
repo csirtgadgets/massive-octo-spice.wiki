@@ -10,7 +10,7 @@ Probability of Risk describes how likely an "observable" is specifically meant t
  * domains resolved from urls
  * ip's resolved from domains
 
-## (25 - 58) Probable
+## (25 - 58) Possible
  * Virtual hosting providers
  * searches
 
