@@ -1,12 +1,12 @@
-# Probability
+# Probability of Risk
 
-This defines the degree of probability (or certainty) of a specific "observable" is used for ONLY causing harm. This scale is based on the statistical [standard deviation model](https://en.wikipedia.org/wiki/Standard_deviation). For the purposes of this scale, 100 being "only doing harm" (ie: a botnet dga based domain, or a binary hash) and 0 being "only used for good" (ie: google, facebook, etc).
+Probability of Risk describes how likely an "observable" is specifically meant to cause harm. Unlikely describes services such as Facebook, Google and Microsoft. Certain describes services such as a specific phishing or botnet url or a known to be harmful binary hash.
 
-## (84 - 99.9) Highly Probable
+## (84 - 99.9) Certain
 * The very specific observable is ONLY used to produce harm.
 * botnet urls, domains, binary hashes
 
-## (59 - 83) Fairly Probable
+## (59 - 83) Likely
  * domains resolved from urls
  * ip's resolved from domains
 
@@ -18,3 +18,7 @@ This defines the degree of probability (or certainty) of a specific "observable"
  * Facilitating Infrastructure (application providers such as DNS, SMTP)
  * informational
  * Godaddy, Google, Facebook, etc
+
+# Notes
+https://en.wikipedia.org/wiki/Risk_Matrix
+https://en.wikipedia.org/wiki/Standard_deviation
