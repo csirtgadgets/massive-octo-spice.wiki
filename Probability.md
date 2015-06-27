@@ -14,11 +14,9 @@ Probability of Risk describes how likely an "observable" is specifically meant t
  * Virtual hosting providers
  * searches
 
-## (16 - 25) Unlikely
+## (0 - 25) Unlikely or Rare
  * Facilitating Infrastructure (application providers such as DNS, SMTP)
  * Godaddy, secureserver.net
-
-## (0 - 15) Rare
  * Google, Facebook, Netflix 
 
 # Notes
