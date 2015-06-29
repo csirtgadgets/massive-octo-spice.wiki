@@ -1,12 +1,12 @@
 ## Table of Contents
 Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/issues?labels=faq)  
 
-[Asking for help](#asking-for-help)  
-[Upgrade from v1](#upgrade-from-v1)  
-[Pre-Releases](#pre-releases)  
-[DNS Warnings](#dns-warnings)  
-[Where's the CIF Client?](#cif-client)
-[Delete the ElasticSearch database](#how-can-i-delete-all-the-data-in-the-elasticsearch-database-but-preserve-my-api-keys)
+* [Asking for help](#asking-for-help)  
+* [Upgrade from v1](#upgrade-from-v1)  
+* [Pre-Releases](#pre-releases)  
+* [DNS Warnings](#dns-warnings)  
+* [Where's the CIF Client?](#cif-client)
+* [Delete the ElasticSearch database](#how-can-i-delete-all-the-data-in-the-elasticsearch-database-but-preserve-my-api-keys)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/massive-octo-spice/issues/new) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
