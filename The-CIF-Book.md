@@ -60,7 +60,7 @@
 1. [Backup and Restore](https://github.com/csirtgadgets/massive-octo-spice/wiki/Backup-and-Restore)
 1. Distributed Environment
 1. [Monit](https://github.com/csirtgadgets/massive-octo-spice/wiki/Monit)
-1. [Pruning the database]
+1. [Pruning the ElasticSearch database](https://github.com/csirtgadgets/massive-octo-spice/wiki/Pruning-the-ElasticSearch-database)
 
 ## Chapter 10 - Development
 1. Introduction
