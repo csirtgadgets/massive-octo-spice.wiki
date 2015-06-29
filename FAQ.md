@@ -43,3 +43,9 @@ There is currently no upgrade path from v1 to v2.
 
 ## CIF Client
 The 'CIF Client' `bin/cif` is now provided by [an SDK](SDK) of your choice!
+
+## How can I delete all the data in the ElasticSearch database but preserve my API keys?
+
+1. Find the massive-octo-spice git repo on your CIF server
+1. ```$ cd massive-octo-spice/elasticsearch```
+1. ```$ make reload-data```
