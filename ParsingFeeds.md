@@ -2,7 +2,7 @@
 
 ## Introduction
 
-CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with many Open-source Intelligence (OSINT) feeds preconfigured.). It is expected that additional feeds will be added to the pre-configured OSINT feeds. A tutorial on how to create a new feed config file can be found [here](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial).
+CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with many Open-source Intelligence (OSINT) feeds preconfigured.). It is expected that additional feeds will be added to the pre-configured OSINT feeds. Additionally, read [the tutorial](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial) on how to create a new feed config file.
 
 ### File Syntax
 
@@ -27,9 +27,20 @@ feeds:
 ```
 ### Common Parameters
 
-| Parameter Name | Values | Description | Queryable | Required|
+| Parameter Name | Values | Description | Required |
 |---|---|---|---|---|
-| ? | ? | ? | ? | ? |
+| parser | \<string\> | default (?), csv, html, pipe, rss, delim, json, rss, text | no [default: regex] |
+| pattern | \<string\> | Perl regex with capturing | no |
+| values | \<string\> | Used with pattern, map; <words here> | no |
+| provider | \<string\> | Friendly name of entity providing the feed |yes |
+| remote | \<string\> | http(s) URL of feed | yes |
+| confidence | \<int\> | See [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence) | yes |
+| tags | \<string\> | See [Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags) | yes |
+| description | \<string\>| Text description | no |
+| group | \<string\> | everyone,staff,admin | yes |
+| tlp | \<string\> | white, green, amber, red | no |
+| altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no |
+| altid_tlp | \<string\> | white, green, amber, red | no |
 
 ### Delimited Text Files
 ```
