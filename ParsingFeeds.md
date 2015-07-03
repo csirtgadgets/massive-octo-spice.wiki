@@ -6,7 +6,7 @@ CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with 
 
 ### Cif-smrt
 
-CIF ships with a utility named cif-smrt. cif-smrt has two primary capabilities; fetching and parsing. cif-smrt has the ability to fetch files using http(s) and from the local file system. cif-smrt has the ability to parse files using the following built-in parsers: regex, json, xml, rss, html, text. 
+CIF ships with a utility named [cif-smrt](#cif-smrt-usage-documentation). cif-smrt has two primary capabilities; fetching and parsing. cif-smrt has the ability to fetch files using http(s) and from the local file system. cif-smrt has the ability to parse files using the following built-in parsers: regex, json, xml, rss, html, text. 
 
 ### File Syntax
 
