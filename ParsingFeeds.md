@@ -276,7 +276,7 @@ Additional example feed configuration files can be found [here](https://github.c
 | values | \<string\> | Used with pattern, map; <words here> | no | no |
 | ? | ? | ? | ? | ? |
 
-### cif-smrt
+### cif-smrt usage documentation
 
 ```
 $ /opt/cif/bin/cif-smrt -h
