@@ -6,7 +6,7 @@ Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/is
 * [Pre-Releases](#pre-releases)  
 * [DNS Warnings](#dns-warnings)  
 * [Where's the CIF Client?](#cif-client)
-* [Delete the ElasticSearch database](#how-can-i-delete-all-the-data-in-the-elasticsearch-database-but-preserve-my-api-keys)
+* [Purge the ElasticSearch database](#Purge-Database)
 
 ## Asking for help
 if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/massive-octo-spice/issues/new) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
@@ -45,7 +45,9 @@ There is currently no upgrade path from v1 to v2.
 ## CIF Client
 The 'CIF Client' `bin/cif` is now provided by [an SDK](SDK) of your choice!
 
-## How can I delete all the data in the ElasticSearch database but preserve my API keys?
+## Purge Database
+
+How can I delete all the data in the ElasticSearch database but preserve my API keys?
 
 1. Find the massive-octo-spice git repo on your CIF server
 1. ```$ cd massive-octo-spice/elasticsearch```
