@@ -29,7 +29,7 @@ Group membership must be specified when the user is created, you cannot modify a
   ```
   $ /opt/cif/bin/cif-tokens --new --username john.smith@example.com --read --write --groups group01
   ```
-1. Add an observable with group01
+1. Add an observable with group01. Note: The user (API token) has read and write permissions to the group group01
 
   ```
   $ echo '{"observable":"test.example.com","tlp":"amber","confidence":"25","tags":"malware","provider":"example.com","group":"group01"}' | cif -s --token ba3b...
