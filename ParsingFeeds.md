@@ -8,6 +8,8 @@ CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with 
 
 CIF ships with a utility named [cif-smrt](#cif-smrt-usage-documentation). cif-smrt has two primary capabilities; fetching and parsing. cif-smrt has the ability to fetch files using http(s) and from the local file system. cif-smrt has the ability to parse files using the following built-in parsers: regex, json, xml, rss, html, text. 
 
+cif-smrt will 
+
 ### File Syntax
 
 [YAML](http://en.wikipedia.org/wiki/YAML) is the [syntax](http://www.yaml.org/refcard.html) used to generate CIF feed configuration files for cif-smrt.
