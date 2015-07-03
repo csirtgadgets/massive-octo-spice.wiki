@@ -6,11 +6,11 @@ CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with 
 
 ### cif-smrt
 
-CIF ships with a utility named cif-smrt. 
+CIF ships with a utility named cif-smrt. cif-smrt has two primary capabilities; fetching and parsing. cif-smrt has the ability to fetch files using http(s) and from the local file system. cif-smrt has the ability to parse files using the following built-in parsers: regex, json, xml, rss, html, text. 
 
 ### File Syntax
 
-[YAML](http://en.wikipedia.org/wiki/YAML) is the [syntax](http://www.yaml.org/refcard.html) used to generate CIF feed configuration files.
+[YAML](http://en.wikipedia.org/wiki/YAML) is the [syntax](http://www.yaml.org/refcard.html) used to generate CIF feed configuration files for cif-smrt.
 
 ### File Format
 
@@ -215,6 +215,8 @@ feeds:
 
 Additional example feed configuration files can be found [here](https://github.com/csirtgadgets/massive-octo-spice/tree/develop/src/rules/example).
 
+## Appendix
+
 ### All Parameters
 | Parameter Name | Values | Description | Queryable | Required |
 |---|---|---|---|---|
@@ -273,3 +275,5 @@ Additional example feed configuration files can be found [here](https://github.c
 | username | ? | ? | ? | ? |
 | values | \<string\> | Used with pattern, map; <words here> | no | no |
 | ? | ? | ? | ? | ? |
+
+## cif-smrt
