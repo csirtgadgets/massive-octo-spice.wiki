@@ -4,7 +4,7 @@
 
 CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with many Open-source Intelligence (OSINT) feeds preconfigured.). It is expected that additional feeds will be added to the pre-configured OSINT feeds. Additionally, read [the tutorial](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial) on how to create a new feed config file.
 
-### cif-smrt
+### Cif-smrt
 
 CIF ships with a utility named cif-smrt. cif-smrt has two primary capabilities; fetching and parsing. cif-smrt has the ability to fetch files using http(s) and from the local file system. cif-smrt has the ability to parse files using the following built-in parsers: regex, json, xml, rss, html, text. 
 
