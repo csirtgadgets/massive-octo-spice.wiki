@@ -97,6 +97,29 @@ feeds:
 | altid | \<string\> | usually a url pointing to the original data point (as a reference id) | no |
 | altid_tlp | \<string\> | white, green, amber, red | no |
 
+### Text Files
+```
+parser: regex
+defaults:
+  tlp: amber
+  provider: 'dshield.org'
+  tags: scanner
+
+feeds:
+  scanners:
+    remote: http://feeds.dshield.org/block.txt
+    confidence: 75
+    pattern: ^(\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b)\t\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b\t(\d+)
+    values:
+      - observable
+      - mask
+```
+
+| Parameter Name | Values | Description |
+|---|---|---|
+| pattern | \<string\> | a regex string that splits up a line feed |
+| values | ```- <value>``` | nested series entry indicator that maps to the regex extracted values|
+
 ### Delimited Text Files
 ```
 parser: delim
@@ -125,29 +148,6 @@ feeds:
 |---|---|---|
 | delimiter | \<string\> | a sudo-regex that splits up the feed |
 | values | ```- <value>``` | nested series entry indicator that maps to the parsed columns |
-
-
-### Non-Delimited Text Files
-```
-defaults:
-  tlp: amber
-  provider: 'dshield.org'
-  tags: scanner
-
-feeds:
-  scanners:
-    remote: http://feeds.dshield.org/block.txt
-    confidence: 75
-    pattern: ^(\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b)\t\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b\t(\d+)
-    values:
-      - observable
-      - mask
-```
-
-| Parameter Name | Values | Description |
-|---|---|---|
-| pattern | \<string\> | a regex string that splits up a line feed |
-| values | ```- <value>``` | nested series entry indicator that maps to the regex extracted values|
 
 ### XML Files
 
