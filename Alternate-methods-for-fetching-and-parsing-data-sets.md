@@ -1,1 +1,1 @@
-hello world!
+CIF ships with a utility named [cif-smrt](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds#cif-smrt-usage-documentation) to [fetch and parse](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds) threat intelligence feeds. 
