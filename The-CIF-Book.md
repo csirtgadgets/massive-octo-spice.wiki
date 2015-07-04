@@ -24,7 +24,7 @@
 1. CLI Clients
 1. Web Browser Plugins
 
-## Chapter 4 - External sources of Threat Intelligence
+## Chapter 4 - Consuming Threat Intelligence
 
 1. [Creating a feed parsing configuration file](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds)
 1. [Tutorial: Parsing a new threat intelligence feed](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial)
