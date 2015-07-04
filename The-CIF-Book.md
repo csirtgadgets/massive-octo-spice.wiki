@@ -30,7 +30,7 @@
 1. [Tutorial: Parsing a new threat intelligence feed](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial)
 1. [Advanced: Alternate methods for parsing data sets](https://github.com/csirtgadgets/massive-octo-spice/wiki/Alternate-methods-for-fetching-and-parsing-data-sets)
 
-## Chapter 5 - Generating your own Threat Intelligence feeds
+## Chapter 5 - Generating Threat Intelligence feeds
 
 1. Introducting CIF feeds
 1. Creating feeds
