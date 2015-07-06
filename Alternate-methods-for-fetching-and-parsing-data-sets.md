@@ -2,7 +2,7 @@ CIF ships with a utility named [cif-smrt](https://github.com/csirtgadgets/massiv
 
 ### Script + cif-smrt
 
-You can create a BASH, Python or Perl script to fetch, normalize (if needed) and write the file to the local file system. You can place this script in /etc/cron.hourly or /etc/cron.daily and write the file locally (e.g. /var/spool/cif/data.csv). You would then create a cif-smrt configuration file and put the local file in the remote parameter (e.g. remote: /var/spool/cif/data.csv).
+You can create a BASH, Python or Perl script to fetch, normalize (if needed) and write the file to the local file system. You can place this script in the CIF users crontab and write the file locally (e.g. /home/cif/data/data.csv). You would then create a cif-smrt configuration file and put the local file in the remote parameter (e.g. remote: /home/cif/data/data.csv).
 
 ### Script + API
 
