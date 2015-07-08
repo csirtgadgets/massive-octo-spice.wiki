@@ -22,6 +22,11 @@ With those minimum characteristics we would expect that people would apply addit
   ```
   cif --feed --otype fqdn -c 95 --tags phishing --today -f csv
   ```
+* Observable type: fqdn, Confidence: 85, Type (tags): botnet, Period: today, Output format: bind
+
+  ```
+  cif --feed --otype fqdn -c 85 --tags botnet --today -f bind
+  ```
 
 ### IPv4
 
