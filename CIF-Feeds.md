@@ -22,10 +22,10 @@ With those minimum characteristics we would expect that people would apply addit
   ```
   cif --feed --otype ipv4 -c 85 -f csv
   ```
-* asdfasdf
+* Observable type: ipv4, Confidence: 85, Type (tags): exploit, Output format: csv
 
   ```
-  asdf
+  cif --feed --otype ipv4 -c 95 --tags exploit -f csv
   ```
 
 ### IPv4
