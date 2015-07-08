@@ -8,7 +8,7 @@
 
 ## Ongoing
 
-1. [Sync your fork with the upstream](Syncing a fork)
+1. [Sync your fork with the upstream](https://help.github.com/articles/syncing-a-fork/)
 
 ## Tutorials:
 * [How to GitHub: Fork, Branch, Track, Squash and Pull Request](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/)
