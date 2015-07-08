@@ -4,7 +4,7 @@ CIF has the ability to generate Threat Intelligence "feeds" from the it's databa
 1. De-duplicated or aggregated by observable
 1. Some whitelisting data-sets applied
 
-Even with those minimum characteristics we would expect that people would apply additional filters, examples of these additional filters would be:
+With those minimum characteristics we would expect that people would apply additional filters, examples of these additional filters would be:
 
 1. confidence (-c)
 1. type (--tags)
