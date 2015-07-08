@@ -17,6 +17,12 @@ With those minimum characteristics we would expect that people would apply addit
 
 ### FQDN
 
+* Observable type: fqdn, Confidence: 95, Type (tags): phishing, Period: today, Output format: csv 
+
+  ```
+  cif --feed --otype fqdn -c 95 --tags phishing --today -f csv
+  ```
+
 ### IPv4
 
 * Observable type: ipv4, Confidence: 85, Output format: csv 
