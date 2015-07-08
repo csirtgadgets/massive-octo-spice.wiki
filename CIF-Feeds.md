@@ -43,6 +43,12 @@ With those minimum characteristics we would expect that people would apply addit
 
 ### URL
 
+* Observable type: url, Confidence: 85, Type (tags): phishing, Period: last-day, Output format: json
+
+  ```
+  cif --feed --otype url -c 85 --tags phishing --last-day -f json
+  ```
+
 ### Email
 
 ### IPv6
