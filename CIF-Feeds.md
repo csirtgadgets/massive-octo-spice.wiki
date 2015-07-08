@@ -17,6 +17,8 @@ With those minimum characteristics we would expect that people would apply addit
 
 ### FQDN
 
+### IPv4
+
 * Observable type: ipv4, Confidence: 85, Output format: csv 
 
   ```
@@ -27,8 +29,6 @@ With those minimum characteristics we would expect that people would apply addit
   ```
   cif --feed --otype ipv4 -c 95 --tags exploit -f csv
   ```
-
-### IPv4
 
 ### URL
 
