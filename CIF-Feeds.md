@@ -4,6 +4,8 @@ CIF has the ability to generate Threat Intelligence "feeds" from the it's databa
 1. De-duplicated or aggregated by observable
 1. Some whitelisting data-sets applied
 
+Even with those minimum characteristics we would expect that people would apply additional filters like confidence (-c), type (--tags) and time period (--last-day, --firsttime).  
+
 
 
 
