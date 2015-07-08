@@ -17,6 +17,17 @@ With those minimum characteristics we would expect that people would apply addit
 
 ### FQDN
 
+* Observable type: ipv4, Confidence: 85, Output format: csv 
+
+  ```
+  cif --feed --otype ipv4 -c 85 -f csv
+  ```
+* asdfasdf
+
+  ```
+  asdf
+  ```
+
 ### IPv4
 
 ### URL
