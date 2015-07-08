@@ -32,7 +32,7 @@
 
 ## Chapter 5 - Generating Threat Intelligence feeds
 
-1. Introducing CIF feeds(https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Feeds)
+1. [Introducing CIF feeds](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Feeds)
 
 ## Chapter 6 - CIF API
 
