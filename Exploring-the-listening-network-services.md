@@ -26,11 +26,13 @@ tcp6       0      0 :::5000            :::*              LISTEN   1624/cif.psgi
 ```
 
 ### Internet facing Ports:
-* 25 -> Postfix
-* 53 -> Bind9
-* 4961 -> CIF
-* 4963 -> CIF
+* 25/tcp -> smtp
+* 53/tcp -> dns
+* 80/tcp -> http
+* 443/tcp -> https
+* 5000/tcp -> wsgi
+* 9200/tcp -> elastic search
 
 ### Firewall
 
-No firewall is configure by default on a CIF installation. If your CIF installation has a public IP address, you may want to apply a firewall configuration.
+If no firewall rules are detected, the firewall is enabled and the two ports open to the world are 22 (ssh) and 443 (https). 
