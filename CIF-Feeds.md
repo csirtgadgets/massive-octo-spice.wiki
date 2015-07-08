@@ -13,6 +13,18 @@ With those minimum characteristics we would expect that people would apply addit
 1. time period (--last-day, --firsttime)
 1. format (-f csv, -f bind, -f snort)
 
+## Examples
+
+### FQDN
+
+### IPv4
+
+### URL
+
+### Email
+
+### IPv6
+
 
 
 
