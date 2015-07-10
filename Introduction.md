@@ -2,7 +2,7 @@
 
 CIF is a cyber threat intelligence management system. CIF allows you to combine known malicious threat information from many sources and use that information for identification (incident response), detection (IDS) and mitigation (null route). The most common types of threat intelligence warehoused in CIF are IP addresses, domains and urls that are observed to be related to malicious activity.
 
-This framework pulls in various data-observations from any source; create a series of observations "over time" (eg: reputation). When you query for the data, you'll get back a series of observations chronologically and make decisions much as you would look at an email thread, a series of observations about a particular bad-actor.
+This framework pulls in various data-observations from any source; create a series of observations "over time" (eg: reputation). When you query for the data, you'll get back a series of observations chronologically and make decisions much as you would look at an email thread.
 
 CIF helps you to parse, normalize, store, post process, query, share and produce data sets of threat intelligence. 
 
