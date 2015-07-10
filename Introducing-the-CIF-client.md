@@ -105,9 +105,9 @@ Query of filter by provider, providers are specified at ingest. A few examples:
 Query of filter by confidence, confidence is specified at ingest. A few examples:
 
   ```
-  $ cif -c 95
-  $ cif -c 85
-  $ cif -c 35
+  $ cif --otype ipv4 -c 95
+  $ cif --otype fqdn -c 85
+  $ cif --otype url -c 65
   ```
 
 #### Application
@@ -115,8 +115,8 @@ Query of filter by confidence, confidence is specified at ingest. A few examples
 Query of filter by application, application is specified at ingest. A few examples:
 
   ```
-  $ cif --application ssh
-  $ cif --application http
+  $ cif --otype ipv4 --application ssh
+  $ cif --otype fqdn --application http
   ```
 
 #### Related data
@@ -134,8 +134,8 @@ Query of filter by rdata. A few examples:
 Query of filter by group, groups are specified at ingest. Example:
 
   ```
-  $ cif --group everyone
-  $ cif --group group1,group2,everyone
+  $ cif --otype fqdn --group everyone
+  $ cif --otype url --group group1,group2,everyone
   ```
 
 #### Format
