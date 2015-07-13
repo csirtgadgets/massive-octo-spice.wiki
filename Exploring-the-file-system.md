@@ -5,7 +5,6 @@ This page will help you understand where the important files are for your CIF in
 ```
 $ ls -l /usr/local/bin/ | grep cif
 -r-xr-xr-x 1 root root  6672 Nov 29 16:14 cif
--r-xr-xr-x 1 root root  5587 Nov 29 16:14 cif-feed
 ```
 
 ```
