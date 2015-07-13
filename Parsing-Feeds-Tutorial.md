@@ -123,7 +123,3 @@ Test both the feed configurations in this config
 ```
 sudo su - cif -c "/opt/cif/bin/cif-smrt --testmode -c -d -r /etc/cif/rules/default/drg.yml"
 ```
-
-### Generating the feed from CIF
-
-_To do_
