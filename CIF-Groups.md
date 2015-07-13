@@ -1,4 +1,4 @@
-CIF supports the creation of groups (buckets) to segment observable's, by default CIF ships with the default users in the _everyone_ group and all the default OSINT is placed in the _everyone_ group. 
+CIF supports the creation of groups (buckets) to segment observable's, by default CIF ships with the default user(s) in the _everyone_ group and the default OSINT is placed in the _everyone_ group. 
 
 ### Default users and groups
 
