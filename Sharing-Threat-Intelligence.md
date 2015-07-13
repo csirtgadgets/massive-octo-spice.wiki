@@ -72,7 +72,7 @@ As you mature in your threat intelligence sharing capabilities, you may find tha
 |---|---|---|
 | alternativeid | \<string\> | usually a url pointing to the original data point (as a reference id)|
 | alternativeid_restriction | \<string\> | [rfc5070](http://www.ietf.org/rfc/rfc5070.txt) (public, need-to-know, private) or [TLP](http://www.us-cert.gov/tlp) |
-| confidence | \<int\> | see [Confidence]() (fixme)|
+| confidence | \<int\> | see [Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence)|
 | description | \<string\> | short (1-2 space delimited word) description of the activity (eg: tdss spyeye) |
 | restriction | \<string\> | [rfc5070](http://www.ietf.org/rfc/rfc5070.txt) (public, need-to-know, private) or [TLP](http://www.us-cert.gov/tlp) |
 | source | \<string\> | source of the feed, usually the domain where the feed is from (eg: example.com) |
@@ -82,9 +82,9 @@ As you mature in your threat intelligence sharing capabilities, you may find tha
 
 As mentioned above, one of CIF's goals is to make it easier to share threat intelligence. If you deploy a CIF instance and feed your threat intelligence to CIF, what capabilities does CIF give you in regard to sharing threat intelligence?
 
- * Create users with [API keys]() (fixme)
- * Create [groups]() (fixme) to share threat intelligence selectively
- * Generate [feeds] (fixme) of threat intelligence
- * Support many [Output_Plugins output types]() (fixme), not only CSV
- * Give your partners an [API]() (fixme) to program against
- * [Whitelisting]() (fixme) capabilities
+ * Create users with [API keys](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-tokens)
+ * Create [groups](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Groups) to share threat intelligence selectively
+ * Generate [feeds](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Feeds) of threat intelligence
+ * Support many [Output_Plugins output types](https://github.com/csirtgadgets/massive-octo-spice/wiki/Introducing-the-CIF-client#format), not only CSV
+ * Give your partners an [API](https://github.com/csirtgadgets/massive-octo-spice/wiki/API) to program against
+ * [Whitelisting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Whitelist) capabilities
