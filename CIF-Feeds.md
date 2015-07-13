@@ -63,6 +63,9 @@ With those minimum characteristics we would expect that people would apply addit
 
 ### IPv6
 
-
+* Observable type: ipv6, Confidence: 75, Type (tags): scanner, Period: today, Output format: csv
+  ```
+  cif --feed --otype ipv6 -c 75 --tags scanner --today -f csv
+  ```
 
 
