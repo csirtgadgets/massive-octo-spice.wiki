@@ -48,13 +48,18 @@ With those minimum characteristics we would expect that people would apply addit
   ```
   cif --feed --otype url -c 85 --tags phishing --last-day -f json
   ```
-* Observable type: url, Confidence: 75, Type (tags): malware, Output format: csv
+* Observable type: url, Confidence: 75, Type (tags): malware, Period: today, Output format: csv
 
   ```
   cif --feed --otype url -c 75 --tags malware --today -f csv
   ```
 
 ### Email
+
+* Observable type: email, Confidence: 75, Type (tags): phishing, Period: last-day, Output format: csv
+  ```
+  cif --feed --otype email -c 75 --tags phishing --last-day -f csv
+  ```
 
 ### IPv6
 
