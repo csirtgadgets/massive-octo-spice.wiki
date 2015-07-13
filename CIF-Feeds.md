@@ -9,8 +9,8 @@ CIF has the ability to generate Threat Intelligence "feeds" from the it's databa
 With those minimum characteristics we would expect that people would apply additional filters, examples of these additional filters would be:
 
 1. confidence (-c)
-1. type (--tags)
-1. time period (--last-day, --firsttime)
+1. type (--tags botnet)
+1. time period (--last-day, --firsttime YYYY-MM-DDT00:00:00Z)
 1. format (-f csv, -f bind, -f snort)
 
 ## Examples
