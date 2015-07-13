@@ -31,9 +31,10 @@ cif-worker
 [/etc/cif/]
 ```
 $ ls -l /etc/cif/
--rw-rw---- 1 cif cif  118 Nov 29 16:19 cif-smrt.yml
--rw-rw---- 1 cif cif  117 Nov 29 16:19 cif-worker.yml
-drwxrwx--- 4 cif cif 4096 Nov 29 16:19 rules
+-rw-rw---- 1 cif  cif   144 Jul  9 12:35 cif-smrt.yml
+-rw-r--r-- 1 root root  190 Jul  8 17:23 cif-starman.conf
+-rw-rw---- 1 cif  cif   117 Jul  8 17:23 cif-worker.yml
+drwxrwx--- 5 cif  cif  4096 Jul  8 17:23 rules
 ```
 
 ```
