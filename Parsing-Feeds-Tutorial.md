@@ -23,6 +23,7 @@ In this example, we'll walk through creating a single feed configuration file to
 All parameters can be a Global parameter or a Feed parameter. If the parameter is specified twice, the Feed parameter will supersede the Global parameter. 
 
 ```
+parser: <value>
 defaults:
   <parameter>: <value>
   <parameter>: <value>
