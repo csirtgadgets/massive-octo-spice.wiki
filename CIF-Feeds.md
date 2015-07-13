@@ -10,7 +10,7 @@ With those minimum characteristics we would expect that people would apply addit
 
 1. confidence (-c)
 1. type (--tags botnet)
-1. time period (--last-day, --firsttime YYYY-MM-DDT00:00:00Z)
+1. time period (--today, --last-day, --firsttime YYYY-MM-DDT00:00:00Z)
 1. format (-f csv, -f bind, -f snort)
 
 ## Examples
@@ -33,12 +33,12 @@ With those minimum characteristics we would expect that people would apply addit
 * Observable type: ipv4, Confidence: 85, Output format: csv 
 
   ```
-  cif --feed --otype ipv4 -c 85 -f csv
+  cif --feed --otype ipv4 -c 85 --last-day -f csv
   ```
 * Observable type: ipv4, Confidence: 85, Type (tags): exploit, Output format: csv
 
   ```
-  cif --feed --otype ipv4 -c 95 --tags exploit -f csv
+  cif --feed --otype ipv4 -c 95 --tags exploit --last-day -f csv
   ```
 
 ### URL
@@ -51,7 +51,7 @@ With those minimum characteristics we would expect that people would apply addit
 * Observable type: url, Confidence: 75, Type (tags): malware, Output format: csv
 
   ```
-  cif --feed --otype url -c 75 --tags malware -f csv
+  cif --feed --otype url -c 75 --tags malware --today -f csv
   ```
 
 ### Email
