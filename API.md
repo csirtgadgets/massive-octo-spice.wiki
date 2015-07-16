@@ -86,6 +86,10 @@ group|string|The group(s) to filter on (CSV accepted as OR)
 tags|string|The tag(s) to filter on (CSV accepted as OR)
 provider|string|The provider(s) to filter on (CSV accepted as AND)
 application|string|The application(s) to filter on (CSV accepted as AND)
+reporttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Greater than or equal to
+reporttimeend|string|Format: YYYY-MM-DDTHH:MM:SSZ - Less than or equal to
+firsttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Greater than or equal to
+lasttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Less than or equal to
 
 Examples include:
 
