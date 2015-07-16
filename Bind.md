@@ -64,7 +64,7 @@ $TTL 600
 1. Configure the client to export a sinkhole file
 
   ```
-  $ cif --otype fqdn --tags malware,botnet -c 85 --feed > /var/lib/bind/sink_local.conf
+  $ cif --otype fqdn --tags malware,botnet -c 85 --feed --format bind > /var/lib/bind/sink_local.conf
   ```
 1. Reload configuration file and new zones only
 
