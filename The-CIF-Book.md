@@ -51,6 +51,7 @@
 ## Chapter 8 - CIF Cookbooks
 
 1. [Sharing Threat Intelligence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Sharing-Threat-Intelligence)
+1. [Contributing Threat Intelligence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Contributing-Threat-Intelligence)
 
 ## Chapter 9 - Administration
 
