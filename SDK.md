@@ -23,7 +23,7 @@ If you would like to contribute to, or create a SDK in another language, see the
 
 ## Submit
  ```bash
- echo '{"observable":"example.com","tlp":"amber","confidence":"65","provider":"me@me.com"}' | cif --no-verify-ssl --remote 'https://localhost' -s --token 1234
+echo '{"observable":"example.com","tlp":"amber","confidence":"85","tags":"malware","provider":"me.com","group":"everyone"}' | /usr/local/bin/cif --no-verify-ssl --remote 'https://localhost' -s --token 1234...
  ```
 
 # Sample Config [YAML]
