@@ -35,4 +35,4 @@ and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-
 [Full change log](https://github.com/csirtgadgets/massive-octo-spice/releases)
 
 ##### Fine Print
-_bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, normal ubuntu, etc...) are highly discouraged and are generally not supported_
+_bleeding-edge style distro's (eg: release cycles less than 18-24months, Fedora, non-LTS-release ubuntu, etc...) are highly discouraged and are generally not supported_
