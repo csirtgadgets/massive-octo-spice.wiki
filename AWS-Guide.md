@@ -13,7 +13,7 @@ firewall (Security groups)
   * Click -> Launch Instance
 
 1. Choose an Amazon Machine Image (AMI)
-  * Select -> Community AMIs --> Search --> ami-70cde018 (v2.00.00-alpha.17)
+  * Select -> Community AMIs --> Search --> Ubuntu Server 14.04 LTS (HVM), SSD Volume Type - ami-9eaa1cf6
 
 1. Step 2: Choose an Instance Type
   * Select -> m3.large
@@ -47,7 +47,7 @@ firewall (Security groups)
 1. SSH into the EC2 instance
   * ssh ubuntu@_ip_address_
 
-1. Install CIF v2-alpha
+1. Install CIF v2-RC1
   * Goto -> https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu
   * Follow the instructions for "Setting up the Environment"
 
