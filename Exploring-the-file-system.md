@@ -257,3 +257,13 @@ $ ls -l cif* /etc/cron.weekly/
 -rwxr-xr-x 1 root root   49 Mar 28 13:49 cif-router
 -rwxr-xr-x 1 root root   50 Mar 28 13:49 cif-worker
 ```
+
+#### Explore the cache files
+
+```
+ls -l /var/smrt/cache/
+-rw-r--r-- 1 cif cif      684 Aug 25 14:00 1d4.us-ssh
+-rw-r--r-- 1 cif cif  7985835 Aug 25 14:24 20150825.log
+-rw-r--r-- 1 cif cif 10068838 Aug 25 13:20 alexa.com-top10
+...
+```
