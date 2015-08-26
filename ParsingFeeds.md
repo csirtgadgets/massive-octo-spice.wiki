@@ -254,7 +254,6 @@ Additional example feed configuration files can be found [here](https://github.c
 | password | ? | ? | no | ? |
 | pattern | \<string\> | Perl regex with capturing | no | no |
 | peers | ? | ? | no | ? |
-| period | ? | ? | no | ? |
 | portlist | \<int\> | 22 or 80,443 or 6660-7000  | yes | no |
 | prefix | ? | ? | no | ? |
 | protocol | \<int\> \<string\> | 1,6,17 or icmp, tcp, udp | no | no |
