@@ -1,7 +1,3 @@
-*TODO*
-
-https://code.google.com/p/collective-intelligence-framework/wiki/AddingFeeds_v1
-
 # Introduction
 
 This is a walk-through of how to create a feed configuration file to add new threat intelligence feeds to your CIF installation. It explains the commonly used configuration values and how they affect feed generation. If you are already familiar with feed configuration and just need details about all of the configuration parameters, see the [parsing feeds](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds) page.
