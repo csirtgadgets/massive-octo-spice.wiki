@@ -45,7 +45,7 @@ firewall (Security groups)
   * _obtain the public IP_
 
 1. SSH into the EC2 instance
-  * ssh ubuntu@_ip_address_
+  * ssh -i /path/to/sshkey.pub ubuntu@_ip_address_
 
 1. Install CIF v2-RC1
   * Goto -> https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu
