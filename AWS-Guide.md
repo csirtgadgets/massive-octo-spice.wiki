@@ -16,7 +16,7 @@ firewall (Security groups)
   * Select -> Community AMIs --> Search --> Ubuntu Server 14.04 LTS (HVM), SSD Volume Type - ami-9eaa1cf6
 
 1. Step 2: Choose an Instance Type
-  * Select -> m3.xlarge
+  * Select -> m4.xlarge
   * Click -> Next: Configure Instance Details
 
 1. Step 3: Configure Instance Details
