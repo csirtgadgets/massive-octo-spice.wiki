@@ -35,6 +35,7 @@ The data migration is a little more complicated. Effectively we're taking data f
 
  ```bash
  $ cd massive-octo-spice/v1migration
+ $ perl -I../src/lib -Ilib bin/migrate-data.pl -h
  $ perl -I../src/lib -Ilib bin/migrate-data.pl --threads 4 --psql-host 192.168.1.1 --es-token XXXXXXX
  ```
 
