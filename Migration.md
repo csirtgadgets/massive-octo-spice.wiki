@@ -7,6 +7,8 @@ That being said, as long as you follow the directions carefully, backup your arc
 
 If you do lose everything, ... it's not the end of the world, within a few weeks, your shinny new v2 instance will have lots of data in it to make lemonade with. :)
 
+There are no "in-place" upgrades from v1 to v2, a new host must be created.
+
 ## Components
 ### API Keys
 CIFv2 changes the way we've generated API tokens from a "UUID" to a random SHA1 hash. That said, it's *HIGHLY RECOMMENDED* that you skip exporting and importing your old v1 tokens and generate new ones. If you choose to import your old tokens, we've developed a [helper export utility](https://github.com/collectiveintel/cif-v1/blob/master/libcif-dbi/bin/cif_apikeys_export) for v1 that exports the old tokens as cleanly as possible into JSON compatible with the v2 `cif-tokens --import` flag (via STDIN).
