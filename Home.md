@@ -24,7 +24,7 @@ and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-
 * at-least 500GB of free (after OS install) disk space
 * RAID + LVM knowledge
 
-## Large Instance
+## xLarge Instance
 * an x86-64bit platform
 * at-least 64GB ram
 * at-least 32 cores
