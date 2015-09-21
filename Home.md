@@ -24,6 +24,13 @@ and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-
 * at-least 500GB of free (after OS install) disk space
 * RAID + LVM knowledge
 
+## Large Instance
+* an x86-64bit platform
+* at-least 64GB ram
+* at-least 32 cores
+* at-least 500GB of free (after OS install) disk space
+* RAID + LVM knowledge
+
 # What's new in v2?
 * Made the install process significantly easier ([two lines](https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu))
 * Data is stored as JSON, IODEF and Protocol buffers have been removed
