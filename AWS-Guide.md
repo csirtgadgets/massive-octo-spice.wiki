@@ -27,7 +27,7 @@ firewall (Security groups)
 
 1. Step 5: Tag Instance
   * Key:Name
-  * Value: cifv2-rc2
+  * Value: cifv2-rc4
   * Click -> Next: Configure Security Group
 
 1. Step 6: Configure Security Group
@@ -47,7 +47,7 @@ firewall (Security groups)
 1. SSH into the EC2 instance
   * ssh -i /path/to/sshkey.pub ubuntu@_ip_address_
 
-1. Install CIF v2-RC2
+1. Install CIF v2-RC4
   * Goto -> https://github.com/csirtgadgets/massive-octo-spice/wiki/PlatformUbuntu
   * Follow the instructions for "Setting up the Environment"
 
