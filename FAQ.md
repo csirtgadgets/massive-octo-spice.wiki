@@ -25,7 +25,7 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
  * *BE SURE TO OBFUSCATE SENSITIVE DATA*
 
 ## Upgrade from v1
-There is currently no upgrade path from v1 to v2.
+You cannot upgrade a v1 instance to a v2 instance but you can [migrate your data from v1 to v2](https://github.com/csirtgadgets/massive-octo-spice/wiki/Migration)
 
 ## Pre-Releases
 
