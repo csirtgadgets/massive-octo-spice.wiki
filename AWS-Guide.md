@@ -13,7 +13,7 @@ firewall (Security groups)
   * Click -> Launch Instance
 
 1. Choose an Amazon Machine Image (AMI)
-  * Select -> Community AMIs --> Search --> Ubuntu Server 14.04 LTS (HVM), SSD Volume Type - ami-9eaa1cf6
+  * Select -> Community AMIs --> Search --> Ubuntu Server 14.04 LTS (HVM), SSD Volume Type - (ami-d05e75b8)
 
 1. Step 2: Choose an Instance Type
   * Select -> m4.xlarge
