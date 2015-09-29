@@ -7,7 +7,7 @@
 
 ## Chapter 2 - Getting Started
 
-1, [Building a CIF Server]
+1. [Building a CIF Server](https://github.com/csirtgadgets/massive-octo-spice/wiki/Building-a-CIF-Server)
 1. [Installing CIF](https://github.com/csirtgadgets/massive-octo-spice/wiki)
 1. [Exploring the file system](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-file-system)
 1. [Exploring the network services](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-listening-network-services)
