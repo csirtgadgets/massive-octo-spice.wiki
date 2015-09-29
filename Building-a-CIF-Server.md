@@ -20,7 +20,7 @@ A minimum of 16 GB of memory is recommended, you can expect a idle CIF server to
 
 The OSINT configurations shipped with CIF use ~400 MB of disk daily. Using nothing but the default data sets you would be using ~146 GB of disk after the first year. 
 
-### Sizing Recommendations
+### All-in-one sizing recommendations
 #### Small Instance
 * an x86-64bit platform
 * at-least 16GB ram
