@@ -3,8 +3,8 @@ CIF is supported by many organizations:
 * [CSIRT Gadgets Foundation](http://csirtgadgets.org/)
 * [REN-ISAC](http://www.ren-isac.net)
 * [Indiana University](http://www.indiana.edu/)
-* [Internet2](http://www.internet2.edu/)
 * [National Science Foundation](http://www.nsf.gov/)
+* [Internet2](http://www.internet2.edu/)
 
 _This material is partially-based upon work supported by the National Science Foundation under Grant No. 1127425_
 
