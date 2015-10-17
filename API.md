@@ -80,6 +80,8 @@ q   |string|The observable to query for
 otype|string| (ipv4, ipv6, fqdn, url, email)
 nolog |int| Do NOT log the query
 observable|string|The observable to query for
+portlist|string|list of ports (ex: 1,2,445-557)
+protocol|string|layer 4 protocol (imcp, tcp, udp)
 cc|string|The country code to filter on
 asn|int|The ASN to filter on
 confidence|int|The confidence (or greater) to filter on
