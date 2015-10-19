@@ -5,7 +5,7 @@ This page presents an overview of the CIF architecture and explains how data mov
 Topics covered by this document:
  * How CIF fetches, parses and normalizes data
  * How CIF accepts data via the API
- * How CIF post-processes data
+ * [How CIF post-processes data](CIF-Architecture-Overview#how-cif-post-processes-data)
  * [How CIF stores data](CIF-Architecture-Overview#how-cif-stores-data)
  * [How CIF makes data available for query](CIF-Architecture-Overview#how-cif-makes-data-available-for-query)
  * [How CIF permissions data](CIF-Architecture-Overview#how-cif-permissions-data)
