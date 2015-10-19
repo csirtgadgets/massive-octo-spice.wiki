@@ -38,7 +38,11 @@ network +--> apache +--> cif-sdk +--> apache?? +--> cif-router??
 
 ### How CIF post-processes data
 
-Hello World
+cif-worker is responsible for the post-processing of data; CIF ships with four post-processers:
+ * UrlResolver - extract the FQDN from a URL
+ * Resolver - resolve DNS records from a FQDN
+ * Spamhaus - query Spamhaus
+ * BGPWhitelist - create whitelisted CIDR ranges from IP addresses resolved from FQDNs tagged at "whitelist" 
 
 ### How CIF stores data
 
