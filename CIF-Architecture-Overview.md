@@ -69,6 +69,16 @@ ascii flow chart here
 
 ### How CIF produces feeds of data
 
+The CIF SDK (client) is responsible for generating CIF feeds. The primary attributes of a feed are:
+
+* Filtered by observable type (ipv4, fqdn, url, ipv6, email)
+* De-duplicated or aggregated by observable
+* Whitelisting data-sets applied
+
+The CIF client makes a query to they CIF server to retrieve a overly broad data set and then reduces said data set by the attributes above before returning the data to the user. 
+
 ```
 ascii flow chart here
 ```
+
+Note: In an all-in-one CIF server where the CIF client is on the CIF server, all the processing is completed on a single host. In a distributed environment, the CIF client is able to reduce load on the CIF server by processing data on a separate client host. 
