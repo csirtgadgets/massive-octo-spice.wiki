@@ -53,7 +53,7 @@ ascii flow chart here
 CIF uses Mojo::Base and Apache as the core for it's RESTful API. The CIF API sits on top of the ElasticSearch API enforcing things like:
 
 * User Permissions
-* Limits
+* Data Limits
 
 ```
 network +--> apache +--> cif-sdk +--> apache?? +--> cif-router??
