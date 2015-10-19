@@ -30,7 +30,11 @@ cif-smrt is a service that runs every hour with a random start time within a thi
 ```
 ### How CIF accepts data via the API
 
-Hello world!
+CIF uses Mojo::Base and Apache as the core for it's RESTful API.
+
+```
+network +--> apache +--> cif-sdk +--> apache?? +--> cif-router??
+```
 
 ### How CIF post-processes data
 
