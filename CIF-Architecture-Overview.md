@@ -28,13 +28,6 @@ cif-smrt is a service that runs every hour with a random start time within a thi
            v                            
        cif-smrt +--> cif-router +--> ???
 ```
-### How CIF accepts data via the API
-
-CIF uses Mojo::Base and Apache as the core for it's RESTful API.
-
-```
-network +--> apache +--> cif-sdk +--> apache?? +--> cif-router??
-```
 
 ### How CIF post-processes data
 
@@ -50,11 +43,19 @@ ascii flow chart here
 
 ### How CIF stores data
 
-Hello World!
+CIF uses ElasticSearch for it's data warehouse. ElasticSearch is a json document store where every field is indexed and searchable. 
 
-### How CIF makes data available for query
+```
+ascii flow chart here
+```
 
-Hello World!
+### How the CIF API allows data to be queried and submitted
+
+CIF uses Mojo::Base and Apache as the core for it's RESTful API.
+
+```
+network +--> apache +--> cif-sdk +--> apache?? +--> cif-router??
+```
 
 ### How CIF permissions data
 
