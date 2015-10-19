@@ -13,7 +13,7 @@ Topics covered by this document:
 
 ### How CIF fetches, parses and normalizes data
 
-cif-smrt is a service that runs every hour with a random start time within a thirty minute window. cif-smrt uses configuration files found in ```/etc/cif/rules/default``` as the instructions to specify the data to download, how to parse and how to normalize.  
+cif-smrt is a service that runs every hour with a random start time within a thirty minute window. cif-smrt uses configuration files found in ```/etc/cif/rules/default``` as the instructions to specify on what to download, how to parse and how to normalize.  
 
 ### How CIF accepts data via the API
 
