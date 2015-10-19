@@ -8,7 +8,7 @@ Topics covered by this document:
  * How CIF post-processes data
  * How CIF stores data
  * How CIF makes data available for query
- * How CIF permissions data
+ * [How CIF permissions data](CIF-Architecture-Overview#how-cif-permissions-data)
  * [How CIF produces feeds of data](CIF-Architecture-Overview#how-cif-produces-feeds-of-data)
 
 ### How CIF fetches, parses and normalizes data
