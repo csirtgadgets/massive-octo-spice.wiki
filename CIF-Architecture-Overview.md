@@ -6,7 +6,7 @@ Topics covered by this document:
  * [How CIF fetches, parses and normalizes data](CIF-Architecture-Overview#how-cif-fetches-parses-and-normalizes-data)
  * [How CIF post-processes data](CIF-Architecture-Overview#how-cif-post-processes-data)
  * [How CIF stores data](CIF-Architecture-Overview#how-cif-stores-data)
- * [How CIF makes data available for query](CIF-Architecture-Overview#how-cif-makes-data-available-for-query)
+ * [How the CIF API allows data to be queried and submitted](CIF-Architecture-Overview#how-the-cif-api-allows-data-to-be-queried-and-submitted)
  * [How CIF permissions data](CIF-Architecture-Overview#how-cif-permissions-data)
  * [How CIF produces feeds of data](CIF-Architecture-Overview#how-cif-produces-feeds-of-data)
 
