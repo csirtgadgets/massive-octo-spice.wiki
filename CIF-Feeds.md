@@ -4,7 +4,7 @@ CIF has the ability to generate Threat Intelligence "feeds" from its database of
 
 1. Filtered by observable type (ipv4, fqdn, url, ipv6, email)
 1. De-duplicated or aggregated by observable
-1. Some whitelisting data-sets applied
+1. Whitelisting data-sets applied
 
 With those minimum characteristics we would expect that people would apply additional filters, examples of these additional filters would be:
 
