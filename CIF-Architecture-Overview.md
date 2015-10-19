@@ -15,6 +15,11 @@ Topics covered by this document:
 
 cif-smrt is a service that runs every hour with a random start time within a thirty minute window. cif-smrt uses configuration files found in ```/etc/cif/rules/default``` as the instructions to specify on what to download, how to parse and how to normalize.
 
+* cif-smrt uses LWP::UserAgent to fetch the data
+* cif-smrt uses RegEx, HTML::TableExtract, JSON::XS, XML:RSS, String::Tokenizer, and XML::LibXML to parse the data
+* cif-smrt normalizes the data to a JSON data structure
+* cif-smrt submits the JSON data structure to the CIF RESTful API interface
+
 ```
 /etc/cif/rules/default/*.cfg            
            +                            
