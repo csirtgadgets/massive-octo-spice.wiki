@@ -61,6 +61,8 @@ network +--> apache +--> cif-sdk +--> apache?? +--> cif-router??
 
 ### How CIF permissions data
 
+CIF stamps each record with a group id. CIF tokens (API keys) are associated with Groups and have read, write attributes. The CIF API ensures that users (API keys) are limited to only returning data it has been given read access to and limiting users from writing to the CIF data store. 
+
 ```
 ascii flow chart here
 ```
