@@ -3,7 +3,7 @@
 This page presents an overview of the CIF architecture and explains how data moves through the system. 
 
 Topics covered by this document:
- * How CIF fetches, parses and normalizes data
+ * [How CIF fetches, parses and normalizes data](CIF-Architecture-Overview#how-cif-fetches-parses-and-normalizes-data)
  * [How CIF accepts data via the API](CIF-Architecture-Overview#how-cif-accepts-data-via-the-api)
  * [How CIF post-processes data](CIF-Architecture-Overview#how-cif-post-processes-data)
  * [How CIF stores data](CIF-Architecture-Overview#how-cif-stores-data)
