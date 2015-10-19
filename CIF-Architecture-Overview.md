@@ -44,6 +44,10 @@ cif-worker is responsible for the post-processing of data; CIF ships with four p
  * Spamhaus - query Spamhaus
  * BGPWhitelist - create whitelisted CIDR ranges from IP addresses resolved from FQDNs tagged at "whitelist" 
 
+```
+ascii flow chart here
+```
+
 ### How CIF stores data
 
 Hello World!
