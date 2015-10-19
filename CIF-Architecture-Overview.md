@@ -61,8 +61,12 @@ network +--> apache +--> cif-sdk +--> apache?? +--> cif-router??
 
 ### How CIF permissions data
 
-Hello World!
+```
+ascii flow chart here
+```
 
 ### How CIF produces feeds of data
 
-Hello World!
+```
+ascii flow chart here
+```
