@@ -1,8 +1,6 @@
 # Introduction
-
 This page presents an overview of the CIF architecture and explains how data moves through the system. 
 
-Topics covered by this document:
  * [How CIF fetches, parses and normalizes data](CIF-Architecture-Overview#how-cif-fetches-parses-and-normalizes-data)
  * [How CIF post-processes data](CIF-Architecture-Overview#how-cif-post-processes-data)
  * [How CIF stores data](CIF-Architecture-Overview#how-cif-stores-data)
@@ -10,7 +8,6 @@ Topics covered by this document:
  * [How CIF permissions data](CIF-Architecture-Overview#how-cif-permissions-data)
  * [How CIF produces feeds of data](CIF-Architecture-Overview#how-cif-produces-feeds-of-data)
 
-# Overview
 ```
                                                   cif-worker
 
@@ -74,7 +71,7 @@ https://example.com/evil.htm    +--->     cif-worker
                                                |
                                                v
 
-               cif-router  <----------+   example.com
+               cif-router  <----------+   example.com [lower confidence]
 ```
 
 ## How CIF stores data
