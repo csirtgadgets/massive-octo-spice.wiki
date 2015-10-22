@@ -10,21 +10,16 @@ This page presents an overview of the CIF architecture and explains how data mov
 
 ```
                                                   cif-worker
-
                                                      ^  +
                                                      |  |
                                                      |  |
                                                      +  v
-                       +--->               +--->
-cif-smrt +---> apache2        cif-starman         cif-router
-                       <---+               <---+
+cif-smrt +---> apache2  <---> cif-starman  <--->  cif-router
                 ^  +                                 +   ^
                 |  |                                 |   |
                 |  |                                 |   |
                 +  v                                 v   +
-
                client                            elasticsearch
-
 ```
 
 ## How CIF fetches, parses and normalizes data
