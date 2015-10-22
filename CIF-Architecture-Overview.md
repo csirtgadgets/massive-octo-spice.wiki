@@ -12,21 +12,22 @@ Topics covered by this document:
 
 # Overview
 ```
-                                                 cif-worker
+                                                  cif-worker
 
-                                                   ^     +
-                                                   |     |
-                                                   |     |
-                                                   +     v
-
-cif-smrt +---> apache2 +---> cif-starman  +--->   cif-router
-
-                ^  +                               +     ^
-                |  |                               |     |
-                |  |                               |     |
-                +  v                               v     +
+                                                     ^  +
+                                                     |  |
+                                                     |  |
+                                                     +  v
+                       +--->               +--->
+cif-smrt +---> apache2        cif-starman         cif-router
+                       <---+               <---+
+                ^  +                                 +   ^
+                |  |                                 |   |
+                |  |                                 |   |
+                +  v                                 v   +
 
                client                            elasticsearch
+
 ```
 
 ## How CIF fetches, parses and normalizes data
