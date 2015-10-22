@@ -38,12 +38,23 @@ cif-smrt is a service that runs every hour with a random start time within a thi
 * cif-smrt submits the JSON data structure to the CIF RESTful API interface
 
 ```
-/etc/cif/rules/default/*.cfg            
-           +                            
-           |                            
-           |                            
-           v                            
-       cif-smrt +--> cif-router +--> ???
+/etc/cif/rules/default/*.cfg
+
+             +
+             |
+             |
+             |
+             v
+
+          cif-smrt  +--->  apache2
+
+                              +
+                              |
+                              |
+                              |
+                              v
+
+                          cif-router
 ```
 
 # How CIF post-processes data
