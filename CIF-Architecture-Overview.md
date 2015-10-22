@@ -67,35 +67,34 @@ cif-worker is responsible for the post-processing of data; CIF ships with four p
  * BGPWhitelist - create whitelisted CIDR ranges from IP addresses resolved from FQDNs tagged at "whitelist" 
 
 ```
-ascii flow chart here
+https://example.com/evil.htm    +--->     cif-worker
+
+                                               +
+                                               |
+                                               |
+                                               v
+
+               cif-router  <----------+   example.com
 ```
 
 ## How CIF stores data
 
 CIF uses ElasticSearch for it's data warehouse. ElasticSearch is a json document store where every field is indexed and searchable. 
 
-```
-ascii flow chart here
-```
-
 ## How the CIF API allows data to be queried and submitted
 
-CIF uses Mojo::Base and Apache as the core for it's RESTful API. The CIF API sits on top of the ElasticSearch API enforcing things like:
+CIF uses Mojo::Base and Apache as the core for it's RESTful API (PSGI). The CIF API sits on top of the ElasticSearch API enforcing things like:
 
 * User Permissions
 * Data Limits
 
 ```
-network +--> apache +--> cif-sdk +--> apache?? +--> cif-router??
+network +--> client +--> apache2 <--> cif-starman <--> cif-router
 ```
 
 ## How CIF permissions data
 
 CIF stamps each record with a group id. CIF tokens (API keys) are associated with Groups and have read, write attributes. The CIF API ensures that users (API keys) are limited to only returning data it has been given read access to and limiting users from writing to the CIF data store. 
-
-```
-ascii flow chart here
-```
 
 ## How CIF produces feeds of data
 
@@ -106,9 +105,5 @@ The CIF SDK (client) is responsible for generating CIF feeds. The primary attrib
 * Whitelisting data-sets applied
 
 The CIF client makes a query to they CIF server to retrieve a overly broad data set and then reduces said data set by the attributes above before returning the data to the user. 
-
-```
-ascii flow chart here
-```
 
 Note: In an all-in-one CIF server where the CIF client is on the CIF server, all the processing is completed on a single host. In a distributed environment, the CIF client is able to reduce load on the CIF server by processing data on a separate client host. 
