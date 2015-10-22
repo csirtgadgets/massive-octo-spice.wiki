@@ -1,3 +1,15 @@
+# Introduction
+
+This page presents an overview of the CIF architecture and explains how data moves through the system. 
+
+Topics covered by this document:
+ * [How CIF fetches, parses and normalizes data](CIF-Architecture-Overview#how-cif-fetches-parses-and-normalizes-data)
+ * [How CIF post-processes data](CIF-Architecture-Overview#how-cif-post-processes-data)
+ * [How CIF stores data](CIF-Architecture-Overview#how-cif-stores-data)
+ * [How the CIF API allows data to be queried and submitted](CIF-Architecture-Overview#how-the-cif-api-allows-data-to-be-queried-and-submitted)
+ * [How CIF permissions data](CIF-Architecture-Overview#how-cif-permissions-data)
+ * [How CIF produces feeds of data](CIF-Architecture-Overview#how-cif-produces-feeds-of-data)
+
 # Overview
 ```
                                                  cif-worker
@@ -16,18 +28,6 @@ cif-smrt +---> apache2 +---> cif-starman  +--->   cif-router
 
                client                            elasticsearch
 ```
-
-# Introduction
-
-This page presents an overview of the CIF architecture and explains how data moves through the system. 
-
-Topics covered by this document:
- * [How CIF fetches, parses and normalizes data](CIF-Architecture-Overview#how-cif-fetches-parses-and-normalizes-data)
- * [How CIF post-processes data](CIF-Architecture-Overview#how-cif-post-processes-data)
- * [How CIF stores data](CIF-Architecture-Overview#how-cif-stores-data)
- * [How the CIF API allows data to be queried and submitted](CIF-Architecture-Overview#how-the-cif-api-allows-data-to-be-queried-and-submitted)
- * [How CIF permissions data](CIF-Architecture-Overview#how-cif-permissions-data)
- * [How CIF produces feeds of data](CIF-Architecture-Overview#how-cif-produces-feeds-of-data)
 
 ## How CIF fetches, parses and normalizes data
 cif-smrt is a service that runs every hour with a random start time within a thirty minute window. cif-smrt uses configuration files found in ```/etc/cif/rules/default``` as the instructions to specify on what to download, how to parse and how to normalize.
