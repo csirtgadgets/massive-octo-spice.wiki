@@ -12,13 +12,15 @@ This page presents an overview of the CIF architecture and explains how data mov
                                                   cif-worker
                                                      ^  +
                                                      |  |
+                                                    ZMQ-PUB 
                                                      |  |
                                                      +  v
 cif-smrt +---> apache2  <---> cif-starman  <--->  cif-router
-                ^  +                                 +   ^
-                |  |                                 |   |
-                |  |                                 |   |
-                +  v                                 v   +
+                ^  +                                 +  ^
+                |  |                                 |  |
+                HTTP                                 HTTP
+                |  |                                 |  |
+                +  v                                 v  +
                client                            elasticsearch
 ```
 
