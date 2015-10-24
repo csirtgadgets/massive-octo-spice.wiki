@@ -6,7 +6,8 @@ This installation generally takes 5-10min on hardware with more than 8 cores. Ge
 1. Un-tar the release and smash the EasyButton(tm)
 
  ```bash
- $ tar -zxvf massive-octo-spice-2.00.00-rc.4.tar --strip-components 1
+ $ wget https://github.com/csirtgadgets/massive-octo-spice/archive/2.00.00-rc.4.tar.gz -O massive-octo-spice-2.00.00-rc.4.tar.gz
+ $ tar -zxvf massive-octo-spice-2.00.00-rc.4.tar.gz
  $ cd massive-octo-spice--2.00.00-rc.4
  $ sudo bash ./hacking/platforms/easybutton.sh
  $ sudo chown `whoami`:`whoami` ~/.cif.yml
