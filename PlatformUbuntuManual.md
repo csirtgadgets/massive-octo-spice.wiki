@@ -6,6 +6,7 @@ This installation generally takes 5-10min on hardware with more than 8 cores. Ge
 
  ```bash
 $ sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get install -y htop build-essential automake autoconf git
+ ```
 1. Download the [latest CIF release](https://github.com/csirtgadgets/massive-octo-spice/releases)
 1. Un-tar the release and smash the EasyButton(tm)
 
