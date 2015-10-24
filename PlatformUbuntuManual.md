@@ -1,7 +1,11 @@
 # Overview
 This installation generally takes 5-10min on hardware with more than 8 cores. Generally you'd want something with at-least 16GB ram and 8cores.
 
-## Setting up the Environment  
+## Setting up the Environment
+1. Setup the Dependencies
+
+ ```bash
+$ sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get install -y htop build-essential automake autoconf git
 1. Download the [latest CIF release](https://github.com/csirtgadgets/massive-octo-spice/releases)
 1. Un-tar the release and smash the EasyButton(tm)
 
@@ -9,6 +13,7 @@ This installation generally takes 5-10min on hardware with more than 8 cores. Ge
  $ wget https://github.com/csirtgadgets/massive-octo-spice/archive/2.00.00-rc.4.tar.gz -O massive-octo-spice-2.00.00-rc.4.tar.gz
  $ tar -zxvf massive-octo-spice-2.00.00-rc.4.tar.gz
  $ cd massive-octo-spice--2.00.00-rc.4
+ $ VERSION=2.00.00-rc.4 bash autogen.sh
  $ sudo bash ./hacking/platforms/easybutton.sh
  $ sudo chown `whoami`:`whoami` ~/.cif.yml
  ```
