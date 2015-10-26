@@ -85,7 +85,7 @@ Ping Options:
 
 `~/.cif.yml`
 
-## Examples
+## Advanced Examples
 ```
 $ cif -q 130.201.0.2
 $ cif -q 130.201.0.0/16
