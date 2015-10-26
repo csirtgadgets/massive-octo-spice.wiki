@@ -1,10 +1,14 @@
 ## Name
 
-cif 
+cif
 
 ## Synopsis
 
-cif [options]
+```bash
+$ cif [--config] [--remote] [--token] [-q] [--limit] [--feed] [--format] example.org
+$ cif --otype ipv4 --format csv --feed
+$ cif --otype ipv4 --format bro --feed
+```
 
 ## Description
 
