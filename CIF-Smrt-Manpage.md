@@ -59,8 +59,9 @@ cif-smrt is an application that uses the feed configuration files to download, p
 
 ## Files
 
-/etc/cif/cif-smrt.yml
-/etc/cif/rules/default
+`/etc/cif/cif-smrt.yml`
+
+`/etc/cif/rules/default`
 
 ## Examples
 ```
