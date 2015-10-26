@@ -4,7 +4,13 @@ cif-tokens
 
 ## Synopsis
 
-cif-tokens [options]
+`cif-tokens [options]`
+
+```bash
+$ cif-tokens --new --username me@example.com --expires 2016-07-01 --admin
+$ cif-tokens --new --username root --groups everyone,groupA,groupB
+$ cif-tokens --username me@example.com --write-enable
+```
 
 ## Description
 
@@ -45,11 +51,4 @@ Storage:
 
     --storage       default: elasticsearch
     --storage-host  default: localhost:9200
-```
-
-## Examples
-```bash
-$ cif-tokens --new --username me@example.com --expires 2016-07-01 --admin
-$ cif-tokens --new --username root --groups everyone,groupA,groupB
-$ cif-tokens --username me@example.com --write-enable
 ```
