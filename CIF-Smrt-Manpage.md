@@ -59,13 +59,14 @@ cif-smrt is an application that uses the feed configuration files to download, p
 
 ## Files
 
-`/etc/cif/cif-smrt.yml`
-
-`/etc/cif/rules/default`
+```bash
+/etc/cif/cif-smrt.yml
+/etc/cif/rules/default
+```
 
 ## Examples
 ```
-    /opt/cif/bin/cif-smrt -C /etc/cif/cif-smrt.yml
-    /opt/cif/bin/cif-smrt -C /etc/cif/cif-smrt.yml -p /var/run/smrt.pid -D start
-    /opt/cif/bin/cif-smrt -r /etc/cif/rules/default -D start
+$ cif-smrt -C /etc/cif/cif-smrt.yml
+$ cif-smrt -C /etc/cif/cif-smrt.yml -p /var/run/smrt.pid -D start
+$ cif-smrt -r /etc/cif/rules/default -D start
 ```
