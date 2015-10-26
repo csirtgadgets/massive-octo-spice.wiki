@@ -48,8 +48,8 @@ Storage:
 ```
 
 ## Examples
-```
-    /opt/cif/bin/cif-tokens --new --username me@example.com --expires 2016-07-01 --admin
-    /opt/cif/bin/cif-tokens --new --username root --groups everyone,groupA,groupB
-    /opt/cif/bin/cif-tokens --username me@example.com --write-enable
+```bash
+$ cif-tokens --new --username me@example.com --expires 2016-07-01 --admin
+$ cif-tokens --new --username root --groups everyone,groupA,groupB
+$ cif-tokens --username me@example.com --write-enable
 ```
