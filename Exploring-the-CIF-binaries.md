@@ -1,3 +1,4 @@
 Manpages for the primary CIF binaries:
 
- * [CIF Man page](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Manpage)
+ * [CIF Manpage](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Manpage)
+ * [CIF-Router Manpage](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Router-Manpage)
