@@ -4,7 +4,12 @@ cif-router
 
 ## Synopsis
 
-cif-router [options] [status|start|stop|restart|reload]
+`cif-router [options] [status|start|stop|restart|reload]`
+
+```bash
+$ cif-router -C /etc/cif/cif-router.conf
+$ cif-router -D start -C /etc/cif/cif-router.conf -p /var/run/cif-router.pid
+```
 
 ## Description
 
@@ -48,10 +53,3 @@ cif-router provides the broker mechanism between the client/web framework (`cif`
 ## Files
 
 `/etc/cif/cif-router.conf`
-
-## Examples
-
- ```bash
-$ cif-router -C /etc/cif/cif-router.conf
-$ cif-router -D start -C /etc/cif/cif-router.conf -p /var/run/cif-router.pid
- ```
