@@ -8,7 +8,7 @@ cif-router [options] [status|start|stop|restart|reload]
 
 ## Description
 
-cif-router [@wes to do]
+cif-router provides the broker mechanism between the client/web framework (`cif`, `apache2`, `cif-starman`) and the elastic search backend. It also is responsible for seed raw messages into the `cif-worker` pipeline and returning results to the client.
 
 ## Options
 
@@ -50,7 +50,8 @@ cif-router [@wes to do]
 /etc/cif/cif-router.conf
 
 ## Examples
-```
-    /opt/cif/bin/cif-router -C /etc/cif/cif-router.conf
-    /opt/cif/bin/cif-router -D start -C /etc/cif/cif-router.conf -p /var/run/cif-router.pid
-```
+
+ ```bash
+/opt/cif/bin/cif-router -C /etc/cif/cif-router.conf
+/opt/cif/bin/cif-router -D start -C /etc/cif/cif-router.conf -p /var/run/cif-router.pid
+ ```
