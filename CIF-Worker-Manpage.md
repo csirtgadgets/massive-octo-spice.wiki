@@ -8,7 +8,10 @@ cif-worker [options]
 
 ## Description
 
-[@wes to do]
+`cif-worker` is the "analytics" pipeline subscribed from `cif-router`. It's responsible for processing messages and generating new intelligence from those messages.
+
+* Resolves FQDN's from URLs
+* Resolves IP addresses from FQDNs
 
 ## Options
 
