@@ -52,6 +52,6 @@ cif-router provides the broker mechanism between the client/web framework (`cif`
 ## Examples
 
  ```bash
-/opt/cif/bin/cif-router -C /etc/cif/cif-router.conf
-/opt/cif/bin/cif-router -D start -C /etc/cif/cif-router.conf -p /var/run/cif-router.pid
+$ cif-router -C /etc/cif/cif-router.conf
+$ cif-router -D start -C /etc/cif/cif-router.conf -p /var/run/cif-router.pid
  ```
