@@ -4,3 +4,4 @@
 * [Client SDKs](SDK)
 * [Integration Guides](IntegrationGuides)
 * [Development](API)
+* [Man Pages](Exploring-the-CIF-binaries)
