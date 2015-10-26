@@ -44,7 +44,7 @@ cif-worker [options]
 
 ## Files
 
-/etc/cif/cif-worker.yml
+`/etc/cif/cif-worker.yml`
 
 ## Examples
 ```
