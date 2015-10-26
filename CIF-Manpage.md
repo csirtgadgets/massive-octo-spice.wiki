@@ -82,7 +82,7 @@ Ping Options:
 ~/.cif
 
 ## Examples
-
+```
     /usr/local/bin/cif -q 130.201.0.2
     /usr/local/bin/cif -q 130.201.0.0/16
     /usr/local/bin/cif -q 2001:4860:4860::8888
@@ -100,3 +100,4 @@ Ping Options:
     /usr/local/bin/cif --feed --otype ipv4 -c 85 -f csv
     /usr/local/bin/cif --feed --otype fqdn -c 95 --tags botnet -f csv
     /usr/local/bin/cif --feed --otype url -c 75 --today -f csv
+```
