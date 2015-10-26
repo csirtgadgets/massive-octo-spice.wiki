@@ -83,7 +83,7 @@ Ping Options:
 
 ## Files
 
-~/.cif
+`~/.cif.yml`
 
 ## Examples
 ```
