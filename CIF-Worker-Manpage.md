@@ -48,6 +48,6 @@ cif-worker [options]
 
 ## Examples
 ```
-    /opt/cif/bin/cif-worker -C /etc/cif/cif-worker.yml
-    /opt/cif/bin/cif-worker -D start -C /etc/cif/cif-worker.yml -p /var/run/cif-worker.pid
+$ cif-worker -C /etc/cif/cif-worker.yml
+$ cif-worker -D start -C /etc/cif/cif-worker.yml -p /var/run/cif-worker.pid
 ```
