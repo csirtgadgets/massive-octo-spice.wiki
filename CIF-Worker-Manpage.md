@@ -4,7 +4,12 @@ cif-worker
 
 ## Synopsis
 
-cif-worker [options]
+`cif-worker [options]`
+
+```bash
+$ cif-worker -C /etc/cif/cif-worker.yml
+$ cif-worker -D start -C /etc/cif/cif-worker.yml -p /var/run/cif-worker.pid
+```
 
 ## Description
 
@@ -45,9 +50,3 @@ cif-worker [options]
 ## Files
 
 `/etc/cif/cif-worker.yml`
-
-## Examples
-```
-$ cif-worker -C /etc/cif/cif-worker.yml
-$ cif-worker -D start -C /etc/cif/cif-worker.yml -p /var/run/cif-worker.pid
-```
