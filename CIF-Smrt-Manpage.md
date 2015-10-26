@@ -4,7 +4,13 @@ cif-smrt
 
 ## Synopsis
 
-cif-smrt [options]
+`cif-smrt [options]`
+
+```bash
+$ cif-smrt -C /etc/cif/cif-smrt.yml
+$ cif-smrt -C /etc/cif/cif-smrt.yml -p /var/run/smrt.pid -D start
+$ cif-smrt -r /etc/cif/rules/default -D start
+```
 
 ## Description
 
@@ -62,11 +68,4 @@ cif-smrt is an application that uses the feed configuration files to download, p
 ```bash
 /etc/cif/cif-smrt.yml
 /etc/cif/rules/default
-```
-
-## Examples
-```
-$ cif-smrt -C /etc/cif/cif-smrt.yml
-$ cif-smrt -C /etc/cif/cif-smrt.yml -p /var/run/smrt.pid -D start
-$ cif-smrt -r /etc/cif/rules/default -D start
 ```
