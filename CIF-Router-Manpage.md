@@ -12,7 +12,7 @@ cif-router provides the broker mechanism between the client/web framework (`cif`
 
 ## Options
 
-```
+ ```
  Options:
     -F,  --frontend=STRING   specify the frontend binding, default: tcp://*:4961
     -B,  --backend=STRING    specify the backend binding, default: tcp://*:4962
@@ -43,11 +43,11 @@ cif-router provides the broker mechanism between the client/web framework (`cif`
     -s, --storage           default: elasticsearch
     --storage-host          default: localhost:9200
 
-```
+ ```
 
 ## Files
 
-/etc/cif/cif-router.conf
+`/etc/cif/cif-router.conf`
 
 ## Examples
 
