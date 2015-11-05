@@ -95,6 +95,7 @@ reporttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Greater than or equal to
 reporttimeend|string|Format: YYYY-MM-DDTHH:MM:SSZ - Less than or equal to
 firsttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Greater than or equal to
 lasttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Less than or equal to
+limit|int|limit the results returned
 
 Examples include:
 
