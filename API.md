@@ -96,6 +96,7 @@ reporttimeend|string|Format: YYYY-MM-DDTHH:MM:SSZ - Less than or equal to
 firsttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Greater than or equal to
 lasttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Less than or equal to
 limit|int|limit the results returned
+adata|string|Additional data, could be a text string or json blob
 
 Examples include:
 
