@@ -39,6 +39,7 @@
 
 1. [Exploring the API](https://github.com/csirtgadgets/massive-octo-spice/wiki/API)
 1. [CIF SDK](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-SDK)
+1. [Bulk Submissions](https://github.com/csirtgadgets/massive-octo-spice/wiki/Bulk-Submissions)
 
 ## Chapter 7 - CIF integration
 
