@@ -54,8 +54,12 @@ Query or filter by observable type
   $ cif --otype fqdn   # fully qualified domain address
   $ cif --otype url    # url address
   $ cif --otype email  # email address
+
   $ cif --otype md5    # md5 hash
   $ cif --otype sha1   # sha1 hash
+  $ cif --otype sha256 # sha256 hash
+  $ cif --otype sha512 # sha512 hash
+  $ cif --otype uuid   # uuid hash
   ```
 
 #### Tags
