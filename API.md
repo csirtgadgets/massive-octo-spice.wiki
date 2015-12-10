@@ -89,14 +89,14 @@ group|string|The group(s) to filter on (CSV accepted as OR)
 tags|string|The tag(s) to filter on (CSV accepted as OR)
 provider|string|The provider(s) to filter on (CSV accepted as AND)
 application|string|The application(s) to filter on (CSV accepted as AND)
-description|string|
-rdata|string|
+description|string|Text description of the observable
+rdata|string|Related data: used mainly by cif-worker when re-injecting intelligence
 reporttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Greater than or equal to
 reporttimeend|string|Format: YYYY-MM-DDTHH:MM:SSZ - Less than or equal to
 firsttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Greater than or equal to
 lasttime|string|Format: YYYY-MM-DDTHH:MM:SSZ - Less than or equal to
 limit|int|limit the results returned
-adata|string|Additional data, could be a text string or json blob
+adata|string|Additional data: could be a text string or json blob
 
 Examples include:
 
