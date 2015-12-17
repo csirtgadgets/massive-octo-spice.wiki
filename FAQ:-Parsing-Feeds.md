@@ -1,0 +1,57 @@
+### Why are some records in a feed not picked up by cif-smrt?
+
+cif-smrt is configured by default to only ingest records with a timestamp that matches the same day of the feed being parsed. Example:
+
+Feed:
+```
+1.1.1.1, 2015-12-15
+2.2.2.2, 2015-12-16
+```
+Config:
+```
+parser: csv
+defaults:
+  provider: example.com
+  tlp: green
+  altid_tlp: white
+  confidence: 85
+  alt_tlp: green
+  tags:
+    - botnet
+
+feeds:
+  scanners:
+    remote: <url>
+    values:
+      - observable
+      - lasttime
+```
+
+If you were to parse that feed on 2015-12-16, the records with a timestamp (lasttime) of 2015-12-15 would be skipped. A reason for this is, some people create feeds that never expire records. Once you parse that feed, you do not need to ingest records that have already been ingested in previous days. 
+
+What are some ways around this?
+
+1) You can not parse out the timestamp and cif-smrt will stamp with records with the current day.
+```
+...
+
+feeds:
+  scanners:
+    remote: <url>
+    values:
+      - observable
+      - null
+```
+
+2) You can [instruct](https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/bin/cif-smrt#L143) cif-smrt to via /etc/cif/cif-smrt.yml to ingest records with a timestamp X days ago. 
+
+Example:
+
+```
+$ sudo cat /etc/cif/cif-smrt.yml 
+---
+client:
+  remote: http://localhost:5000
+  token: <token>
+  notbefore: '7 days ago'
+```
