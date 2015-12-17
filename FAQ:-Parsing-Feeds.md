@@ -55,3 +55,41 @@ client:
   token: <token>
   notbefore: '7 days ago'
 ```
+
+### I have a feed with multiple observables in the same record, how do I correctly parse that record?
+
+You need to parse the feed multiple times parsing out the different observable each time. Example:
+
+Feed:
+```
+# IP, FQDN, Timestamp
+1.1.1.1, one.example.com, 2015-12-16
+```
+Config:
+```
+parser: csv
+defaults:
+  provider: example.com
+  tlp: green
+  altid_tlp: white
+  confidence: 85
+  alt_tlp: green
+  tags:
+    - botnet
+
+feeds:
+  botnet-ip:
+    remote: hxxp://example.com/botnet.csv
+    values:
+      - observable
+      - null
+      - lasttime
+
+feeds:
+  botnet-fqdn:
+    remote: hxxp://example.com/botnet.csv
+    values:
+      - null
+      - observable
+      - lasttime
+```
