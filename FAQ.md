@@ -2,8 +2,8 @@
 Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/issues?labels=faq)  
 
 * [Asking for help](#asking-for-help)  
-* [Upgrade from v1](#upgrade-from-v1)  
-* [Pre-Releases](#pre-releases)  
+* [Upgrade from v1](#upgrade-from-v1)
+* [Can I add custom otypes?](#custom-otypes)
 * [DNS Warnings](#dns-warnings)  
 * [Where's the CIF Client?](#cif-client)
 * [Purge the ElasticSearch database](#purge-database)
@@ -27,13 +27,13 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 ## Upgrade from v1
 You cannot upgrade a v1 instance to a v2 instance but you can [migrate your data from v1 to v2](https://github.com/csirtgadgets/massive-octo-spice/wiki/Migration)
 
-## Pre-Releases
+## Custom otypes
 
-**Alpha / Beta releases should be considered UNSTABLE and not to be used in production environments. It's very likely you'll get little / no support if something breaks. USE AT YOUR OWN RISK!**  
+See cif-users thread titled [CIF custom data types](https://groups.google.com/forum/#!topic/ci-framework/trpPVxcRqbM)
 
 ## DNS Warnings
 * this can be an EC2-like instance, but be ware of the network activity coming from the box, it could be flagged as malicious, check with your provider's policies
-* with post processing, these boxes make a lot of threaded DNS resoultion requests, make sure you understand your operating environment and work with your network team to address high volume dns queries
+* with post processing, these boxes make a lot of threaded DNS resolution requests, make sure you understand your operating environment and work with your network team to address high volume dns queries
 
 ### DNS References
 * http://www.spamhaus.org/zen
