@@ -218,4 +218,4 @@ $ tail /var/log/cif-smrt.log
 $ tail /var/log/cif-starman.log
 $ tail /var/log/cif-worker.log
   ```
-1. Once done troubleshooting, be sure to turn off CIF debugging, the logging is verbose and will use up a lot of disk space. 
+1. Once done troubleshooting, be sure to turn off CIF debugging and restart all the CIF services; the logging is verbose and will use up a lot of disk space. 
