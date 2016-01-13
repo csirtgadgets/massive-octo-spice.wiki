@@ -90,7 +90,7 @@ Content-Length: 283
 1. Read through the ElasticSearch logs
 
   ```bash
-  $ $ tail /var/log/elasticsearch/elasticsearch.log
+  $ tail /var/log/elasticsearch/elasticsearch.log
   ```
 1. restart cif to look for errors
 
