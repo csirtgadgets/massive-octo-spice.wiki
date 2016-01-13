@@ -62,7 +62,7 @@ $ tail /var/log/cif-worker.log
 ...
 [2016-01-13T03:00:50,337Z][12192][INFO]: starting...
   ```
-1. verify apache is working
+1. Verify apache is working
 
   ```bash
 $ curl -ik https://localhost/
@@ -82,7 +82,7 @@ Content-Type: text/html;charset=UTF-8
   $ sudo tail /var/log/apache2/error.log
   $ sudo tail /var/log/apache2/ssl_access.log
   ```
-1. verify elastic search is working
+1. Verify ElasticSearch is working
 
   ```bash
 $ curl -i 'http://localhost:9200/_cluster/health?pretty'
@@ -144,9 +144,78 @@ Mem:         16047      12496       3551          0        158       2947
 -/+ buffers/cache:       9389       6657
 Swap:        16383         62      16321
   ```
-1. Enable debug logging across all CIF services
 
- * Add '-d' to ```CIF_DEBUGGING``` in ```/etc/default/cif```
- * Restart all CIF services
-   * ```sudo /etc/init.d/cif-services restart```
- * Read through the Apache and CIF logs
+### Enable debug logging across all CIF services
+
+1. Add '-d' to ```CIF_DEBUGGING``` in ```/etc/default/cif```
+
+  ```bash
+$ cat /etc/default/cif
+# Directory where the binary distribution resides
+CIF_HOME=/opt/cif
+
+PATH=$CIF_HOME/bin:$PATH
+
+if [ -d /opt/cif/lib/perl5 ]; then
+    export PERL5LIB=/opt/cif/lib/perl5
+fi
+
+# Run as this user ID and group ID
+CIF_USER=cif
+CIF_GROUP=cif
+
+# data directory
+DATA_DIR=/var
+LOG_DIR=/var/log
+
+# configuration directory
+CONF_DIR=/etc/cif
+
+# add -d to turn on debugging
+CIF_DEBUGGING="-d"
+  ```
+1. Restart all CIF services
+
+  ```bash
+$ sudo service cif-services restart
+ * Stopping cif-router                                                            [ OK ] 
+ * Starting cif-router                                                            [ OK ] 
+ * Stopping cif-worker                                                            [ OK ] 
+ * Starting cif-worker                                                            [ OK ] 
+ * Stopping cif-starman                                                           [ OK ] 
+ * Starting cif-starman                                                           [ OK ] 
+ * Stopping cif-smrt                                                              [ OK ] 
+ * Starting cif-smrt                                                              [ OK ] 
+  ```
+1. Make a cif query with debug
+
+  ```bash
+$ cif -q example.com -d
+[2016-01-13T02:58:21,076Z][INFO][main:261]: starting up client...
+[2016-01-13T02:58:21,076Z][INFO][main:296]: running search...
+[2016-01-13T02:58:21,076Z][DEBUG][CIF::SDK::Client:165]: uri created: https://localhost/observables?observable=example.com
+[2016-01-13T02:58:21,076Z][DEBUG][CIF::SDK::Client:166]: making request...
+[2016-01-13T02:58:21,745Z][INFO][CIF::SDK::Client:170]: status: 200
+[2016-01-13T02:58:21,745Z][DEBUG][CIF::SDK::Client:173]: decoding content..
+[2016-01-13T02:58:21,745Z][INFO][main:356]: search returned, formatting..
+tlp  |group   |reporttime          |observable |cc|asn|confidence|tags  |description|rdata|provider      |altid_tlp|altid
+amber|everyone|2015-12-21T20:01:16Z|example.com|  |   |25        |search|           |     |root@localhost|         |     
+amber|everyone|2015-12-21T20:01:18Z|example.com|  |   |25        |search|           |     |root@localhost|         |     
+```
+1. Read through the apache logs
+
+  ```bash
+$ sudo tail /var/log/apache2/ssl_access.log
+::1 - - [13/Jan/2016:03:38:23 -1000] "GET /observables?observable=example.com HTTP/1.1" 200 5685 "-" "cif-sdk-perl/2.00_30"
+
+$ sudo tail /var/log/apache2/ssl_access.log
+  ```
+1. Read through the CIF logs
+
+  ```bash
+$ tail /var/log/cif-router.log 
+$ tail /var/log/cif-smrt.log
+$ tail /var/log/cif-starman.log
+$ tail /var/log/cif-worker.log
+  ```
+1. Once done troubleshooting, be sure to turn off CIF debugging, the logging is verbose and will use up a lot of disk space. 
