@@ -60,6 +60,12 @@ Content-Type: text/html;charset=UTF-8
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
 ...
   ```
+1. Read through the Apache logs
+
+  ```bash
+  $ sudo tail /var/log/apache2/error.log
+  $ sudo tail /var/log/apache2/ssl_access.log
+  ```
 1. verify elastic search is working
 
   ```bash
@@ -80,6 +86,11 @@ Content-Length: 283
   "initializing_shards" : 0,
   "unassigned_shards" : 155
 }
+  ```
+1. Read through the ElasticSearch logs
+
+  ```bash
+  $ $ tail /var/log/elasticsearch/elasticsearch.log
   ```
 1. restart cif to look for errors
 
