@@ -135,3 +135,4 @@ Swap:        16383         62      16321
  * Add '-d' to ```CIF_DEBUGGING``` in ```/etc/default/cif```
  * Restart all CIF services
    * ```sudo /etc/init.d/cif-services restart```
+ * Read through the Apache and CIF logs
