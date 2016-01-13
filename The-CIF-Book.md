@@ -59,7 +59,7 @@
 
 ## Chapter 9 - Administration
 
-1. [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting)
+1. [Troubleshooting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Troubleshooting-cif)
 1. [CIFv1 to CIFv2 Migration](Migration)
 1. [Backup and Restore](https://github.com/csirtgadgets/massive-octo-spice/wiki/Backup-and-Restore)
 1. Distributed Environment
