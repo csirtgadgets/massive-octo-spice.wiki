@@ -1,12 +1,26 @@
 ## Troubleshooting CIF
 
-Q: If CIF isn't working, what can I do to find the root cause of the problem?
+### Basic troubleshooting steps
 
-A: Do the following to help determine what part of the application stack is failing. 
+What can I do to if my CIF server isn't working as I expect?
 
 1. Reboot the CIF server
-1. Make a cif query with the debug command
+1. Run the cif ping command with debug
 
+  ```bash
+$ cif -p -d
+[2016-01-13T03:32:38,391Z][INFO][main:261]: starting up client...
+[2016-01-13T03:32:38,392Z][INFO][main:272]: pinging: https://localhost...
+[2016-01-13T03:32:38,392Z][DEBUG][CIF::SDK::Client:203]: generating ping...
+[2016-01-13T03:32:38,392Z][DEBUG][CIF::SDK::Client:165]: uri created: https://localhost/ping?
+[2016-01-13T03:32:38,392Z][DEBUG][CIF::SDK::Client:166]: making request...
+[2016-01-13T03:32:38,877Z][INFO][CIF::SDK::Client:170]: status: 200
+[2016-01-13T03:32:38,877Z][DEBUG][CIF::SDK::Client:173]: decoding content..
+roundtrip: 0.485375 ms
+...
+[2016-01-13T03:32:44,223Z][INFO][main:393]: done...
+  ```
+1. Make a cif query with debug
   ```bash
 $ cif -q example.com -d
 [2016-01-13T02:58:21,076Z][INFO][main:261]: starting up client...
