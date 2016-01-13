@@ -24,7 +24,7 @@ amber|everyone|2015-12-21T20:01:18Z|example.com|  |   |25        |search|       
 1. Read through all the CIF logs:
 
   ```bash
-tail /var/log/cif-router.log 
+$ tail /var/log/cif-router.log 
 [2016-01-13T03:00:48,136Z][12139][INFO]: staring up..
 [2016-01-13T03:00:48,258Z][12141][INFO]: started, waiting for messages..
 
