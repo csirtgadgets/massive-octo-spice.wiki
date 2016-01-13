@@ -1,6 +1,8 @@
-#### If CIF isn't working, what can I do to find the root cause of the problem?
+## Troubleshooting CIF
 
-Do the following to help determine what part of the application stack is failing. 
+Q: If CIF isn't working, what can I do to find the root cause of the problem?
+
+A: Do the following to help determine what part of the application stack is failing. 
 
 1. Reboot the CIF server
 1. Make a cif query with the debug command
@@ -128,3 +130,8 @@ Mem:         16047      12496       3551          0        158       2947
 -/+ buffers/cache:       9389       6657
 Swap:        16383         62      16321
   ```
+1. Enable debug logging across all CIF services
+
+ * Add '-d' to ```CIF_DEBUGGING``` in ```/etc/default/cif```
+ * Restart all CIF services
+   * ```sudo /etc/init.d/cif-services restart```
