@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Where do I start?](where-do-i-start)
+* [Where do I start with Feeds?](where-do-i-start-feeds)
 * [FAQ](FAQ)
 * [Client SDKs](SDK)
 * [The CIF Book](The-CIF-Book)
