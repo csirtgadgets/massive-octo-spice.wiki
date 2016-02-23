@@ -81,7 +81,6 @@ $ cif --otype ipv4 --feed --confidence 85 --format bro --limit 5
 221.206.72.203	Intel::ADDR	spam	95	spamhaus.org
 ```
 ## [Snort](Snort)
-## NEEDS TO BE UPDATED FOR V2
 Snort is an open source network intrusion prevention system, capable of performing real-time traffic analysis and packet logging on IP networks. It can perform protocol analysis, content searching/matching, and can be used to detect a variety of attacks and probes, such as buffer overflows, stealth port scans, CGI attacks, SMB probes, OS fingerprinting attempts, and much more.
 
 see more at [snort.org](http://snort.org)
@@ -89,7 +88,6 @@ see more at [snort.org](http://snort.org)
 ```bash
 $ cif --otype ipv4 --feed --confidence 85 --format snort --limit 5
 ```
-
 ## [Bind](Bind)
 BIND is open source software that implements the Domain Name System (DNS) protocols for the Internet. It is a reference implementation of those protocols, but it is also production-grade software, suitable for use in high-volume and high-reliability applications.  The name BIND stands for “Berkeley Internet Name Domain”, because the software originated in the early 1980s at the University of California at Berkeley.
 
