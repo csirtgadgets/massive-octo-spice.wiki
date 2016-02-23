@@ -27,6 +27,19 @@ see more at [isc.org](http://www.isc.org/downloads/bind)
 
 
 ## [JusinAzoff - Ninfo](ninfo)
+QUERY ALL-THE-THINGS!!!!
+nInfo is a library, CLI tool, and web interface (and lots of plugins) for gathering information on any of the following:
+
+* IP Address (v4 or v6)
+* CIDR Block (v4 or v6)
+* MAC Address
+* Hostname
+* Username
+* Hashes (as in md5/sha1 etc)
+
+It consists of multiple plugin classes that implement a get_info function. The classes contain metadata for the type of arguments they accept, and if they are relevant for internal and or external hosts.
+
+see more at [github.com/JustinAzoff/ninfo](https://github.com/JustinAzoff/ninfo)
 ## [Kibana](KibanaGuide)
 Kibana is an open source (Apache Licensed), browser based analytics and search interface to Logstash and other timestamped data sets stored in ElasticSearch. With those in place Kibana is a snap to setup and start using (seriously). Kibana strives to be easy to get started with, while also being flexible and powerful
 
