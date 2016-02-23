@@ -140,4 +140,4 @@ $ cif --otype ipv4 --feed --confidence 85 --format csv --fields observable --lim
 68.180.32.194
 221.206.72.203
 ```
-see more at [Paloalto Networks(https://www.paloaltonetworks.com/products/secure-the-network/next-generation-firewall)
+see more at [Paloalto Networks](https://www.paloaltonetworks.com/products/secure-the-network/next-generation-firewall)
