@@ -1,6 +1,3 @@
-# Overview
-This document assumes you have the [perl SDK](https://github.com/csirtgadgets/p5-cif-sdk) or [python SDK](https://github.com/csirtgadgets/py-cifsdk) successfully installed and a valid ~/.cif.yml config.
-
 # Configure Bind
 
 1.  Edit named.conf  
