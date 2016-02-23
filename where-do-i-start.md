@@ -7,16 +7,41 @@ $ pip install https://github.com/csirtgadgets/py-cifsdk/archive/2.0.0a1.tar.gz
 
 While CSIRT Gadgets **DOES NOT ENDORSE ANY of these projects or services**, we do our best to help bootstrap community integration. Please feel free to contribute integrations to the wiki!
 
+# Basic Output Formats
+## Table
+```bash
+$ cif --otype ipv4 --limit 2 --format table
+```
+## CSV
+```bash
+$ cif --otype ipv4 --limit 2 --format csv
+$ cif --otype ipv4 --limit 2 --format csv --fields tlp,group,reporttime,observable
+```
+## JSON
+```bash
+$ cif --otype ipv4 --limit 2 --format csv
+```
+## STIX
+```bash
+$ cif --otype ipv4 --limit 2 --format stix
+```
 # Open Source Integrations
 ## [Bro](Bro)
 While focusing on network security monitoring, Bro provides a comprehensive platform for more general network traffic analysis as well. Well grounded in more than 15 years of research, Bro has successfully bridged the traditional gap between academia and operations since its inception. Today, it is relied upon operationally in particular by many scientific environments for securing their cyberinfrastructure. Bro's user community includes major universities, research labs, supercomputing centers, and open-science communities.
 
 see more at [bro.org](http://bro.org)
 
+```bash
+$ cif --otype ipv4 --limit 2 --format bro
+```
 ## [Snort](Snort)
 Snort is an open source network intrusion prevention system, capable of performing real-time traffic analysis and packet logging on IP networks. It can perform protocol analysis, content searching/matching, and can be used to detect a variety of attacks and probes, such as buffer overflows, stealth port scans, CGI attacks, SMB probes, OS fingerprinting attempts, and much more.
 
 see more at [snort.org](http://snort.org)
+
+```bash
+$ cif --otype ipv4 --limit 2 --format snort
+```
 
 ## [Bind](Bind)
 BIND is open source software that implements the Domain Name System (DNS) protocols for the Internet. It is a reference implementation of those protocols, but it is also production-grade software, suitable for use in high-volume and high-reliability applications.  The name BIND stands for “Berkeley Internet Name Domain”, because the software originated in the early 1980s at the University of California at Berkeley.
@@ -25,6 +50,9 @@ BIND is by far the most widely used DNS software on the Internet, providing a ro
 
 see more at [isc.org](http://www.isc.org/downloads/bind)
 
+```bash
+$ cif --otype ipv4 --limit 2 --format bind
+```
 
 ## [JusinAzoff - Ninfo](ninfo)
 QUERY ALL-THE-THINGS!!!!
@@ -40,6 +68,9 @@ nInfo is a library, CLI tool, and web interface (and lots of plugins) for gather
 It consists of multiple plugin classes that implement a get_info function. The classes contain metadata for the type of arguments they accept, and if they are relevant for internal and or external hosts.
 
 see more at [github.com/JustinAzoff/ninfo](https://github.com/JustinAzoff/ninfo)
+
+for the CIF plugin, see: https://github.com/JustinAzoff/ninfo-plugin-cif
+
 ## [Kibana](KibanaGuide)
 Kibana is an open source (Apache Licensed), browser based analytics and search interface to Logstash and other timestamped data sets stored in ElasticSearch. With those in place Kibana is a snap to setup and start using (seriously). Kibana strives to be easy to get started with, while also being flexible and powerful
 
