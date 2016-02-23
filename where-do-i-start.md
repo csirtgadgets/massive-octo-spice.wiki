@@ -10,20 +10,20 @@ While CSIRT Gadgets **DOES NOT ENDORSE ANY of these projects or services**, we d
 # Basic Output Formats
 ## Table
 ```bash
-$ cif --otype ipv4 --limit 2 --format table
+$ cif --otype ipv4 --limit 5 --format table
 ```
 ## CSV
 ```bash
-$ cif --otype ipv4 --limit 2 --format csv
-$ cif --otype ipv4 --limit 2 --format csv --fields tlp,group,reporttime,observable
+$ cif --otype ipv4 --limit 5 --format csv
+$ cif --otype ipv4 --limit 5 --format csv --fields tlp,group,reporttime,observable
 ```
 ## JSON
 ```bash
-$ cif --otype ipv4 --limit 2 --format csv
+$ cif --otype ipv4 --limit 5 --format csv
 ```
 ## STIX
 ```bash
-$ cif --otype ipv4 --limit 2 --format stix
+$ cif --otype ipv4 --limit 5 --format stix
 ```
 # Open Source Integrations
 ## [Bro](Bro)
@@ -32,7 +32,7 @@ While focusing on network security monitoring, Bro provides a comprehensive plat
 see more at [bro.org](http://bro.org)
 
 ```bash
-$ cif --otype ipv4 --limit 2 --format bro
+$ cif --otype ipv4 --feed --confidence 85 --format bro
 ```
 ## [Snort](Snort)
 Snort is an open source network intrusion prevention system, capable of performing real-time traffic analysis and packet logging on IP networks. It can perform protocol analysis, content searching/matching, and can be used to detect a variety of attacks and probes, such as buffer overflows, stealth port scans, CGI attacks, SMB probes, OS fingerprinting attempts, and much more.
@@ -40,7 +40,7 @@ Snort is an open source network intrusion prevention system, capable of performi
 see more at [snort.org](http://snort.org)
 
 ```bash
-$ cif --otype ipv4 --limit 2 --format snort
+$ cif --otype ipv4 --feed --confidence 85 --format snort
 ```
 
 ## [Bind](Bind)
@@ -51,7 +51,7 @@ BIND is by far the most widely used DNS software on the Internet, providing a ro
 see more at [isc.org](http://www.isc.org/downloads/bind)
 
 ```bash
-$ cif --otype ipv4 --limit 2 --format bind
+$ cif --otype ipv4 --feed --confidence 85 --format bind
 ```
 
 ## [JusinAzoff - Ninfo](ninfo)
@@ -76,4 +76,7 @@ Kibana is an open source (Apache Licensed), browser based analytics and search i
 
 # Commercial Integrations
 ## [PaloAlto](paloalto)
+```bash
+$ cif --otype ipv4 --feed --confidence 85 --format csv --fields observable
+```
 see more at [Paloalto Networks(https://www.paloaltonetworks.com/products/secure-the-network/next-generation-firewall)
