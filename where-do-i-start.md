@@ -81,6 +81,7 @@ $ cif --otype ipv4 --feed --confidence 85 --format bro --limit 5
 221.206.72.203	Intel::ADDR	spam	95	spamhaus.org
 ```
 ## [Snort](Snort)
+## NEEDS TO BE UPDATED FOR V2
 Snort is an open source network intrusion prevention system, capable of performing real-time traffic analysis and packet logging on IP networks. It can perform protocol analysis, content searching/matching, and can be used to detect a variety of attacks and probes, such as buffer overflows, stealth port scans, CGI attacks, SMB probes, OS fingerprinting attempts, and much more.
 
 see more at [snort.org](http://snort.org)
@@ -106,6 +107,7 @@ zone "ns1.bwreg.com" {type master; file "/etc/namedb";};
 ```
 
 ## [JusinAzoff - Ninfo](ninfo)
+## NEEDS TO BE UPDATED FOR V2
 QUERY ALL-THE-THINGS!!!!
 nInfo is a library, CLI tool, and web interface (and lots of plugins) for gathering information on any of the following:
 
