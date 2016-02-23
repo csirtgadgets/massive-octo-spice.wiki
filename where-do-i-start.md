@@ -7,6 +7,10 @@ $ pip install https://github.com/csirtgadgets/py-cifsdk/archive/2.0.0a2.tar.gz
 
 While CSIRT Gadgets **DOES NOT ENDORSE ANY of these projects or services**, we do our best to help bootstrap community integration. Please feel free to contribute integrations to the wiki!
 
+# Chrome Plugin
+## TODO
+https://github.com/csirtgadgets/cif-chrome
+
 # Basic Output Formats
 ## Table
 ```bash
