@@ -66,7 +66,7 @@ $ cif --otype ipv4 --limit 5 --format stix
 ...
 ```
 # Open Source Integrations
-## [Bro](Bro)
+## Bro
 While focusing on network security monitoring, Bro provides a comprehensive platform for more general network traffic analysis as well. Well grounded in more than 15 years of research, Bro has successfully bridged the traditional gap between academia and operations since its inception. Today, it is relied upon operationally in particular by many scientific environments for securing their cyberinfrastructure. Bro's user community includes major universities, research labs, supercomputing centers, and open-science communities.
 
 see more at [bro.org](http://bro.org)
@@ -80,7 +80,7 @@ $ cif --otype ipv4 --feed --confidence 85 --format bro --limit 5
 68.180.32.194	Intel::ADDR	exploit	95	spamhaus.org
 221.206.72.203	Intel::ADDR	spam	95	spamhaus.org
 ```
-## [Snort](Snort)
+## Snort
 Snort is an open source network intrusion prevention system, capable of performing real-time traffic analysis and packet logging on IP networks. It can perform protocol analysis, content searching/matching, and can be used to detect a variety of attacks and probes, such as buffer overflows, stealth port scans, CGI attacks, SMB probes, OS fingerprinting attempts, and much more.
 
 see more at [snort.org](http://snort.org)
@@ -107,7 +107,7 @@ zone "ns1.bwreg.com" {type master; file "/etc/namedb";};
 
 ```
 
-## [JusinAzoff - Ninfo](ninfo)
+## JusinAzoff - Ninfo
 ## NEEDS TO BE UPDATED FOR V2
 QUERY ALL-THE-THINGS!!!!
 nInfo is a library, CLI tool, and web interface (and lots of plugins) for gathering information on any of the following:
@@ -129,7 +129,7 @@ for the CIF plugin, see: https://github.com/JustinAzoff/ninfo-plugin-cif
 Kibana is an open source (Apache Licensed), browser based analytics and search interface to Logstash and other timestamped data sets stored in ElasticSearch. With those in place Kibana is a snap to setup and start using (seriously). Kibana strives to be easy to get started with, while also being flexible and powerful
 
 # Commercial Integrations
-## [PaloAlto](paloalto)
+## PaloAlto
 Building on the [DShield model](https://isc.sans.edu/forums/diary/Subscribing+to+the+DShield+Top+20+on+a+Palo+Alto+Networks+Firewall/19365/), leverage CIF to generate a text file that can be imported into the dynamic block list of your device:
 
 ```bash
