@@ -45,4 +45,4 @@ Kibana is an open source (Apache Licensed), browser based analytics and search i
 
 # Commercial Integrations
 ## [PaloAlto](paloalto)
-see more at (Paloalto Networks)[https://www.paloaltonetworks.com/products/secure-the-network/next-generation-firewall]
+see more at [Paloalto Networks(https://www.paloaltonetworks.com/products/secure-the-network/next-generation-firewall)
