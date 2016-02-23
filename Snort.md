@@ -1,6 +1,6 @@
 ## Egress
 
-Snort has a built-in plugin leveraging the [Snort::Rule](http://search.cpan.org/~saxjazman/Snort-Rule) perl module.
+Native support is built into each of the [python and perl SDKs](SDK).
 
 ```bash
 $ cif --otype ipv4 --tags botnet --confidence 85 [--feed] --format snort
