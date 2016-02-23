@@ -145,6 +145,3 @@ $ cif --otype ipv4 --feed --confidence 85 --format csv --fields observable --lim
 221.206.72.203
 ```
 see more at [Paloalto Networks](https://www.paloaltonetworks.com/products/secure-the-network/next-generation-firewall)
-### References
-
-* https://github.com/PaloAltoNetworks-BD/Intel-Framework/blob/master/intel_importer.py
