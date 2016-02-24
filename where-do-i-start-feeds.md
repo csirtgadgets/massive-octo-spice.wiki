@@ -2,7 +2,7 @@
 These integrations assume you have the [python SDK](https://github.com/csirtgadgets/py-cifsdk) or [perl SDK](https://github.com/csirtgadgets/p5-cif-sdk) or  successfully installed and a valid ~/.cif.yml config. Installing the python client is as easy as:
 
   ```bash
-$ pip install https://github.com/csirtgadgets/py-cifsdk/archive/2.0.0a2.tar.gz
+$ sudo pip install https://github.com/csirtgadgets/py-cifsdk/archive/2.0.0a2.tar.gz
   ```
 
 # Starter Feeds
