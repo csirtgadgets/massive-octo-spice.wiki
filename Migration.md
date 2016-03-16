@@ -34,9 +34,9 @@ The data migration is a little more complicated. Effectively we're taking data f
 1. run the migration tool (this will take a few days depending how much data you have):  
 
  ```bash
- $ sudo aptitude install postgresql-common libpq-dev postgresql-client-9.3
+ $ sudo aptitude install postgresql-common libpq-dev postgresql-client-9.3 autoconf
  $ cd massive-octo-spice/v1migration
- $ sudo cpanm DBD::Pg ZMQ::FFI@0.17 --force
+ $ sudo cpanm DBD::Pg ZMQ::FFI@0.17 Compress::Snappy --force
  $ sudo cpanm --installdeps .  # be sure to install cpanm if it's not on this box
  $ perl -I../src/lib -Ilib bin/migrate-data.pl -h
  $ perl -I../src/lib -Ilib bin/migrate-data.pl --threads 4 --psql-host 192.168.1.1 --es-token XXXXXXX
