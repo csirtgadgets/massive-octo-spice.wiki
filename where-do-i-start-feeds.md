@@ -20,12 +20,14 @@ $ cif --feed --otype ipv4 --confidence 85 --tags malware
 ```
 $ cif --feed --otype fqdn --confidence 85 --tags botnet
 $ cif --feed --otype fqdn --confidence 85 --tags malware
-$ cif --feed --otype fqdn --confidence 65 --tags malware
 $ cif --feed --otype fqdn --confidence 85 --tags phishing
+
+$ cif --feed --otype fqdn --confidence 65 --tags malware
 ```
 
 ## URL
 ```
 $ cif --feed --otype url --confidence 85 --tags phishing
 $ cif --feed --otype url --confidence 85 --tags malware
+$ cif --feed --otype url --confidence 85 --tags botnet
 ```
