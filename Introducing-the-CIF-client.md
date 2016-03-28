@@ -154,6 +154,8 @@ The CIF client can supports several different output formats:
   $ cif -q google.com -f csv
   $ cif -q google.com -f snort
   $ cif -q google.com -f bro
+  $ cif -q google.com -f bind
+  $ cif -q google.com -f html
   ```
 
 #### Limit
