@@ -14,6 +14,7 @@ $ cif --feed --otype ipv4 --confidence 85 --tags scanner
 $ cif --feed --otype ipv4 --confidence 85 --tags hijacked
 $ cif --feed --otype ipv4 --confidence 85 --tags botnet
 $ cif --feed --otype ipv4 --confidence 85 --tags malware
+$ cif --feed --otype ipv4 --confidence 85 spam 
 ```
 
 ## FQDN
