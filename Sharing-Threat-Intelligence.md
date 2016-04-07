@@ -7,7 +7,7 @@ At some point you may want to share your threat intelligence with others. This m
 ***
 ### Method of Sharing
 
-The most common way to share threat intelligence in 2015 is to place the threat intelligence in a CSV file and make it available via http or https with or without basic auth. A harder way to share threat intelligence in 2015 is to use SMTP and possibly GPG, which requires your partners to parse SMTP messages and possibly [unencrypt](https://github.com/giovino/perl-mail-gpg-example) if encrypted.
+The most common way to share threat intelligence in 2016 is to place the threat intelligence in a CSV file and make it available via http or https with or without basic auth. A harder way to share threat intelligence in 2016 is to use SMTP and possibly GPG, which requires your partners to parse SMTP messages and possibly [unencrypt](https://github.com/giovino/perl-mail-gpg-example) if encrypted.
 
 One of the goals of the CIF project is to make it easier to digest and share threat intelligence, once familiar with CIF (which is no small feat), CIF can give you a lot of advanced capabilities essentially for free.
 
