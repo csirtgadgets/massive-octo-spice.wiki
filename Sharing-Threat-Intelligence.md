@@ -64,7 +64,7 @@ There is a bare minimum that one should strive for when sharing threat intellige
 ## Advanced Sharing
 ****
 
-As you mature in your threat intelligence sharing capabilities, you may find that your partners need more than the bare minimum as described above. Below are some common parameters found in mature threat intelligence feeds. 
+As you mature in your threat intelligence sharing capabilities, you may find that your partners need more than the bare minimum as described above. Below are some common parameters and an example description found in mature threat intelligence feeds. 
 
 #### Common Parameters
 
@@ -76,6 +76,88 @@ As you mature in your threat intelligence sharing capabilities, you may find tha
 | description | \<string\> | short (1-2 space delimited word) description of the activity (eg: tdss spyeye) |
 | restriction | \<string\> | [rfc5070](http://www.ietf.org/rfc/rfc5070.txt) (public, need-to-know, private) or [TLP](http://www.us-cert.gov/tlp) |
 | source | \<string\> | source of the feed, usually the domain where the feed is from (eg: example.com) |
+
+#### Description
+
+Mature threat intelligence feeds will give a description about the data that can be found in the feed. Sometimes that description will be found in a separate document or webpage and in other cases it will be found as a header in the feed itself. Here's an example high quality description from the Dragon Research Group (DRG) that can be found as a header in their CSV sshpwauth report. 
+
+```
+# Dragon Research Group (DRG)
+# sshpwauth report
+# 2016-04-19 16:55:02 - 2016-04-26 16:55:02
+#
+# To read more about SSH password authentication issues and how to
+# mitigate SSH password authentication brute force attacks based on
+# report data such as this, see:
+#
+#  <http://www.dragonresearchgroup.org/insight/sshpwauth-tac.html>
+#
+# README: The sshpwauth report is for free for non-commercial use
+#         ONLY.  If you wish to discuss commercial use of this
+#         service, please contact the Dragon Research Group (DRG)
+#         for more information.  Redistribution of the sshpwauth
+#         report is prohibited without the express permission of
+#         the Dragon Research Group (DRG).
+#
+#         This report is informational.  It is not a blacklist, but some
+#         operators may choose to use it to help protect their networks
+#         and hosts in the forms of automated reporting and mitigation
+#         services.  The data is provided on an as-is basis with no
+#         expressed warranty or guarantee of accuracy.  Use of this data
+#         is at your own risk.  If you have questions about this report
+#         do not hesitate to contact us by any of the means below.
+#
+#         The Dragon Research Group (DRG) is a volunteer research
+#         organization dedicated to further the understanding of
+#         online criminality and to provide actionable intelligence
+#         for the benefit of the entire Internet community.
+#      
+#               URL: <http://www.dragonresearchgroup.org>
+#             email: dragon@dragonresearchgroup.org
+#           PGP key: 0x47196BBF
+#               IRC: irc://irc.freenode.net/drg
+#           Twitter: http://twitter.com/dragonresearch
+#
+# Entries consist of fields with identifying characteristics of a
+# a source IP address that has been seen attempting to remotely
+# login to a host using SSH password authentication.  This report
+# lists hosts that are highly suspicious and are likely conducting
+# malicious SSH password authentication attacks.  Each entry is
+# sorted according to a route origination ASN.  An entry for the
+# IP address may be listed more than once if there are multiple
+# origin AS (MOAS) announcements for the covering prefix.  We use
+# the Team Cymru IP address to ASN mapping service to construct a
+# origin AS number and name.  For details about this Team Cymru
+# service, see <http://www.team-cymru.org/Services/ip-to-asn.html>.
+#
+# Formatting is as follows:
+#
+# ASN  |  ASname  |  saddr  |  utc  |  category
+#
+# Each field is described below.  Please note any special formatting
+# rules to aid in processing this file with automated tools and scripts.
+# Blank lines may be present to improve the visual display of this file.
+# Lines beginning with a hash ('#') character are comment lines.  All
+# other lines are report entries.  Each field is separated by a pipe
+# symbol ('|') and at least two whitespace characters on either side.
+#
+# ASN       Autonomous system number originating a route for the entry
+#           IP address. Note, 4-byte ASNs are supported and will be
+#           displayed as a 32-bit integer.
+#
+# ASname    A descriptive network name for the associated ASN.  The
+#           name is truncated to 30 characters.
+#
+# saddr     The source IPv4 or IPv6 address that is being reported.
+#
+# utc       A last seen timestamp formatted as YYYY-MM-DD HH:MM:SS
+#           and in UTC time.
+#
+# category  Descriptive tag name for this entry.  For this report,
+#           the text sshpwauth will appear.
+#
+```
+
 
 ## Sharing with CIF
 ****
