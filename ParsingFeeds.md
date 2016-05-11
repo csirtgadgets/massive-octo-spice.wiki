@@ -1,5 +1,3 @@
-**This page is Under Construction**
-
 ## Introduction
 
 CIF ships with many [Open-source Intelligence (OSINT) feeds preconfigured](with many Open-source Intelligence (OSINT) feeds preconfigured.). It is expected that additional feeds will be added to the pre-configured OSINT feeds. Additionally, read [the tutorial](https://github.com/csirtgadgets/massive-octo-spice/wiki/Parsing-Feeds-Tutorial) on how to create a new feed config file.
