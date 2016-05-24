@@ -25,7 +25,7 @@ address      portlist  protocol  firsttime             lasttime              des
 192.168.1.1  22        tcp       2016-06-18T00:00:00Z  2016-06-18T10:10:00Z  scanner
 ```
 
-If you were to ingest this record into CIF at 2016-06-18T12:00:00Z, you could associate these three timestamps with this single observation: 
+If you were to ingest this record into CIF at ```2016-06-18T12:00:00Z```, you could associate these three timestamps with this single observation: 
 
 ```
  firsttime: 2016-06-18T00:00:00Z
