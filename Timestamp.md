@@ -76,24 +76,45 @@ The CIFv2 CLI clients default timestamp choice is almost always ```reporttime```
 1. ```--today``` return results for the current day starting at ```T00:00:00Z```
 
   ```
-  cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --today
+  $ cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --today
   ```
 1. ```--last-hour``` return results for the current day and the current hour between ```00:00Z``` - ```59:59Z```
 
   ```
-  cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --last-hour
+  $ cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --last-hour
   ```
 1. ```--last-day``` return results for the previous 24 hours from the current time. 
 
   ```
-  cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --last-day
+  $ cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --last-day
   ```
 1. ```--days [int]``` return results for the previous two days from the current time.
 
   ```
-  cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --days 2
+  $ cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --days 2
   ```
 
 #### Queries using ```lasttime``` and ```firsttime```
 
-hello world!
+When you know that you want to query on the machine generated timestamp (```lasttime```)  you will need to leverage the filters ```lasttime``` and ```firsttime```. 
+
+1. return results for the current day starting at ```T00:00:00Z```
+
+  ```
+  $ cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --firsttime 2016-05-24T00:00:00Z --lasttime 2016-05-24T23:59:59Z
+  ```
+1. return results for the current day and the current hour between 00:00Z - 59:59Z
+  
+  ```
+  $ cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --firsttime 2016-05-24T15:00:00Z --lasttime 2016-05-24T15:59:59Z
+  ```
+1. return results for the previous 24 hours from the current time.
+
+  ```
+  $ cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --firsttime 2016-05-23T15:13:59Z --lasttime 2016-05-24T15:14:00Z
+  ```
+1. return results for the previous two days from the current time.
+
+  ```
+  $ cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --firsttime 2016-05-22T15:13:59Z --lasttime 2016-05-24T15:14:00Z
+  ```
