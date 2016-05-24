@@ -16,7 +16,7 @@ This is a machine generated timestamp of the last time the source observed the b
 
 This is a machine generated timestamp of the first time the source observed the behavior. This would be the earliest timestamp found in machine generated logs where the host is leveraging clock synchronization (NTP). 
 
-## Example
+### Example
 
 An information sharing partner may give you the following intelligence:
 
