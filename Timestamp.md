@@ -71,6 +71,8 @@ The CIFv2 CLI clients default timestamp choice is almost always ```reporttime```
 
 #### Queries using ```reporttime```
 
+[Under the hood](https://github.com/csirtgadgets/p5-cif-sdk/blob/ed0288f3c33cf12e6c654d472fe76d7721a1329e/bin/cif#L154) these queries use the [API parameters](https://github.com/csirtgadgets/massive-octo-spice/wiki/API) ```reporttime``` and ```reporttimeend```
+
 1. ```--today``` return results for the current day starting at ```T00:00:00Z```
 
   ```
@@ -91,3 +93,7 @@ The CIFv2 CLI clients default timestamp choice is almost always ```reporttime```
   ```
   cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --days 2
   ```
+
+#### Queries using ```lasttime``` and ```firsttime```
+
+hello world!
