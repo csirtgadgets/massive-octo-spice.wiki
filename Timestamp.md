@@ -81,3 +81,13 @@ The CIFv2 CLI clients default timestamp choice is almost always ```reporttime```
   ```
   cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --last-hour
   ```
+1. ```--last-day``` return results for the previous 24 hours from the current time. 
+
+  ```
+  cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --last-day
+  ```
+1. ```--days [int]``` return results for the previous $days from the current time.
+
+  ```
+  cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --days 2
+  ```
