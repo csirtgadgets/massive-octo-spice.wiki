@@ -91,10 +91,10 @@ provider|string|The provider(s) to filter on (CSV accepted as AND)
 application|string|The application(s) to filter on (CSV accepted as AND)
 description|string|Text description of the observable
 rdata|string|Related data: used mainly by cif-worker when re-injecting intelligence
-reporttime|string| Human reported timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Greater than or equal to
-reporttimeend|string| (YYYY-MM-DDTHH:MM:SSZ) - Less than or equal to
-firsttime|string| Machine generated timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Greater than or equal to
-lasttime|string| Machine generated timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Less than or equal to
+reporttime|string| Reported timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Greater than or equal to
+reporttimeend|string| A filter to limit results, (YYYY-MM-DDTHH:MM:SSZ) - Less than or equal to
+firsttime|string| First seen machine generated timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Greater than or equal to
+lasttime|string| Last seen, machine generated timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Less than or equal to
 limit|int|limit the results returned
 adata|string|Additional data: could be a text string or json blob
 
