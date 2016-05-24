@@ -35,7 +35,26 @@ reporttime: 2016-06-18T12:00:00Z
 
 ## CIF-SMRT
 
-hello world!
+When using [cif-smrt](https://github.com/csirtgadgets/massive-octo-spice/wiki/ParsingFeeds#cif-smrt) to ingest intelligence into CIF, cif-smrt will automatically fill in lastime, reporttime and firsttime if those values are not specified. It's not uncommon to see the exact same timestamp when dealing with a feed that does not give any timestamps. Here's an example of the alienvault feed:
+
+```
+{
+    "lasttime" : "2016-05-24T13:01:52Z",
+    "firsttime" : "2016-05-24T13:01:52Z",
+    "reporttime" : "2016-05-24T13:01:51Z",
+    "tlp" : "white",
+    "tags" : ["suspicious"],
+    "altid" : "https://reputation.alienvault.com/reputation.data",
+    "description" : "Scanning Host",
+    "altid_tlp" : "white",
+    "asn" : "8075",
+    "confidence" : 65,
+    "group" : ["everyone"],
+    "provider" : "reputation.alienvault.com",
+    "observable" : "13.84.219.191",
+    "otype" : "ipv4",
+}
+```
 
 ## Filtering Examples
 
