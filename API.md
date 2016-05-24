@@ -94,7 +94,7 @@ rdata|string|Related data: used mainly by cif-worker when re-injecting intellige
 reporttime|string| Human reported timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Greater than or equal to
 reporttimeend|string| (YYYY-MM-DDTHH:MM:SSZ) - Less than or equal to
 firsttime|string| Machine generated timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Greater than or equal to
-lasttime|string| (YYYY-MM-DDTHH:MM:SSZ) - Less than or equal to
+lasttime|string| Machine generated timestamp, (YYYY-MM-DDTHH:MM:SSZ) - Less than or equal to
 limit|int|limit the results returned
 adata|string|Additional data: could be a text string or json blob
 
