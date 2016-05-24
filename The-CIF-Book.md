@@ -15,6 +15,7 @@
 1. [Exploring the software packages installed](https://github.com/csirtgadgets/massive-octo-spice/wiki/Exploring-the-software-packages-installed)
 1. [Exploring Tags](https://github.com/csirtgadgets/massive-octo-spice/wiki/Tags)
 1. [Exploring Confidence](https://github.com/csirtgadgets/massive-octo-spice/wiki/Confidence)
+1. [Exploring Timestamps](https://github.com/csirtgadgets/massive-octo-spice/wiki/Timestamp)
 1. [Exploring Whitelisting](https://github.com/csirtgadgets/massive-octo-spice/wiki/Whitelist)
 1. [Exploring Tokens](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-tokens)
 1. [Exploring Groups](https://github.com/csirtgadgets/massive-octo-spice/wiki/CIF-Groups)
