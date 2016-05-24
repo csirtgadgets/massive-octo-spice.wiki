@@ -6,7 +6,7 @@ CIF supports three separate timestamps per record or observation: (reporttime, l
 
 ### reporttime
 
-This is the timestamp of when the record or observation was given to you. This is most commonly associated with data that does not have a timestamp. 
+This is the timestamp of when the record or observation was given to you.
 
 ### lasttime
 
