@@ -56,6 +56,14 @@ When using [cif-smrt](https://github.com/csirtgadgets/massive-octo-spice/wiki/Pa
 }
 ```
 
-## Filtering Examples
+## Query Examples
 
-hello world!
+A typical CIF query is to return x data over y period. The "y period" can be nuanced as you have two common choices:
+
+1. lasttime
+1. reporttime
+
+If the set of records has ```lasttime``` and ```reporttime``` specified and the delta between those values is large, the data returned could be rather different when choosing ```lasttime``` vs ```reporttime```. 
+
+The CIFv2 CLI clients default timestamp choice is almost always ```reporttime```. When the ```lasttime``` and ```reporttime``` values are the same as the alienvault example above, the returned results are very likely what you expect. In the scenario where you know there is a large delta between ```lasttime``` and ```reporttime``` and you know you want the period to be based on ```lasttime``` you'll want to make sure you are being specific in your queries. 
+
