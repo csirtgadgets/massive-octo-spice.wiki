@@ -67,3 +67,17 @@ If the set of records has ```lasttime``` and ```reporttime``` specified and the 
 
 The CIFv2 CLI clients default timestamp choice is almost always ```reporttime```. When the ```lasttime``` and ```reporttime``` values are the same as the alienvault example above, the returned results are very likely what you expect. In the scenario where you know there is a large delta between ```lasttime``` and ```reporttime``` and you know you want the period to be based on ```lasttime``` you'll want to make sure you are being specific in your queries. 
 
+### Perl CLI examples
+
+#### Queries using ```reporttime```
+
+1. ```--today``` return results for the current day starting at ```T00:00:00Z```
+
+  ```
+  cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --today
+  ```
+1. ```--last-hour``` return results for the current day and the current hour between ```00:00Z``` - ```59:59Z```
+
+  ```
+  cif --otype fqdn -c 85 --provider osint.bambenekconsulting.com --last-hour
+  ```
