@@ -32,3 +32,11 @@ If you were to ingest this record into CIF at ```2016-06-18T12:00:00Z```, you co
   lasttime: 2016-06-18T10:10:00Z
 reporttime: 2016-06-18T12:00:00Z
 ```
+
+## CIF-SMRT
+
+hello world!
+
+## Filtering Examples
+
+hello world!
