@@ -32,3 +32,9 @@ pip install elasticsearch-curator
 2015-06-24 07:51:46,411 INFO      DRY RUN: delete: cif.observables-2015.06.20
   ```
 Source: cif-users group [few questions](https://goo.gl/fNfNeU)
+
+Newer versions of curator don't take command line arguments. You can suss out the various config file entries that will duplicate what's here, or you can do:
+```
+pip install elasticsearch-curator==3.5.1
+```
+for the most recent version of curator that doesn't require the config file.
