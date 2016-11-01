@@ -7,8 +7,11 @@ Because @giovino is so awesome, the helper script will configure apache2, bind a
 If you find @giovino in the wild, buy him a beer.
 
 ```bash
+$ sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get install -y htop build-essential automake autoconf git
+$ wget https://github.com/csirtgadgets/massive-octo-spice/archive/2.xx.xx.tar.gz
 $ tar -zxvf cif-2.xx.xx.tar.gz
 $ cd cif-2.xx.xx
+$ bash autogen.sh
 $ sudo bash ./hacking/platforms/easybutton.sh
 ```
 ### Notes
