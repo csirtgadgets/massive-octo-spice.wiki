@@ -8,9 +8,8 @@ If you find @giovino in the wild, buy him a beer.
 
 ```bash
 $ sudo apt-get install -y htop build-essential automake autoconf git
-$ wget https://github.com/csirtgadgets/massive-octo-spice/archive/2.xx.xx.tar.gz
-$ tar -zxvf 2.xx.xx.tar.gz
-$ cd massive-octo-spice-2.xx.xx
+$ git clone -b master https://github.com/csirtgadgets/massive-octo-spice
+$ cd massive-octo-spice
 $ bash autogen.sh
 $ sudo bash ./hacking/platforms/easybutton.sh
 ```
