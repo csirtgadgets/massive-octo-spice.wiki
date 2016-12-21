@@ -5,7 +5,7 @@ The botnet assessment depicts:
 * matching traffic would usually indicate infection
 * typically used to identify compromised hosts
 
-## Malware
+## Exploit / Malware
 The malware assessment depicts:
 
 * typically a host used to exploit and/or drop malware to a host for the first time
