@@ -17,7 +17,7 @@ Typical examples might include items from:
 
 * http://www.malwaredomains.com
 
-##Phishing
+## Phishing
 The phishing assessment depicts:
 
 * a luring attempt at a victim to exfiltrate some sort of credential
@@ -27,12 +27,12 @@ Typical examples might include items from:
 
 * http://www.phishtank.com
 
-##Fastflux
+## Fastflux
 The fastflux assessment depicts:
 
 * typically describing a botnet profile where fastflux activity is taking place
 
-##Scanner
+## Scanner
 The scanner assessment depicts:
 
 * typically infrastructure being used to scan or brute-force (ssh, rdp, telnet, etc...)
@@ -42,23 +42,23 @@ Typical examples might include observations from:
 * http://sshbl.org
 * http://dragonresearchgroup.org/insight/sshpwauth.txt
 
-##Spam
+## Spam
 The spam assessment depicts:
 
 * typically infrastructure being used to facilitate the sending of spam
 
-##Searches
+## Searches
 The search assessment depicts: 
 
 * identify's that someone searched for something of possible significance
 
-##Suspicious
+## Suspicious
 The suspicious assessment depicts:
 
 * Unknown assessment
 * used as the "last default" assessment, combined with "description" for more accurate assessment (eg: assessment- suspicious, description- 'hijacked prefix', or assessment- suspicious, description- 'nameserver').
 
-##Whitelist
+## Whitelist
 The Whitelist assessment depicts:
 
 * denotes that specific entity (usually an address) should be considered harmless in nature
