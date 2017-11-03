@@ -8,6 +8,7 @@ Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/is
 * [DNS Warnings](#dns-warnings)  
 * [Where's the CIF Client?](#cif-client)
 * [Purge the ElasticSearch database](#purge-database)
+* [Elasticsearch Troubleshooting](#elasticsearch)
 
 ## Troubleshooting CIF
 
@@ -57,3 +58,12 @@ How can I delete all the data in the ElasticSearch database but preserve my API 
 1. Find the massive-octo-spice git repo on your CIF server
 1. ```$ cd massive-octo-spice/elasticsearch```
 1. ```$ make reload-data```
+
+## Elasticsearch
+Elasticsearch has a lot of moving parts- generally troubleshooting starts with checking the cluster health, and figuring out that you probably need to add more memory (up to ~32GB), or past that, new nodes:
+
+1. https://www.google.com/search?q=check+cluster+health
+2. https://discuss.elastic.co/t/how-to-fix-cluster-health-yellow-with-elastic-search/23484
+3. https://www.google.com/search?q=elasticsearch+add+node+to+cluster
+
+Generally- a single node install should have the correct configuration to add new nodes, but in certain instances you may need to rebuild your cluster from scratch.
