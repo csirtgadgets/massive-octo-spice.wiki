@@ -3,12 +3,13 @@ Also see our [FAQ-History](https://github.com/csirtgadgets/massive-octo-spice/is
 
 * [Troubleshooting CIF](#troubleshotting-cif) 
 * [Asking for help](#asking-for-help)  
-* [Upgrade from v1](#upgrade-from-v1)
-* [Can I add custom otypes?](#custom-otypes)
+* [Elasticsearch Troubleshooting](#elasticsearch)
 * [DNS Warnings](#dns-warnings)  
 * [Where's the CIF Client?](#cif-client)
+* [Upgrade from v1](#upgrade-from-v1)
+* [Can I add custom otypes?](#custom-otypes)
 * [Purge the ElasticSearch database](#purge-database)
-* [Elasticsearch Troubleshooting](#elasticsearch)
+
 
 ## Troubleshooting CIF
 
