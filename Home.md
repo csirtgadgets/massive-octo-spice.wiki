@@ -3,6 +3,7 @@ Ubuntu LTS is the operating system in which CIF is developed against and is the 
 
  * [Known Issues](https://github.com/csirtgadgets/massive-octo-spice/issues?labels=bug&state=open)  
  * [FAQ](FAQ)
+ * [Getting Help](https://csirtg.io/support)
 
 and as always, contributions [welcome!](https://github.com/csirtgadgets/massive-octo-spice/issues/new).
 
