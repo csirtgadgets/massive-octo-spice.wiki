@@ -1,3 +1,9 @@
+# CIFv2 is Entering End of Life
+CIFv2 was developed around Ubuntu14, CIFv3 has been developed against Ubuntu16. If you're just starting out, you should be test driving CIFv3:
+
+https://github.com/csirtgadgets/bearded-avenger-deploymentkit
+
+
 # Getting Started
 Ubuntu LTS is the operating system in which CIF is developed against and is the most commonly used. RHEL and CentOS is the second most common platform used by the community, but lags in community support. If you run into a problem, be sure to first checkout:
 
