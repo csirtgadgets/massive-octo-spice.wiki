@@ -112,10 +112,10 @@ feeds:
 
 Test the ssh configuration is this config
 ```
-sudo su - cif -c "/opt/cif/bin/cif-smrt --testmode -c -d -r /etc/cif/rules/default/drg.yml -f ssh"
+sudo su - cif -c "csirtg-smrt r /etc/cif/rules/default/drg.yml -f ssh"
 ```
 
 Test both the feed configurations in this config
 ```
-sudo su - cif -c "/opt/cif/bin/cif-smrt --testmode -c -d -r /etc/cif/rules/default/drg.yml"
+sudo su - cif -c "csirtg-smrt r /etc/cif/rules/default/drg.yml"
 ```
